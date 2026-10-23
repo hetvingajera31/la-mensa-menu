@@ -168,6 +168,22 @@ app.patch('/api/items/:id/toggle-stock', (req, res) => {
   res.json({ success: true, message: `Stock status set to ${item.isAvailable ? 'Available' : 'Out of stock'}`, isAvailable: item.isAvailable });
 });
 
+// Quick Update Dish Image
+app.patch('/api/items/:id/image', (req, res) => {
+  const db = readDb();
+  const item = db.items.find(i => i.id === req.params.id);
+  if (!item) return res.status(404).json({ success: false, message: 'Item not found' });
+
+  const { image } = req.body;
+  if (!image || typeof image !== 'string') {
+    return res.status(400).json({ success: false, message: 'Valid image URL is required' });
+  }
+
+  item.image = image.trim();
+  writeDb(db);
+  res.json({ success: true, message: 'Dish image updated successfully', item });
+});
+
 // Delete Item
 app.delete('/api/items/:id', (req, res) => {
   const db = readDb();
@@ -314,6 +330,14 @@ app.get('/menu', (req, res) => {
 
 app.get('/admin', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'admin.html'));
+});
+
+app.get('/camera', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'camera.html'));
+});
+
+app.get('/photos', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'camera.html'));
 });
 
 // Fallback to index.html for customer hub

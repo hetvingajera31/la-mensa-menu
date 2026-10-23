@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=no">
+  <title>LA MENSA • 📸 Dish Photo Studio | Live Camera Uploader</title>
+
+  <!-- Google Fonts: Playfair Display + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+
+  <!-- Global Firebase & ImgBB Config -->
+  <script src="firebase-config.js"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            linen: '#f7f5ef',
+            forest: '#0d2d24',
+            darkgreen: '#09221b',
+            gold: '#dfb15b',
+            goldcream: '#ffdaa9',
+            warmcard: '#ffffff'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom Scrollbar for horizontal category pills */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Shutter Button Pulse */
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(223, 177, 91, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 14px rgba(223, 177, 91, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(223, 177, 91, 0); }
+    }
+    .shutter-glow {
+      animation: pulse-ring 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+    }
+  </style>
+</head>
+<body class="bg-[#f7f5ef] text-[#1c2c26] min-h-screen antialiased flex flex-col selection:bg-[#dfb15b] selection:text-[#0d2d24]">
+
+  <!-- ================= TOP HEADER (Mobile Optimized) ================= -->
+  <header class="sticky top-0 z-40 bg-[#09221b] border-b border-[#dfb15b]/25 shadow-md w-full">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-2.5 sm:py-3.5 flex items-center justify-between gap-2 sm:gap-4">
+      
+      <!-- Left: Back Buttons, Logo & Title -->
+      <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+        <a href="/admin" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#0d2d24] text-[#ffdaa9] border border-[#dfb15b]/30 text-xs font-semibold hover:bg-[#153f33] transition flex items-center gap-1.5 shadow-sm shrink-0">
+          <i class="fa-solid fa-arrow-left text-[11px]"></i>
+          <span class="hidden xs:inline">Admin</span>
+        </a>
+
+        <!-- Emblem Logo -->
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl border-2 border-[#8a9478] bg-[#09221b] flex flex-col items-center justify-center shadow-md shrink-0 overflow-hidden">
+          <div class="w-full h-full rounded-t-[11px] rounded-b-sm border border-[#dfb15b]/30 flex flex-col items-center justify-center bg-gradient-to-b from-[#10352a] to-[#09221b]">
+            <i class="fa-solid fa-camera text-[#dfb15b] text-[10px]"></i>
+            <span class="text-[5px] font-serif font-bold text-[#ffdaa9] leading-tight">PHOTO</span>
+          </div>
+        </div>
+
+        <div class="min-w-0">
+          <h1 class="font-serif font-bold text-sm sm:text-lg text-[#ffdaa9] tracking-wider uppercase leading-none truncate">
+            <span>LA MENSA Photo Studio</span>
+          </h1>
+          <p class="text-[8px] sm:text-[10px] text-[#dfb15b] tracking-[0.18em] font-semibold uppercase mt-0.5 truncate">
+            CAMERA CLICK & LIVE PHOTO SYNC
+          </p>
+        </div>
+      </div>
+
+      <!-- Right: Live Cloud Badge & View Menu Button -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <div id="cloudStatusBadge" class="px-2.5 sm:px-3 py-1.5 rounded-full bg-emerald-950/80 text-emerald-400 border border-emerald-500/30 text-[10px] sm:text-[11px] font-bold flex items-center gap-1.5 shadow-sm">
+          <span class="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="hidden sm:inline">Live Synced</span>
+          <span class="sm:hidden">Live</span>
+        </div>
+
+        <a href="/" target="_blank" class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-gradient-to-r from-amber-500 to-[#dfb15b] hover:brightness-105 text-[#09221b] font-bold text-xs flex items-center gap-1.5 shadow-sm transition">
+          <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          <span class="hidden sm:inline">Customer Menu</span>
+          <span class="sm:hidden">Menu</span>
+        </a>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTAINER ================= -->
+  <main class="max-w-7xl w-full mx-auto px-3 sm:px-6 pt-4 pb-24 flex-1 space-y-4 sm:space-y-5">
+    
+    <!-- Top Summary Banner & Instructions -->
+    <div class="bg-gradient-to-r from-[#09221b] via-[#0d2d24] to-[#153f33] rounded-3xl p-4 sm:p-5 text-white shadow-md border border-[#dfb15b]/25">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-xl">📸</span>
+            <h2 class="text-base sm:text-xl font-serif font-bold text-[#ffdaa9]">
+              In-Stock Dish Photo Studio
+            </h2>
+            <span id="inStockBadgeCount" class="px-2 py-0.5 rounded-full bg-[#dfb15b]/20 border border-[#dfb15b]/40 text-[#ffdaa9] text-[11px] font-bold">
+              0 Items
+            </span>
+          </div>
+          <p class="text-xs text-white/70 mt-1 max-w-2xl leading-relaxed">
+            Click photos of plated dishes directly from your phone camera. Photos are compressed and uploaded to ImgBB and update the live customer menu instantly. Only in-stock dishes are shown.
+          </p>
+        </div>
+
+        <!-- Quick Metrics Counter Badges -->
+        <div class="flex items-center gap-2 self-start sm:self-auto shrink-0">
+          <div class="bg-black/30 border border-white/10 rounded-2xl px-3 py-2 text-center min-w-[85px]">
+            <span class="text-[9px] uppercase tracking-wider text-rose-300 font-bold block">No Photo</span>
+            <span id="missingPhotoCount" class="font-serif font-black text-lg text-rose-400">0</span>
+          </div>
+          <div class="bg-black/30 border border-white/10 rounded-2xl px-3 py-2 text-center min-w-[85px]">
+            <span class="text-[9px] uppercase tracking-wider text-emerald-300 font-bold block">Has Photo</span>
+            <span id="hasPhotoCount" class="font-serif font-black text-lg text-emerald-400">0</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Filter, Search & Status Controls Card -->
+    <div class="bg-white rounded-3xl p-3.5 sm:p-5 border border-[#e6e2d6] shadow-xs space-y-3">
+      
+      <!-- Search Input & Status Filter Tabs Row -->
+      <div class="flex flex-col md:flex-row gap-2.5 sm:gap-3 items-stretch md:items-center justify-between">
+        
+        <!-- Search Box -->
+        <div class="relative flex-1">
+          <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-stone-400 text-xs"></i>
+          <input
+            type="text"
+            id="dishSearchInput"
+            placeholder="Search in-stock dish (e.g. Paneer Tikka, Pizza, Dal)..."
+            class="w-full pl-9 pr-8 py-2.5 rounded-xl border border-[#dcd7c9] text-xs sm:text-sm font-semibold focus:ring-2 focus:ring-[#dfb15b] focus:border-[#dfb15b] bg-[#faf9f5] text-[#0d2d24] outline-none transition"
+          />
+          <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-stone-400 hover:text-stone-700 text-xs p-1">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Photo Status Filter Tabs -->
+        <div class="flex items-center gap-1.5 p-1 bg-[#faf9f5] rounded-2xl border border-[#e6e2d6] shrink-0 overflow-x-auto no-scrollbar">
+          <button
+            onclick="setPhotoStatusFilter('all')"
+            id="statusFilterAll"
+            class="px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap bg-[#0d2d24] text-[#ffdaa9] shadow-xs"
+          >
+            All Dishes
+          </button>
+          <button
+            onclick="setPhotoStatusFilter('missing')"
+            id="statusFilterMissing"
+            class="px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap text-stone-600 hover:bg-white flex items-center gap-1"
+          >
+            <span class="w-2 h-2 rounded-full bg-rose-500"></span>
+            <span>⚠️ Need Photo</span>
+          </button>
+          <button
+            onclick="setPhotoStatusFilter('hasPhoto')"
+            id="statusFilterHasPhoto"
+            class="px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap text-stone-600 hover:bg-white flex items-center gap-1"
+          >
+            <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+            <span>✓ Has Photo</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Category Filter Pills (Horizontal Touch Scrollable) -->
+      <div class="pt-2 border-t border-[#f0eee6]">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="categoryPillsContainer">
+          <!-- Populated via camera.js -->
+          <button onclick="setCategoryFilter('all')" class="px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer bg-[#0d2d24] text-[#ffdaa9] shadow-xs">
+            All Categories
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Active Filters Alert Bar -->
+    <div id="filterInfoBar" class="hidden bg-amber-50 border border-amber-200 rounded-2xl px-4 py-2 text-xs text-amber-900 flex items-center justify-between font-semibold">
+      <span id="filterInfoText">Showing dishes...</span>
+      <button onclick="resetAllFilters()" class="text-amber-800 underline hover:text-amber-950 font-bold cursor-pointer">
+        Reset Filters
+      </button>
+    </div>
+
+    <!-- Loading Skeleton State -->
+    <div id="loadingSkeleton" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
+      <div class="bg-white rounded-3xl p-4 border border-[#e6e2d6] space-y-3 animate-pulse">
+        <div class="h-44 bg-stone-200 rounded-2xl w-full"></div>
+        <div class="h-4 bg-stone-200 rounded-md w-3/4"></div>
+        <div class="h-3 bg-stone-200 rounded-md w-1/2"></div>
+      </div>
+      <div class="bg-white rounded-3xl p-4 border border-[#e6e2d6] space-y-3 animate-pulse">
+        <div class="h-44 bg-stone-200 rounded-2xl w-full"></div>
+        <div class="h-4 bg-stone-200 rounded-md w-3/4"></div>
+        <div class="h-3 bg-stone-200 rounded-md w-1/2"></div>
+      </div>
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyDishesState" class="hidden bg-white rounded-3xl p-10 sm:p-14 text-center border border-[#e6e2d6] space-y-3">
+      <div class="w-14 h-14 rounded-full bg-stone-100 border border-stone-200 text-stone-400 flex items-center justify-center mx-auto text-2xl">
+        <i class="fa-solid fa-camera"></i>
+      </div>
+      <h3 class="font-serif font-bold text-lg text-[#0d2d24]">No In-Stock Dishes Found</h3>
+      <p class="text-xs text-stone-500 max-w-sm mx-auto">
+        No dishes match your selected filter. Try changing category or clearing your search.
+      </p>
+      <button onclick="resetAllFilters()" class="mt-2 px-4 py-2 rounded-xl bg-[#0d2d24] text-[#ffdaa9] font-bold text-xs">
+        Show All Dishes
+      </button>
+    </div>
+
+    <!-- Dishes Cards Grid -->
+    <div id="dishesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
+      <!-- Dish cards injected via camera.js -->
+    </div>
+
+  </main>
+
+  <!-- ================= IN-APP LIVE CAMERA MODAL ================= -->
+  <div id="liveCameraModal" class="fixed inset-0 z-50 bg-[#09221b]/90 backdrop-blur-md hidden flex items-center justify-center p-2 sm:p-4 animate-fade-in">
+    <div class="bg-[#09221b] text-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-[#dfb15b]/40 flex flex-col max-h-[96vh]">
+      
+      <!-- Modal Top Bar -->
+      <div class="p-3 sm:p-4 bg-[#0d2d24] flex items-center justify-between border-b border-[#dfb15b]/20 shrink-0">
+        <div class="min-w-0 pr-2">
+          <span class="text-[10px] uppercase font-bold tracking-wider text-[#dfb15b] block">Capturing Photo For:</span>
+          <h3 id="cameraModalDishName" class="font-serif font-bold text-sm sm:text-base text-[#ffdaa9] truncate">Dish Name</h3>
+        </div>
+        <button onclick="closeLiveCameraModal()" class="w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 text-white/80 hover:text-white flex items-center justify-center transition cursor-pointer shrink-0">
+          <i class="fa-solid fa-xmark text-sm"></i>
+        </button>
+      </div>
+
+      <!-- Video Viewfinder Frame -->
+      <div class="relative bg-black flex-1 flex items-center justify-center overflow-hidden min-h-[340px] sm:min-h-[420px]">
+        
+        <!-- Live Video Element -->
+        <video id="cameraVideo" autoplay playsinline class="w-full h-full object-cover"></video>
+
+        <!-- Frozen Preview Canvas (Shown after click) -->
+        <canvas id="cameraCapturedCanvas" class="w-full h-full object-cover hidden"></canvas>
+
+        <!-- Viewfinder Framing Guide Overlay -->
+        <div id="cameraFramingGrid" class="pointer-events-none absolute inset-6 sm:inset-10 border-2 border-white/30 rounded-2xl flex items-center justify-center">
+          <div class="w-8 h-8 border-t-2 border-l-2 border-[#dfb15b] absolute -top-1 -left-1 rounded-tl-lg"></div>
+          <div class="w-8 h-8 border-t-2 border-r-2 border-[#dfb15b] absolute -top-1 -right-1 rounded-tr-lg"></div>
+          <div class="w-8 h-8 border-b-2 border-l-2 border-[#dfb15b] absolute -bottom-1 -left-1 rounded-bl-lg"></div>
+          <div class="w-8 h-8 border-b-2 border-r-2 border-[#dfb15b] absolute -bottom-1 -right-1 rounded-br-lg"></div>
+          <span class="text-[11px] font-bold text-white/70 bg-black/40 px-3 py-1 rounded-full border border-white/20 backdrop-blur-xs">
+            Position Plated Dish Here
+          </span>
+        </div>
+
+        <!-- Camera Switch Button (Front / Back) -->
+        <button
+          id="switchCameraBtn"
+          type="button"
+          onclick="toggleCameraFacing()"
+          class="absolute top-3 right-3 px-3 py-1.5 rounded-full bg-black/60 hover:bg-black/80 text-white text-xs font-bold border border-white/20 flex items-center gap-1.5 backdrop-blur-xs transition cursor-pointer"
+        >
+          <i class="fa-solid fa-camera-rotate text-xs text-[#dfb15b]"></i>
+          <span>Flip</span>
+        </button>
+      </div>
+
+      <!-- Controls Bottom Bar -->
+      <div class="p-4 bg-[#0d2d24] border-t border-[#dfb15b]/20 flex items-center justify-between gap-3 shrink-0">
+        
+        <!-- LIVE MODE BUTTONS -->
+        <div id="cameraLiveControls" class="w-full flex items-center justify-between">
+          <button
+            type="button"
+            onclick="triggerNativeFileInput()"
+            class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white text-xs font-bold flex items-center gap-1.5 transition"
+            title="Use phone native camera app"
+          >
+            <i class="fa-solid fa-mobile-screen text-xs text-[#dfb15b]"></i>
+            <span class="hidden xs:inline">Native App</span>
+          </button>
+
+          <!-- Big Shutter Trigger Button -->
+          <button
+            type="button"
+            id="shutterBtn"
+            onclick="captureFrameSnapshot()"
+            class="w-16 h-16 rounded-full bg-gradient-to-r from-amber-400 via-[#dfb15b] to-amber-500 text-[#09221b] flex items-center justify-center text-2xl shadow-xl transition transform active:scale-90 shutter-glow cursor-pointer"
+          >
+            <i class="fa-solid fa-camera"></i>
+          </button>
+
+          <button
+            type="button"
+            onclick="closeLiveCameraModal()"
+            class="px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white/80 hover:text-white text-xs font-bold transition"
+          >
+            Cancel
+          </button>
+        </div>
+
+        <!-- REVIEW MODE BUTTONS (After snapshot captured) -->
+        <div id="cameraReviewControls" class="w-full hidden flex items-center justify-between gap-2.5">
+          <button
+            type="button"
+            onclick="retakeFrameSnapshot()"
+            class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold flex items-center gap-1.5 transition cursor-pointer"
+          >
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>Retake</span>
+          </button>
+
+          <button
+            type="button"
+            id="confirmPhotoBtn"
+            onclick="confirmAndUploadPhoto()"
+            class="flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-[#dfb15b] hover:brightness-105 text-[#09221b] font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition transform active:scale-98 cursor-pointer"
+          >
+            <i class="fa-solid fa-cloud-arrow-up text-sm"></i>
+            <span>Upload & Save to Menu</span>
+          </button>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Hidden Native File Inputs for direct phone camera capture & gallery pick -->
+  <input type="file" id="nativeCameraInput" accept="image/*" capture="environment" class="hidden" onchange="handleNativePhotoSelected(event)" />
+  <input type="file" id="nativeGalleryInput" accept="image/*" class="hidden" onchange="handleNativePhotoSelected(event)" />
+
+  <!-- Toast Notification Overlay -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-50 space-y-2 pointer-events-none"></div>
+
+  <!-- Main Camera Page JavaScript -->
+  <script src="camera.js"></script>
+
+</body>
+</html>

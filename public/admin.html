@@ -212,6 +212,17 @@
       <!-- Right: Save & Changes Button, Status Badge & Lock -->
       <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
         
+        <!-- Photo Studio Link -->
+        <a
+          href="/camera.html"
+          target="_blank"
+          title="Open Dish Photo Studio (Camera Uploader)"
+          class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-[#0d2d24] text-[#ffdaa9] hover:bg-[#153f33] border border-[#dfb15b]/30 font-bold text-[11px] sm:text-xs flex items-center gap-1.5 shadow-sm transition"
+        >
+          <i class="fa-solid fa-camera text-xs text-[#dfb15b]"></i>
+          <span class="hidden sm:inline">Photo Studio</span>
+        </a>
+
         <!-- Save & Changes Button (Batch publish draft to Firebase to save quota) -->
         <button
           id="navSavePublishBtn"
@@ -402,6 +413,10 @@
 
         <!-- Action Buttons -->
         <div class="flex items-center gap-2">
+          <a href="/camera.html" target="_blank" class="px-3.5 py-2.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-900 border border-emerald-300 font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-xs shrink-0" title="Open Dish Photo Studio (Camera Uploader)">
+            <i class="fa-solid fa-camera text-emerald-700"></i>
+            <span>Photo Studio</span>
+          </a>
           <button type="button" onclick="openBulkBadgesModal()" class="px-3.5 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 font-bold text-xs flex items-center justify-center gap-1.5 transition shadow-xs shrink-0" title="Bulk apply or remove badges across a category">
             <i class="fa-solid fa-tags text-amber-700"></i>
             <span>Bulk Badges</span>
