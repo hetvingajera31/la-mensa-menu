@@ -1,6 +1,6 @@
 // ==========================================================================
 // LA MENSA • Dish Photo Studio (camera.js)
-// Dedicated live camera photo capture for In-Stock dishes
+// Dedicated In-Stock Dish Camera Uploader - Matches Admin Dashboard Table Layout
 // ==========================================================================
 
 const DISH_PLACEHOLDER_IMG = 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80';
@@ -55,13 +55,12 @@ function initMenuDataSource() {
             cameraState.items = data.items || [];
 
             if (statusEl) {
-              statusEl.innerHTML = '<span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span><span>Live Cloud</span>';
+              statusEl.innerHTML = '<span class="w-1.5 sm:w-2 h-1.5 sm:h-2 rounded-full bg-emerald-400 animate-pulse"></span><span class="hidden sm:inline">Cloud Synced (Live)</span><span class="sm:hidden">Live</span>';
             }
 
-            renderCategoryPills();
-            renderDishesGrid();
-            updateMetricBadges();
-            hideSkeleton();
+            populateCategoryDropdown();
+            updateMetricsCards();
+            renderDishesTable();
           } else {
             fetchLocalApiData();
           }
@@ -88,166 +87,140 @@ async function fetchLocalApiData() {
       cameraState.categories = json.data.categories || [];
       cameraState.items = json.data.items || [];
 
-      renderCategoryPills();
-      renderDishesGrid();
-      updateMetricBadges();
-      hideSkeleton();
+      populateCategoryDropdown();
+      updateMetricsCards();
+      renderDishesTable();
     }
   } catch (e) {
     console.error('Failed to load menu data:', e);
   }
 }
 
-function hideSkeleton() {
-  const skeleton = document.getElementById('loadingSkeleton');
-  if (skeleton) skeleton.classList.add('hidden');
-}
-
 // ==========================================================================
-// 2. FILTERS & METRICS (STRICTLY IN-STOCK ITEMS ONLY)
+// 2. STRICTLY IN-STOCK DISHES ONLY & METRICS CARDS
 // ==========================================================================
 function getInStockDishes() {
-  // CRITICAL: Strictly show only in-stock items. Never modify out-of-stock items.
+  // CRITICAL: Strictly show only in-stock items. Out-of-stock items are NEVER touched or altered.
   return (cameraState.items || []).filter(item => item.isAvailable !== false);
 }
 
-function updateMetricBadges() {
+function updateMetricsCards() {
   const inStock = getInStockDishes();
   const missingCount = inStock.filter(item => isDishImageEmpty(item.image)).length;
-  const hasPhotoCount = inStock.length - missingCount;
+  const completedCount = inStock.length - missingCount;
+  const missingPct = inStock.length > 0 ? Math.round((missingCount / inStock.length) * 100) : 0;
 
-  const totalEl = document.getElementById('inStockBadgeCount');
-  const missingEl = document.getElementById('missingPhotoCount');
-  const hasPhotoEl = document.getElementById('hasPhotoCount');
+  // Distinct in-stock categories count
+  const inStockCatIds = new Set(inStock.map(i => i.categoryId));
 
-  if (totalEl) totalEl.textContent = `${inStock.length} In-Stock Dishes`;
+  const totalEl = document.getElementById('statTotalInStock');
+  const missingEl = document.getElementById('statMissingPhotos');
+  const missingPctEl = document.getElementById('statMissingPct');
+  const completedEl = document.getElementById('statCompletedPhotos');
+  const catsEl = document.getElementById('statTotalCategories');
+
+  if (totalEl) totalEl.textContent = inStock.length;
   if (missingEl) missingEl.textContent = missingCount;
-  if (hasPhotoEl) hasPhotoEl.textContent = hasPhotoCount;
+  if (missingPctEl) missingPctEl.textContent = `${missingPct}% pending`;
+  if (completedEl) completedEl.textContent = completedCount;
+  if (catsEl) catsEl.textContent = inStockCatIds.size;
+
+  // Filter button count indicators
+  const filterAllCount = document.getElementById('filterAllCount');
+  const filterMissingCount = document.getElementById('filterMissingCount');
+  const filterHasPhotoCount = document.getElementById('filterHasPhotoCount');
+
+  if (filterAllCount) filterAllCount.textContent = inStock.length;
+  if (filterMissingCount) filterMissingCount.textContent = missingCount;
+  if (filterHasPhotoCount) filterHasPhotoCount.textContent = completedCount;
 }
 
-function setPhotoStatusFilter(filter) {
-  cameraState.photoStatusFilter = filter;
+function populateCategoryDropdown() {
+  const select = document.getElementById('dishCategoryFilter');
+  if (!select) return;
 
-  // Toggle button styles
-  const allBtn = document.getElementById('statusFilterAll');
-  const missingBtn = document.getElementById('statusFilterMissing');
-  const hasPhotoBtn = document.getElementById('statusFilterHasPhoto');
+  const inStock = getInStockDishes();
+  const currentVal = cameraState.activeCategory;
 
-  const activeClass = 'bg-[#0d2d24] text-[#ffdaa9] shadow-xs';
-  const inactiveClass = 'text-stone-600 hover:bg-white';
+  let html = `<option value="all">All Categories (${inStock.length})</option>`;
 
-  [allBtn, missingBtn, hasPhotoBtn].forEach(b => {
-    if (b) {
-      b.className = `px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap flex items-center gap-1 ${inactiveClass}`;
+  (cameraState.categories || []).forEach(cat => {
+    const count = inStock.filter(i => i.categoryId === cat.id).length;
+    if (count > 0) {
+      html += `<option value="${cat.id}">${cat.icon || '🍽️'} ${cat.name} (${count})</option>`;
     }
   });
 
-  if (filter === 'all' && allBtn) allBtn.className = `px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap ${activeClass}`;
-  if (filter === 'missing' && missingBtn) missingBtn.className = `px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap ${activeClass}`;
-  if (filter === 'hasPhoto' && hasPhotoBtn) hasPhotoBtn.className = `px-3 py-1.5 rounded-xl text-xs font-bold transition cursor-pointer whitespace-nowrap ${activeClass}`;
-
-  renderDishesGrid();
+  select.innerHTML = html;
+  select.value = currentVal;
 }
 
-function setCategoryFilter(catId) {
-  cameraState.activeCategory = catId;
-  renderCategoryPills();
-  renderDishesGrid();
-}
-
+// ==========================================================================
+// 3. SEARCH & FILTER CONTROLS
+// ==========================================================================
 function setupSearchListeners() {
   const searchInput = document.getElementById('dishSearchInput');
-  const clearBtn = document.getElementById('clearSearchBtn');
-
   if (searchInput) {
     searchInput.addEventListener('input', (e) => {
       cameraState.searchQuery = e.target.value.trim().toLowerCase();
-      if (clearBtn) {
-        if (cameraState.searchQuery) clearBtn.classList.remove('hidden');
-        else clearBtn.classList.add('hidden');
-      }
-      renderDishesGrid();
+      renderDishesTable();
     });
   }
 }
 
-function clearSearch() {
-  const searchInput = document.getElementById('dishSearchInput');
-  const clearBtn = document.getElementById('clearSearchBtn');
-  if (searchInput) searchInput.value = '';
-  if (clearBtn) clearBtn.classList.add('hidden');
-  cameraState.searchQuery = '';
-  renderDishesGrid();
+function handleCategoryFilterChange(catId) {
+  cameraState.activeCategory = catId;
+  renderDishesTable();
 }
 
-function resetAllFilters() {
+function setPhotoFilter(mode) {
+  cameraState.photoStatusFilter = mode;
+
+  const btnAll = document.getElementById('filterBtn-all');
+  const btnMissing = document.getElementById('filterBtn-missing');
+  const btnHasPhoto = document.getElementById('filterBtn-hasPhoto');
+
+  // Reset classes
+  if (btnAll) btnAll.className = 'px-2.5 py-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 font-bold text-xs flex items-center gap-1.5 shadow-xs transition cursor-pointer';
+  if (btnMissing) btnMissing.className = 'px-2.5 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-800 border border-rose-300 font-bold text-xs flex items-center gap-1.5 shadow-xs transition cursor-pointer';
+  if (btnHasPhoto) btnHasPhoto.className = 'px-2.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-300 font-bold text-xs flex items-center gap-1.5 shadow-xs transition cursor-pointer';
+
+  // Highlight active
+  if (mode === 'all' && btnAll) {
+    btnAll.className = 'px-2.5 py-2 rounded-xl bg-[#0d2d24] text-[#ffdaa9] font-bold text-xs flex items-center gap-1.5 shadow-xs transition cursor-pointer';
+  } else if (mode === 'missing' && btnMissing) {
+    btnMissing.className = 'px-2.5 py-2 rounded-xl bg-rose-700 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition cursor-pointer';
+  } else if (mode === 'hasPhoto' && btnHasPhoto) {
+    btnHasPhoto.className = 'px-2.5 py-2 rounded-xl bg-emerald-700 text-white font-bold text-xs flex items-center gap-1.5 shadow-sm transition cursor-pointer';
+  }
+
+  renderDishesTable();
+}
+
+function resetFilters() {
   cameraState.activeCategory = 'all';
   cameraState.photoStatusFilter = 'all';
-  clearSearch();
-  setPhotoStatusFilter('all');
-  renderCategoryPills();
-  renderDishesGrid();
+  cameraState.searchQuery = '';
+
+  const searchInput = document.getElementById('dishSearchInput');
+  const catSelect = document.getElementById('dishCategoryFilter');
+
+  if (searchInput) searchInput.value = '';
+  if (catSelect) catSelect.value = 'all';
+
+  setPhotoFilter('all');
+  renderDishesTable();
 }
 
 // ==========================================================================
-// 3. RENDER CATEGORY PILLS
+// 4. RENDER DISHES TABLE (Exact Match to Screenshot Media Layout)
 // ==========================================================================
-function renderCategoryPills() {
-  const container = document.getElementById('categoryPillsContainer');
-  if (!container) return;
+function renderDishesTable() {
+  const tbody = document.getElementById('dishesTableBody');
+  const emptyState = document.getElementById('dishesEmptyState');
+  if (!tbody) return;
 
-  const inStock = getInStockDishes();
-  const allCount = inStock.length;
-
-  let html = `
-    <button
-      onclick="setCategoryFilter('all')"
-      class="px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer flex items-center gap-1.5 ${
-        cameraState.activeCategory === 'all'
-          ? 'bg-[#0d2d24] text-[#ffdaa9] shadow-xs border border-[#dfb15b]/40'
-          : 'bg-[#faf9f5] text-stone-700 hover:bg-stone-100 border border-[#e6e2d6]'
-      }"
-    >
-      <span>🍽️ All Categories</span>
-      <span class="opacity-75 text-[10px] font-mono">(${allCount})</span>
-    </button>
-  `;
-
-  (cameraState.categories || []).forEach(cat => {
-    const catCount = inStock.filter(i => i.categoryId === cat.id).length;
-    const isSelected = cameraState.activeCategory === cat.id;
-
-    html += `
-      <button
-        onclick="setCategoryFilter('${cat.id}')"
-        class="px-3.5 py-1.5 rounded-xl text-xs font-bold whitespace-nowrap transition cursor-pointer flex items-center gap-1.5 ${
-          isSelected
-            ? 'bg-[#0d2d24] text-[#ffdaa9] shadow-xs border border-[#dfb15b]/40'
-            : 'bg-[#faf9f5] text-stone-700 hover:bg-stone-100 border border-[#e6e2d6]'
-        }"
-      >
-        <span>${cat.icon || '🍽️'}</span>
-        <span>${cat.name}</span>
-        <span class="opacity-75 text-[10px] font-mono">(${catCount})</span>
-      </button>
-    `;
-  });
-
-  container.innerHTML = html;
-}
-
-// ==========================================================================
-// 4. RENDER IN-STOCK DISHES GRID
-// ==========================================================================
-function renderDishesGrid() {
-  const grid = document.getElementById('dishesGrid');
-  const emptyState = document.getElementById('emptyDishesState');
-  const filterInfoBar = document.getElementById('filterInfoBar');
-  const filterInfoText = document.getElementById('filterInfoText');
-
-  if (!grid) return;
-
-  // 1. Filter: strictly in-stock items only
+  // 1. Strictly in-stock items
   let filtered = getInStockDishes();
 
   // 2. Category filter
@@ -267,20 +240,8 @@ function renderDishesGrid() {
     filtered = filtered.filter(i => (i.name || '').toLowerCase().includes(cameraState.searchQuery));
   }
 
-  // Filter info indicator bar
-  const isFiltered = cameraState.activeCategory !== 'all' || cameraState.photoStatusFilter !== 'all' || cameraState.searchQuery;
-  if (filterInfoBar && filterInfoText) {
-    if (isFiltered) {
-      filterInfoBar.classList.remove('hidden');
-      filterInfoText.textContent = `Showing ${filtered.length} in-stock dishes matching your filters.`;
-    } else {
-      filterInfoBar.classList.add('hidden');
-    }
-  }
-
-  // Handle empty state
   if (filtered.length === 0) {
-    grid.innerHTML = '';
+    tbody.innerHTML = '';
     if (emptyState) emptyState.classList.remove('hidden');
     return;
   }
@@ -289,107 +250,104 @@ function renderDishesGrid() {
 
   const currency = cameraState.settings.currencySymbol || '₹';
 
-  grid.innerHTML = filtered.map(item => {
+  tbody.innerHTML = filtered.map(item => {
     const hasPhoto = !isDishImageEmpty(item.image);
     const cat = (cameraState.categories || []).find(c => c.id === item.categoryId);
     const catName = cat ? cat.name : 'General';
-    const catIcon = cat ? (cat.icon || '🍽️') : '🍽️';
 
     return `
-      <div
-        id="dish-card-${item.id}"
-        class="bg-white rounded-3xl p-4 border transition-all shadow-xs hover:shadow-md flex flex-col justify-between space-y-3.5 ${
-          hasPhoto ? 'border-[#e6e2d6]' : 'border-rose-200 bg-rose-50/15 ring-1 ring-rose-200/60'
-        }"
-      >
-        <!-- Top Half: Dish Image Box -->
-        <div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden bg-stone-100 border border-[#e6e2d6] group">
+      <tr class="hover:bg-[#fbfaf6] transition border-b border-[#f0eee6]" id="dish-row-${item.id}">
+        
+        <!-- 1. Dish Name & Info -->
+        <td class="py-3.5 px-4 sm:px-6">
+          <div class="flex items-start gap-3">
+            <span class="veg-indicator mt-0.5" title="Pure Veg"></span>
+            <div>
+              <div class="font-bold text-sm text-[#0d2d24] leading-snug">
+                ${item.name}
+              </div>
+              <div class="text-[11px] text-stone-500 mt-0.5 line-clamp-1 max-w-sm">
+                ${item.description || 'Artisanal recipe prepared fresh.'}
+              </div>
+            </div>
+          </div>
+        </td>
+
+        <!-- 2. Photo Thumbnail -->
+        <td class="py-3.5 px-4 text-center whitespace-nowrap">
           ${hasPhoto ? `
-            <img
-              src="${item.image}"
-              alt="${item.name}"
-              loading="lazy"
-              class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-            />
-            <span class="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-400/30 text-[10px] font-bold backdrop-blur-xs flex items-center gap-1 shadow-sm">
-              <i class="fa-solid fa-check text-[9px]"></i>
+            <div class="w-12 h-12 rounded-xl overflow-hidden border border-[#e6e2d6] mx-auto shadow-2xs group relative cursor-pointer" onclick="openDishCamera('${item.id}')" title="Click to change photo">
+              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform" />
+              <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center text-white text-xs transition-opacity">
+                <i class="fa-solid fa-camera"></i>
+              </div>
+            </div>
+          ` : `
+            <div class="w-12 h-12 rounded-xl border border-dashed border-rose-300 bg-rose-50/70 flex flex-col items-center justify-center text-rose-500 mx-auto text-xs cursor-pointer hover:bg-rose-100 transition shadow-2xs" onclick="openDishCamera('${item.id}')" title="Take live photo">
+              <i class="fa-solid fa-camera text-sm"></i>
+              <span class="text-[8px] font-bold text-rose-700 mt-0.5">Missing</span>
+            </div>
+          `}
+        </td>
+
+        <!-- 3. Category Badge (Matches Screenshot Pill) -->
+        <td class="py-3.5 px-4 whitespace-nowrap">
+          <span class="px-2.5 py-1 rounded-full bg-[#f7f5ef] border border-[#e6e2d6] text-[11px] font-semibold text-stone-700 inline-block">
+            ${catName}
+          </span>
+        </td>
+
+        <!-- 4. Price -->
+        <td class="py-3.5 px-4 whitespace-nowrap">
+          <div class="font-extrabold text-[#0d2d24] text-sm font-sans">
+            ${currency}${item.price}
+          </div>
+        </td>
+
+        <!-- 5. Photo Status (Pill Badge) -->
+        <td class="py-3.5 px-4 text-center whitespace-nowrap">
+          ${hasPhoto ? `
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-300 shadow-2xs inline-flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
               <span>Live Photo</span>
             </span>
           ` : `
-            <div class="w-full h-full flex flex-col items-center justify-center p-4 text-center bg-gradient-to-b from-[#faf9f5] to-rose-50/40 border-2 border-dashed border-rose-300/80 rounded-2xl">
-              <div class="w-11 h-11 rounded-2xl bg-rose-100/80 text-rose-600 flex items-center justify-center text-lg mb-1.5 shadow-2xs">
-                <i class="fa-solid fa-camera"></i>
-              </div>
-              <span class="text-xs font-bold text-rose-700">No Photo Yet</span>
-              <span class="text-[10px] text-stone-500 mt-0.5">Tap below to capture live dish photo</span>
-            </div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-rose-50 text-rose-700 border border-rose-300 shadow-2xs inline-flex items-center gap-1.5 animate-pulse">
+              <span class="w-1.5 h-1.5 rounded-full bg-rose-500"></span>
+              <span>Need Photo</span>
+            </span>
           `}
+        </td>
 
-          <!-- Quick In-Stock Tag -->
-          <span class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-[#0d2d24]/85 text-[#ffdaa9] border border-[#dfb15b]/30 text-[9px] font-bold backdrop-blur-xs shadow-xs">
-            In-Stock
-          </span>
-        </div>
+        <!-- 6. Camera Actions (High Visibility Direct Buttons) -->
+        <td class="py-3.5 px-4 text-right whitespace-nowrap">
+          <div class="flex items-center justify-end gap-1.5">
+            <button
+              type="button"
+              onclick="openDishCamera('${item.id}')"
+              title="${hasPhoto ? 'Retake live photo' : 'Click photo for this dish'}"
+              class="px-3 py-1.5 rounded-xl font-bold text-xs flex items-center gap-1.5 transition shadow-xs cursor-pointer transform active:scale-95 ${
+                hasPhoto
+                  ? 'bg-[#0d2d24] hover:bg-[#153f33] text-[#ffdaa9]'
+                  : 'bg-gradient-to-r from-amber-500 via-[#dfb15b] to-amber-600 hover:brightness-105 text-[#09221b]'
+              }"
+            >
+              <i class="fa-solid fa-camera text-xs"></i>
+              <span>${hasPhoto ? 'Retake' : 'Take Photo'}</span>
+            </button>
 
-        <!-- Middle: Dish Details -->
-        <div class="space-y-1.5 min-w-0">
-          <div class="flex items-start justify-between gap-2">
-            <div class="min-w-0 flex-1">
-              <h3 class="font-serif font-bold text-sm sm:text-base text-[#0d2d24] leading-snug break-words">
-                ${item.name}
-              </h3>
-              <div class="flex items-center gap-1.5 mt-1 flex-wrap">
-                <span class="inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-lg bg-[#f7f5ef] text-stone-700 border border-[#e6e2d6]">
-                  <span>${catIcon}</span>
-                  <span class="truncate max-w-[120px]">${catName}</span>
-                </span>
-                ${item.isVeg ? `
-                  <span class="text-[10px] font-bold text-emerald-800 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200">
-                    Pure Veg
-                  </span>
-                ` : ''}
-              </div>
-            </div>
-
-            <!-- Price -->
-            <div class="text-right shrink-0">
-              <span class="font-serif font-black text-sm sm:text-base text-[#0d2d24]">
-                ${currency}${item.price}
-              </span>
-            </div>
+            <button
+              type="button"
+              onclick="triggerGalleryPick('${item.id}')"
+              title="Pick photo from gallery"
+              class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-stone-200 text-stone-700 flex items-center justify-center transition border border-[#e6e2d6] cursor-pointer shadow-2xs"
+            >
+              <i class="fa-solid fa-image text-xs"></i>
+            </button>
           </div>
-        </div>
+        </td>
 
-        <!-- Bottom: Primary Camera Capture Button -->
-        <div class="pt-2 border-t border-[#f0eee6] flex items-center gap-2">
-          
-          <!-- Big Shutter Trigger Button -->
-          <button
-            type="button"
-            onclick="openDishCamera('${item.id}')"
-            class="flex-1 py-2.5 px-3 rounded-xl font-extrabold text-xs flex items-center justify-center gap-2 transition shadow-sm cursor-pointer transform active:scale-98 ${
-              hasPhoto
-                ? 'bg-[#0d2d24] hover:bg-[#153f33] text-[#ffdaa9]'
-                : 'bg-gradient-to-r from-amber-500 via-[#dfb15b] to-amber-600 hover:brightness-105 text-[#09221b]'
-            }"
-          >
-            <i class="fa-solid fa-camera text-xs"></i>
-            <span>${hasPhoto ? 'Retake Photo' : 'Click Dish Photo'}</span>
-          </button>
-
-          <!-- Gallery Option Button -->
-          <button
-            type="button"
-            onclick="triggerGalleryPick('${item.id}')"
-            title="Upload photo from phone gallery"
-            class="w-10 h-10 rounded-xl bg-[#f7f5ef] hover:bg-stone-200 text-stone-700 flex items-center justify-center border border-[#e6e2d6] transition cursor-pointer shrink-0 shadow-2xs"
-          >
-            <i class="fa-solid fa-image text-xs"></i>
-          </button>
-
-        </div>
-
-      </div>
+      </tr>
     `;
   }).join('');
 }
@@ -403,8 +361,6 @@ async function openDishCamera(itemId) {
 
   cameraState.activeCapturingDish = item;
 
-  // On Mobile, if getUserMedia is restricted or user prefers native,
-  // we check if browser supports mediaDevices.
   const modal = document.getElementById('liveCameraModal');
   const modalDishName = document.getElementById('cameraModalDishName');
   const video = document.getElementById('cameraVideo');
@@ -415,7 +371,6 @@ async function openDishCamera(itemId) {
 
   if (modalDishName) modalDishName.textContent = item.name;
 
-  // Reset to live mode
   if (video) video.classList.remove('hidden');
   if (canvas) canvas.classList.add('hidden');
   if (framingGrid) framingGrid.classList.remove('hidden');
@@ -429,7 +384,7 @@ async function openDishCamera(itemId) {
       await startCameraStream();
       return;
     } catch (err) {
-      console.warn('Live WebRTC camera failed, falling back to native shutter input:', err);
+      console.warn('WebRTC camera error, falling back to native shutter input:', err);
       if (modal) modal.classList.add('hidden');
     }
   }
@@ -442,7 +397,6 @@ async function startCameraStream() {
   const video = document.getElementById('cameraVideo');
   if (!video) return;
 
-  // Stop any existing stream
   stopCameraStream();
 
   const constraints = {
@@ -472,7 +426,7 @@ function stopCameraStream() {
 function toggleCameraFacing() {
   cameraState.facingMode = cameraState.facingMode === 'environment' ? 'user' : 'environment';
   startCameraStream().catch(err => {
-    showToast('Could not switch camera facing: ' + err.message, 'warning');
+    showToast('Could not flip camera: ' + err.message, 'warning');
   });
 }
 
@@ -483,7 +437,6 @@ function closeLiveCameraModal() {
   cameraState.activeCapturingDish = null;
 }
 
-// Capture current video frame snapshot
 function captureFrameSnapshot() {
   const video = document.getElementById('cameraVideo');
   const canvas = document.getElementById('cameraCapturedCanvas');
@@ -502,7 +455,6 @@ function captureFrameSnapshot() {
   const ctx = canvas.getContext('2d');
   ctx.drawImage(video, 0, 0, width, height);
 
-  // Switch display from video to frozen canvas
   video.classList.add('hidden');
   canvas.classList.remove('hidden');
   if (framingGrid) framingGrid.classList.add('hidden');
@@ -510,7 +462,6 @@ function captureFrameSnapshot() {
   if (liveControls) liveControls.classList.add('hidden');
   if (reviewControls) reviewControls.classList.remove('hidden');
 
-  // Trigger sound / flash visual
   try {
     confetti({ particleCount: 15, spread: 40, origin: { y: 0.8 } });
   } catch (e) {}
@@ -532,7 +483,7 @@ function retakeFrameSnapshot() {
 }
 
 // ==========================================================================
-// 6. NATIVE DEVICE CAMERA & GALLERY PICK
+// 6. NATIVE DEVICE CAMERA & GALLERY INPUTS
 // ==========================================================================
 function triggerNativeFileInput(itemId) {
   if (itemId) {
@@ -563,14 +514,13 @@ async function handleNativePhotoSelected(e) {
   if (!file) return;
 
   if (!cameraState.activeCapturingDish) {
-    showToast('Please select a dish to update its photo', 'warning');
+    showToast('Please select a dish first', 'warning');
     return;
   }
 
   await processAndUploadImageBlob(file, cameraState.activeCapturingDish);
 }
 
-// Confirm captured canvas frame
 async function confirmAndUploadPhoto() {
   const canvas = document.getElementById('cameraCapturedCanvas');
   const dish = cameraState.activeCapturingDish;
@@ -598,7 +548,7 @@ async function confirmAndUploadPhoto() {
 
     if (confirmBtn) {
       confirmBtn.disabled = false;
-      confirmBtn.innerHTML = '<i class="fa-solid fa-cloud-arrow-up text-sm"></i><span>Upload & Save to Menu</span>';
+      confirmBtn.innerHTML = '<i class="fa-solid fa-cloud-arrow-up text-sm"></i><span>Upload to ImgBB & Save</span>';
     }
   }, 'image/jpeg', 0.88);
 }
@@ -679,8 +629,8 @@ async function processAndUploadImageBlob(rawFileOrBlob, dish) {
 
     // 4. Update memory state
     dish.image = uploadedUrl;
-    renderDishesGrid();
-    updateMetricBadges();
+    renderDishesTable();
+    updateMetricsCards();
 
     showToast(`✓ Photo for "${dish.name}" published live!`, 'success');
 
@@ -696,7 +646,7 @@ async function processAndUploadImageBlob(rawFileOrBlob, dish) {
   }
 }
 
-// Update ONLY the image field in Firebase and Server (never touches stock, price, etc.)
+// Update ONLY the image field in Firebase and Server (never touches stock, price, or any other field)
 async function saveDishImageUpdate(itemId, imageUrl) {
   // 1. Update Firebase Realtime Database
   if (window.firebase && firebase.apps.length && firebase.database) {
@@ -731,7 +681,7 @@ async function saveDishImageUpdate(itemId, imageUrl) {
 }
 
 // ==========================================================================
-// 8. TOAST NOTIFICATION UTILITY
+// 8. TOAST NOTIFICATIONS
 // ==========================================================================
 function showToast(message, type = 'info') {
   const container = document.getElementById('toastContainer');
