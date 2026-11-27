@@ -1159,8 +1159,17 @@ function renderDishesTable() {
 
     return `
       <tr class="hover:bg-[#fbfaf6] transition">
+        <!-- Row Selection Checkbox -->
+        <td class="py-3.5 pl-4 pr-1 w-8">
+          <input
+            type="checkbox"
+            class="dish-row-cb w-4 h-4 rounded accent-[#0d2d24] cursor-pointer"
+            data-dish-id="${item.id}"
+            onchange="updateFloatingBulkBar()"
+          />
+        </td>
         <!-- Dish Name & Info -->
-        <td class="py-3.5 px-4 sm:px-6">
+        <td class="py-3.5 px-3 sm:px-4">
           <div class="flex items-start gap-3">
             <span class="veg-indicator mt-0.5" title="Pure Veg"></span>
             <div>
@@ -1683,35 +1692,41 @@ function renderCategoriesGrid() {
     const isCatShown = cat.isShown !== false && !cat.isHidden;
 
     return `
-      <div class="bg-white rounded-2xl p-3.5 sm:p-4 border ${isCatShown ? 'border-[#e6e2d6]' : 'border-stone-300 bg-stone-50/70 opacity-80'} shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 sm:gap-3 hover:border-[#dfb15b] transition">
+      <div class="bg-white rounded-2xl p-4 border ${isCatShown ? 'border-[#e6e2d6]' : 'border-stone-300 bg-stone-50/70 opacity-80'} shadow-xs flex flex-col justify-between gap-3.5 hover:border-[#dfb15b] transition">
         
-        <!-- Top (Mobile) / Left (Desktop): Index + Category Name & Subtitle -->
-        <div class="flex items-center gap-3 min-w-0 w-full sm:w-auto">
-          ${cat.defaultImage ? `
-          <img src="${cat.defaultImage}" alt="" class="w-8 h-8 rounded-xl object-cover border border-[#e6e2d6] shrink-0" />
-          ` : `
-          <div class="w-8 h-8 rounded-xl ${isCatShown ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-stone-100 text-stone-500 border-stone-200'} font-bold text-xs flex items-center justify-center border shrink-0 shadow-xs">
-            ${index + 1}
-          </div>
-          `}
-          <div class="min-w-0 flex-1">
-            <h4 class="font-bold text-sm sm:text-base ${isCatShown ? 'text-[#0d2d24]' : 'text-stone-500 line-through decoration-stone-400'} truncate">
-              ${cat.name}
-            </h4>
-            <div class="text-[11px] text-stone-500 mt-0.5 flex items-center flex-wrap gap-1">
-              <span>Section • <strong class="${isCatShown ? 'text-emerald-700' : 'text-stone-500'}">${totalInCat} dishes</strong></span>
-              ${soldOutInCat > 0 ? `<span class="text-rose-600 font-semibold ml-1">• ${soldOutInCat} Sold Out</span>` : ''}
-              ${cat.defaultImage ? `<span class="text-[#0d2d24] font-semibold ml-1">• Category image set</span>` : ''}
-              ${!isCatShown ? `<span class="text-amber-800 font-bold ml-1 px-1.5 py-0.2 rounded bg-amber-100 border border-amber-300 text-[10px]">Hidden from Menu</span>` : ''}
+        <!-- Row 1: Full-Width Category Header (Image + Prominent Name + Subtitle + Count Badges) -->
+        <div class="flex items-start justify-between gap-3 w-full">
+          <div class="flex items-center gap-3 min-w-0 flex-1">
+            ${cat.defaultImage ? `
+            <img src="${cat.defaultImage}" alt="${cat.name}" class="w-10 h-10 rounded-xl object-cover border border-[#e6e2d6] shrink-0 shadow-xs" />
+            ` : `
+            <div class="w-10 h-10 rounded-xl ${isCatShown ? 'bg-amber-50 text-amber-800 border-amber-200' : 'bg-stone-100 text-stone-500 border-stone-200'} font-bold text-sm flex items-center justify-center border shrink-0 shadow-xs">
+              ${index + 1}
+            </div>
+            `}
+            <div class="min-w-0 flex-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <h4 class="font-serif font-bold text-base sm:text-lg ${isCatShown ? 'text-[#0d2d24]' : 'text-stone-500 line-through decoration-stone-400'}">
+                  ${cat.name}
+                </h4>
+                ${!isCatShown ? `<span class="text-amber-800 font-bold px-1.5 py-0.5 rounded bg-amber-100 border border-amber-300 text-[10px]">Hidden</span>` : ''}
+              </div>
+              ${cat.subtitle ? `<p class="text-xs text-stone-500 line-clamp-1 mt-0.5">${cat.subtitle}</p>` : ''}
+              <div class="text-[11px] text-stone-500 mt-1 flex items-center flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded-full font-bold ${isCatShown ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-stone-100 text-stone-600 border border-stone-200'}">${totalInCat} dishes</span>
+                ${soldOutInCat > 0 ? `<span class="px-2 py-0.5 rounded-full font-bold bg-rose-50 text-rose-700 border border-rose-200">${soldOutInCat} Sold Out</span>` : ''}
+                ${cat.defaultImage ? `<span class="text-[#0d2d24] font-medium text-[10px]"><i class="fa-solid fa-image mr-1"></i>Image set</span>` : ''}
+              </div>
             </div>
           </div>
         </div>
 
-        <!-- Bottom (Mobile) / Right (Desktop): Move Controls, Shown/Unshown Button, Edit, Delete -->
-        <div class="flex items-center justify-between sm:justify-end gap-1.5 w-full sm:w-auto pt-2.5 sm:pt-0 border-t sm:border-t-0 border-[#f0eee6] shrink-0">
+        <!-- Row 2: Action Controls Toolbar (Full Width, Never Compresses Category Name) -->
+        <div class="flex items-center justify-between gap-2 w-full pt-3 border-t border-[#f0eee6] flex-wrap">
           
-          <!-- Move Order Box [ Number Input ] [ Move Button ] [ ↑ ] [ ↓ ] (Matches Screenshot media_1791288676413.png) -->
+          <!-- Move Order Box [ Number Input ] [ Move Button ] [ ↑ ] [ ↓ ] -->
           <div class="flex items-center gap-1 bg-[#f7f5ef] border border-[#e6e2d6] rounded-xl p-1 text-xs">
+            <span class="text-[10px] text-stone-400 font-bold px-1">#</span>
             <input
               type="number"
               id="catPosInput-${cat.id}"
@@ -1724,18 +1739,19 @@ function renderCategoriesGrid() {
             <button
               onclick="handleCategoryMoveInput('${cat.id}')"
               title="Move category to this position"
-              class="px-2 py-1 rounded-lg bg-[#0d2d24] hover:bg-[#153f33] text-[#ffdaa9] font-bold text-[10px] transition shadow-xs"
+              class="px-2 py-1 rounded-lg bg-[#0d2d24] hover:bg-[#153f33] text-[#ffdaa9] font-bold text-[10px] transition shadow-xs cursor-pointer"
             >
               Move
             </button>
-            <button onclick="moveCategory('${cat.id}', -1)" title="Move up" class="p-1 hover:text-[#0d2d24] text-stone-500">
+            <button onclick="moveCategory('${cat.id}', -1)" title="Move up" class="p-1 hover:text-[#0d2d24] text-stone-500 cursor-pointer">
               <i class="fa-solid fa-arrow-up text-[10px]"></i>
             </button>
-            <button onclick="moveCategory('${cat.id}', 1)" title="Move down" class="p-1 hover:text-[#0d2d24] text-stone-500">
+            <button onclick="moveCategory('${cat.id}', 1)" title="Move down" class="p-1 hover:text-[#0d2d24] text-stone-500 cursor-pointer">
               <i class="fa-solid fa-arrow-down text-[10px]"></i>
             </button>
           </div>
 
+          <!-- Actions Group (Bulk Stock, Shown/Hidden, Badges, Image, Edit, Delete) -->
           <div class="flex items-center gap-1.5 flex-wrap">
             <!-- Bulk Stock Action Dropdown -->
             <div class="relative inline-block" id="bulkStockDropdownWrap-${cat.id}">
@@ -1780,20 +1796,20 @@ function renderCategoriesGrid() {
               <span>${isCatShown ? 'Shown' : 'Unshown'}</span>
             </button>
 
-            <button onclick="openBulkBadgesModal('${cat.id}')" title="Bulk edit dish badges for ${cat.name}" class="w-8 h-8 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 flex items-center justify-center transition shadow-xs">
+            <button onclick="openBulkBadgesModal('${cat.id}')" title="Bulk edit dish badges for ${cat.name}" class="w-8 h-8 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 flex items-center justify-center transition shadow-xs cursor-pointer">
               <i class="fa-solid fa-tags text-xs"></i>
             </button>
-            <button onclick="openBulkCategoryImageModal('${cat.id}')" title="Set same image on all dishes in this category" class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-[#ffdaa9] text-stone-700 hover:text-[#0d2d24] flex items-center justify-center transition border border-[#e6e2d6]">
+            <button onclick="openBulkCategoryImageModal('${cat.id}')" title="Set same image on all dishes in this category" class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-[#ffdaa9] text-stone-700 hover:text-[#0d2d24] flex items-center justify-center transition border border-[#e6e2d6] cursor-pointer">
               <i class="fa-solid fa-images text-xs"></i>
             </button>
 
             <!-- Edit Button -->
-            <button onclick="openEditCategoryModal('${cat.id}')" title="Edit Category" class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-[#ffdaa9] text-stone-700 hover:text-[#0d2d24] flex items-center justify-center transition border border-[#e6e2d6]">
+            <button onclick="openEditCategoryModal('${cat.id}')" title="Edit Category" class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-[#ffdaa9] text-stone-700 hover:text-[#0d2d24] flex items-center justify-center transition border border-[#e6e2d6] cursor-pointer">
               <i class="fa-solid fa-pen-to-square text-xs"></i>
             </button>
 
             <!-- Delete Button -->
-            <button onclick="deleteCategory('${cat.id}', '${cat.name.replace(/'/g, "\\'")}', ${totalInCat})" title="Delete Category" class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-rose-100 text-stone-700 hover:text-rose-600 flex items-center justify-center transition border border-[#e6e2d6]">
+            <button onclick="deleteCategory('${cat.id}', '${cat.name.replace(/'/g, "\\'")}', ${totalInCat})" title="Delete Category" class="w-8 h-8 rounded-xl bg-[#f7f5ef] hover:bg-rose-100 text-stone-700 hover:text-rose-600 flex items-center justify-center transition border border-[#e6e2d6] cursor-pointer">
               <i class="fa-solid fa-trash text-xs"></i>
             </button>
           </div>
@@ -3386,4 +3402,363 @@ function triggerAdminPrint() {
       setTimeout(() => win.print(), 600);
     });
   }
+}
+
+// ================= BULK MENU & CATEGORY ASSIGNMENT CONTROLLER =================
+let currentBulkMenuMode = 'categories';
+
+function openBulkMenuAssignModal() {
+  const modal = document.getElementById('bulkMenuAssignModal');
+  if (!modal) return;
+
+  const menus = getAvailableMenus();
+  const activeId = getActiveMenuId();
+
+  // Populate target menu select
+  const menuSel = document.getElementById('bulkMenuTargetSelect');
+  if (menuSel) {
+    menuSel.innerHTML = menus.map(m => `
+      <option value="${m.id}" ${m.id === activeId ? 'selected' : ''}>${m.name}</option>
+    `).join('');
+  }
+
+  // Populate category filter in dishes mode
+  const catFilter = document.getElementById('bulkMenuDishCategoryFilter');
+  if (catFilter) {
+    catFilter.innerHTML = '<option value="all">All Categories</option>' + (adminState.categories || []).map(c => `
+      <option value="${c.id}">${c.name}</option>
+    `).join('');
+  }
+
+  switchBulkMenuMode('categories');
+  modal.classList.remove('hidden');
+}
+
+function closeBulkMenuAssignModal() {
+  const modal = document.getElementById('bulkMenuAssignModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+function switchBulkMenuMode(mode) {
+  currentBulkMenuMode = mode;
+  const catPane = document.getElementById('bulkMenuMode-categories');
+  const dishPane = document.getElementById('bulkMenuMode-dishes');
+  const catBtn = document.getElementById('bulkMenuTabBtn-categories');
+  const dishBtn = document.getElementById('bulkMenuTabBtn-dishes');
+
+  if (mode === 'categories') {
+    if (catPane) catPane.classList.remove('hidden');
+    if (dishPane) dishPane.classList.add('hidden');
+    if (catBtn) catBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold transition bg-white text-[#0d2d24] shadow-xs cursor-pointer';
+    if (dishBtn) dishBtn.className = 'px-3 py-1 rounded-lg text-xs font-semibold transition text-stone-600 hover:text-stone-900 cursor-pointer';
+    renderBulkMenuCategoryList();
+  } else {
+    if (catPane) catPane.classList.add('hidden');
+    if (dishPane) dishPane.classList.remove('hidden');
+    if (catBtn) catBtn.className = 'px-3 py-1 rounded-lg text-xs font-semibold transition text-stone-600 hover:text-stone-900 cursor-pointer';
+    if (dishBtn) dishBtn.className = 'px-3 py-1 rounded-lg text-xs font-bold transition bg-white text-[#0d2d24] shadow-xs cursor-pointer';
+    renderBulkMenuDishList();
+  }
+}
+
+function onBulkMenuTargetChange() {
+  if (currentBulkMenuMode === 'categories') {
+    renderBulkMenuCategoryList();
+  } else {
+    renderBulkMenuDishList();
+  }
+}
+
+// Render Categories List with in-menu counts
+function renderBulkMenuCategoryList() {
+  const container = document.getElementById('bulkMenuCategoryListContainer');
+  if (!container) return;
+
+  const targetMenuId = (document.getElementById('bulkMenuTargetSelect') || {}).value || getActiveMenuId();
+  const menus = getAvailableMenus();
+  const targetMenu = menus.find(m => m.id === targetMenuId) || { name: 'Target Menu' };
+
+  container.innerHTML = (adminState.categories || []).map(cat => {
+    const catItems = (adminState.items || []).filter(i => i.categoryId === cat.id);
+    const inMenuCount = catItems.filter(i => (i.menuIds || ['menu-regular']).includes(targetMenuId)).length;
+    const isFull = catItems.length > 0 && inMenuCount === catItems.length;
+    const isPartial = inMenuCount > 0 && inMenuCount < catItems.length;
+
+    const badgeColor = isFull ? 'bg-emerald-100 text-emerald-800 border-emerald-300' :
+                       isPartial ? 'bg-amber-100 text-amber-900 border-amber-300' :
+                       'bg-stone-100 text-stone-600 border-stone-200';
+
+    return `
+      <label class="flex items-center gap-3 p-3 bg-white hover:bg-purple-50/40 rounded-2xl border border-stone-200 transition cursor-pointer">
+        <input
+          type="checkbox"
+          class="bulk-menu-cat-cb w-4 h-4 rounded accent-purple-700 cursor-pointer"
+          data-cat-id="${cat.id}"
+          onchange="updateBulkMenuCatCountLabel()"
+        />
+        <div class="flex-1 min-w-0">
+          <div class="font-bold text-stone-900 text-xs truncate">
+            ${cat.icon || '📁'} ${cat.name}
+          </div>
+          <div class="flex items-center gap-1.5 mt-0.5">
+            <span class="text-[10px] font-bold px-1.5 py-0.2 rounded-full border ${badgeColor}">
+              ${inMenuCount}/${catItems.length} in ${targetMenu.badge || targetMenu.name}
+            </span>
+          </div>
+        </div>
+      </label>
+    `;
+  }).join('');
+
+  updateBulkMenuCatCountLabel();
+}
+
+function updateBulkMenuCatCountLabel() {
+  const checked = document.querySelectorAll('.bulk-menu-cat-cb:checked').length;
+  const label = document.getElementById('bulkMenuCatSelectedCountLabel');
+  if (label) label.textContent = `(${checked} selected)`;
+}
+
+function toggleSelectAllBulkMenuCategories(checked) {
+  document.querySelectorAll('.bulk-menu-cat-cb').forEach(cb => cb.checked = checked);
+  updateBulkMenuCatCountLabel();
+}
+
+// Execute Bulk Category Add/Remove
+async function executeBulkCategoryMenuAction(action) {
+  const targetMenuId = (document.getElementById('bulkMenuTargetSelect') || {}).value;
+  if (!targetMenuId) return;
+
+  const menus = getAvailableMenus();
+  const targetMenu = menus.find(m => m.id === targetMenuId) || { name: 'Target Menu' };
+
+  const checkedBoxes = Array.from(document.querySelectorAll('.bulk-menu-cat-cb:checked'));
+  if (checkedBoxes.length === 0) {
+    alert('Please select at least one category.');
+    return;
+  }
+
+  const selectedCatIds = checkedBoxes.map(cb => cb.dataset.catId);
+  let affectedDishesCount = 0;
+
+  (adminState.items || []).forEach(dish => {
+    if (selectedCatIds.includes(dish.categoryId)) {
+      if (!dish.menuIds || !Array.isArray(dish.menuIds)) {
+        dish.menuIds = ['menu-regular'];
+      }
+      if (action === 'add') {
+        if (!dish.menuIds.includes(targetMenuId)) {
+          dish.menuIds.push(targetMenuId);
+          affectedDishesCount++;
+        }
+      } else if (action === 'remove') {
+        if (dish.menuIds.includes(targetMenuId)) {
+          dish.menuIds = dish.menuIds.filter(id => id !== targetMenuId);
+          if (dish.menuIds.length === 0) dish.menuIds = ['menu-regular'];
+          affectedDishesCount++;
+        }
+      }
+    }
+  });
+
+  renderBulkMenuCategoryList();
+  renderDishesTable();
+  updateActiveMenuSwitcherUI();
+  showAdminToast(`✓ ${affectedDishesCount} dishes in ${selectedCatIds.length} categories ${action === 'add' ? 'added to' : 'removed from'} ${targetMenu.name}!`, 'success');
+
+  await pushStateToFirebase();
+  publishDraftToFirebase();
+}
+
+// Render Dishes List for Dishes Tab
+function renderBulkMenuDishList() {
+  const container = document.getElementById('bulkMenuDishListContainer');
+  if (!container) return;
+
+  const targetMenuId = (document.getElementById('bulkMenuTargetSelect') || {}).value || getActiveMenuId();
+  const catFilter = (document.getElementById('bulkMenuDishCategoryFilter') || {}).value || 'all';
+  const currency = adminState.settings.currencySymbol || '₹';
+
+  let filtered = adminState.items || [];
+  if (catFilter !== 'all') {
+    filtered = filtered.filter(i => i.categoryId === catFilter);
+  }
+
+  const searchInput = (document.getElementById('bulkMenuDishSearchInput') || {}).value || '';
+  if (searchInput.trim()) {
+    const q = searchInput.trim().toLowerCase();
+    filtered = filtered.filter(i => i.name.toLowerCase().includes(q));
+  }
+
+  container.innerHTML = filtered.map(dish => {
+    const inTarget = (dish.menuIds || ['menu-regular']).includes(targetMenuId);
+    const catObj = (adminState.categories || []).find(c => c.id === dish.categoryId);
+
+    return `
+      <label class="flex items-center gap-2.5 p-2 hover:bg-purple-50/50 rounded-xl cursor-pointer transition">
+        <input
+          type="checkbox"
+          class="bulk-menu-dish-cb w-4 h-4 rounded accent-purple-700 cursor-pointer"
+          data-dish-id="${dish.id}"
+          onchange="updateBulkMenuDishCountLabel()"
+        />
+        <div class="flex-1 min-w-0 flex items-center justify-between gap-2">
+          <div class="truncate">
+            <span class="font-bold text-stone-900 text-xs">${dish.name}</span>
+            <span class="text-[10px] text-stone-500 ml-1 font-medium">(${catObj ? catObj.name : ''})</span>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="text-xs font-bold text-emerald-800">${currency}${dish.price}</span>
+            <span class="text-[10px] font-bold px-1.5 py-0.2 rounded-full border ${inTarget ? 'bg-emerald-50 text-emerald-800 border-emerald-300' : 'bg-stone-100 text-stone-500 border-stone-200'}">
+              ${inTarget ? 'In Menu' : 'Not In Menu'}
+            </span>
+          </div>
+        </div>
+      </label>
+    `;
+  }).join('');
+
+  updateBulkMenuDishCountLabel();
+}
+
+function filterBulkMenuDishListItems() {
+  renderBulkMenuDishList();
+}
+
+function updateBulkMenuDishCountLabel() {
+  const checked = document.querySelectorAll('.bulk-menu-dish-cb:checked').length;
+  const label = document.getElementById('bulkMenuDishSelectedCountLabel');
+  if (label) label.textContent = `${checked} dishes selected`;
+}
+
+function toggleSelectAllBulkMenuDishes(checked) {
+  document.querySelectorAll('.bulk-menu-dish-cb').forEach(cb => cb.checked = checked);
+  updateBulkMenuDishCountLabel();
+}
+
+// Execute Bulk Dishes Add/Remove
+async function executeBulkDishesMenuAction(action) {
+  const targetMenuId = (document.getElementById('bulkMenuTargetSelect') || {}).value;
+  if (!targetMenuId) return;
+
+  const menus = getAvailableMenus();
+  const targetMenu = menus.find(m => m.id === targetMenuId) || { name: 'Target Menu' };
+
+  const checkedBoxes = Array.from(document.querySelectorAll('.bulk-menu-dish-cb:checked'));
+  if (checkedBoxes.length === 0) {
+    alert('Please select at least one dish.');
+    return;
+  }
+
+  const selectedDishIds = checkedBoxes.map(cb => cb.dataset.dishId);
+  let count = 0;
+
+  (adminState.items || []).forEach(dish => {
+    if (selectedDishIds.includes(dish.id)) {
+      if (!dish.menuIds || !Array.isArray(dish.menuIds)) {
+        dish.menuIds = ['menu-regular'];
+      }
+      if (action === 'add') {
+        if (!dish.menuIds.includes(targetMenuId)) {
+          dish.menuIds.push(targetMenuId);
+          count++;
+        }
+      } else if (action === 'remove') {
+        if (dish.menuIds.includes(targetMenuId)) {
+          dish.menuIds = dish.menuIds.filter(id => id !== targetMenuId);
+          if (dish.menuIds.length === 0) dish.menuIds = ['menu-regular'];
+          count++;
+        }
+      }
+    }
+  });
+
+  renderBulkMenuDishList();
+  renderDishesTable();
+  updateActiveMenuSwitcherUI();
+  showAdminToast(`✓ ${selectedDishIds.length} dishes ${action === 'add' ? 'added to' : 'removed from'} ${targetMenu.name}!`, 'success');
+
+  await pushStateToFirebase();
+  publishDraftToFirebase();
+}
+
+// ================= TABLE ROW SELECTION & FLOATING ACTION BAR =================
+function toggleSelectAllTableDishes(checked) {
+  document.querySelectorAll('.dish-row-cb').forEach(cb => cb.checked = checked);
+  updateFloatingBulkBar();
+}
+
+function updateFloatingBulkBar() {
+  const checked = document.querySelectorAll('.dish-row-cb:checked');
+  const bar = document.getElementById('floatingBulkMenuBar');
+  const countEl = document.getElementById('floatingSelectedCount');
+  const menuSel = document.getElementById('floatingTargetMenuSelect');
+
+  if (checked.length > 0) {
+    if (bar) bar.classList.remove('hidden');
+    if (countEl) countEl.textContent = checked.length;
+
+    // Populate target menu select if needed
+    if (menuSel && menuSel.children.length === 0) {
+      const menus = getAvailableMenus();
+      const activeId = getActiveMenuId();
+      menuSel.innerHTML = menus.map(m => `
+        <option value="${m.id}" ${m.id === activeId ? 'selected' : ''}>${m.name}</option>
+      `).join('');
+    }
+  } else {
+    if (bar) bar.classList.add('hidden');
+    const selectAllCb = document.getElementById('selectAllDishesTableCb');
+    if (selectAllCb) selectAllCb.checked = false;
+  }
+}
+
+function deselectAllTableDishes() {
+  document.querySelectorAll('.dish-row-cb').forEach(cb => cb.checked = false);
+  const selectAllCb = document.getElementById('selectAllDishesTableCb');
+  if (selectAllCb) selectAllCb.checked = false;
+  const bar = document.getElementById('floatingBulkMenuBar');
+  if (bar) bar.classList.add('hidden');
+}
+
+async function executeFloatingBulkMenuAction(action) {
+  const menuSel = document.getElementById('floatingTargetMenuSelect');
+  const targetMenuId = menuSel ? menuSel.value : getActiveMenuId();
+
+  const menus = getAvailableMenus();
+  const targetMenu = menus.find(m => m.id === targetMenuId) || { name: 'Target Menu' };
+
+  const checked = Array.from(document.querySelectorAll('.dish-row-cb:checked'));
+  if (checked.length === 0) return;
+
+  const selectedIds = checked.map(cb => cb.dataset.dishId);
+  let count = 0;
+
+  (adminState.items || []).forEach(dish => {
+    if (selectedIds.includes(dish.id)) {
+      if (!dish.menuIds || !Array.isArray(dish.menuIds)) {
+        dish.menuIds = ['menu-regular'];
+      }
+      if (action === 'add') {
+        if (!dish.menuIds.includes(targetMenuId)) {
+          dish.menuIds.push(targetMenuId);
+          count++;
+        }
+      } else if (action === 'remove') {
+        if (dish.menuIds.includes(targetMenuId)) {
+          dish.menuIds = dish.menuIds.filter(id => id !== targetMenuId);
+          if (dish.menuIds.length === 0) dish.menuIds = ['menu-regular'];
+          count++;
+        }
+      }
+    }
+  });
+
+  deselectAllTableDishes();
+  renderDishesTable();
+  updateActiveMenuSwitcherUI();
+  showAdminToast(`✓ ${selectedIds.length} dishes ${action === 'add' ? 'added to' : 'removed from'} ${targetMenu.name}!`, 'success');
+
+  await pushStateToFirebase();
+  publishDraftToFirebase();
 }
