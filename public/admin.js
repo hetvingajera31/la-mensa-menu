@@ -3265,14 +3265,16 @@ function renderAdminPrintPreview() {
   let filteredItems = (adminState.items || []).filter(item => {
     if (menuVal === 'all') return true;
     const targetMenu = menuVal === 'active' ? activeId : menuVal;
-    const mIds = item.menuIds || ['menu-regular'];
+    const mIds = (item.menuIds && Array.isArray(item.menuIds) && item.menuIds.length > 0)
+      ? item.menuIds
+      : ['menu-regular', 'menu-special'];
     return mIds.includes(targetMenu);
   });
 
   if (stockVal === 'instock') {
-    filteredItems = filteredItems.filter(i => i.isAvailable !== false);
+    filteredItems = filteredItems.filter(i => i.isAvailable !== false && i.isAvailable !== 'false' && i.inStock !== false);
   } else if (stockVal === 'soldout') {
-    filteredItems = filteredItems.filter(i => i.isAvailable === false);
+    filteredItems = filteredItems.filter(i => i.isAvailable === false || i.isAvailable === 'false' || i.inStock === false);
   }
 
   if (catVal !== 'all') {

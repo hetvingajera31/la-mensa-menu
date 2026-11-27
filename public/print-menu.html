@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="firebase-config.js?v=2.4"></script>
 
   <style>
     @media print {
@@ -169,15 +170,44 @@
       items: []
     };
 
+    function isItemInStock(item) {
+      if (!item) return false;
+      if (item.isAvailable === false || item.isAvailable === 'false' || item.inStock === false) {
+        return false;
+      }
+      return true;
+    }
+
     async function loadData() {
-      try {
-        const res = await fetch('/api/data?t=' + Date.now());
-        const json = await res.json();
-        if (json && json.success && json.data) {
-          appData = json.data;
+      const cfg = window.FIREBASE_CONFIG;
+      let loaded = false;
+
+      // 1. Direct fetch from Firebase RTDB (Live Cloud Database)
+      if (cfg && cfg.databaseURL) {
+        try {
+          const fbRes = await fetch(`${cfg.databaseURL}/menu.json?t=${Date.now()}`);
+          const cloudData = await fbRes.json();
+          if (cloudData && cloudData.items && cloudData.items.length) {
+            appData = cloudData;
+            loaded = true;
+            console.log('⚡ Print Menu loaded from Firebase Cloud:', appData.items.length, 'items');
+          }
+        } catch (e) {
+          console.warn('Firebase direct load error in print-menu:', e);
         }
-      } catch (e) {
-        console.error('Failed to load local data:', e);
+      }
+
+      // 2. Fallback to Express backend /api/data
+      if (!loaded) {
+        try {
+          const res = await fetch('/api/data?t=' + Date.now());
+          const json = await res.json();
+          if (json && json.success && json.data) {
+            appData = json.data;
+          }
+        } catch (e) {
+          console.error('Failed to load local data:', e);
+        }
       }
 
       // Populate menus dropdown
@@ -233,19 +263,21 @@
       const activeMenuId = s.activeMenuId || 'menu-regular';
       const currency = s.currencySymbol || '₹';
 
-      // Filter by menu
+      // Filter by menu: if item has no menuIds array or empty, treat as available on all menus
       let filteredItems = (appData.items || []).filter(item => {
         if (menuVal === 'all') return true;
         const targetMenu = menuVal === 'active' ? activeMenuId : menuVal;
-        const mIds = item.menuIds || ['menu-regular'];
+        const mIds = (item.menuIds && Array.isArray(item.menuIds) && item.menuIds.length > 0)
+          ? item.menuIds
+          : ['menu-regular', 'menu-special'];
         return mIds.includes(targetMenu);
       });
 
       // Filter by stock status
       if (stockVal === 'instock') {
-        filteredItems = filteredItems.filter(i => i.isAvailable !== false);
+        filteredItems = filteredItems.filter(i => isItemInStock(i));
       } else if (stockVal === 'soldout') {
-        filteredItems = filteredItems.filter(i => i.isAvailable === false);
+        filteredItems = filteredItems.filter(i => !isItemInStock(i));
       }
 
       // Filter by category
