@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Print Menu Rate Card | LA MENSA</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    @media print {
+      body {
+        background: white !important;
+        color: #000000 !important;
+        font-size: 11pt;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-page-break {
+        page-break-before: always;
+      }
+      .category-section {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      @page {
+        size: A4 portrait;
+        margin: 10mm 12mm;
+      }
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .font-serif {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Dotted leader between item name and price */
+    .menu-item-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 6px;
+      margin-bottom: 5px;
+    }
+    .menu-item-name {
+      font-weight: 700;
+      color: #111827;
+      flex-shrink: 0;
+      max-width: 75%;
+    }
+    .menu-item-dots {
+      flex: 1;
+      border-bottom: 1px dotted #9ca3af;
+      margin: 0 4px 4px 4px;
+      min-width: 20px;
+    }
+    .menu-item-price {
+      font-weight: 800;
+      color: #064e3b;
+      font-feature-settings: "tnum";
+      flex-shrink: 0;
+    }
+  </style>
+</head>
+<body class="bg-stone-100 min-h-screen text-stone-900">
+
+  <!-- Floating Control Bar (Hidden during printing) -->
+  <div class="no-print sticky top-0 z-50 bg-[#0d2d24] text-white border-b-2 border-[#dfb15b] shadow-xl px-4 py-3">
+    <div class="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      
+      <div class="flex items-center gap-3">
+        <a href="/admin" class="w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-stone-200 transition" title="Back to Admin">
+          <i class="fa-solid fa-arrow-left text-xs"></i>
+        </a>
+        <div>
+          <h1 class="font-serif font-bold text-sm sm:text-base text-[#ffdaa9] flex items-center gap-2">
+            <i class="fa-solid fa-print text-xs text-[#dfb15b]"></i>
+            <span>Menu Print / Rate Card Generator</span>
+          </h1>
+          <p class="text-[11px] text-stone-300">A4 friendly printable rate card for physical dining tables</p>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="flex flex-wrap items-center gap-2 text-xs">
+        
+        <!-- Menu Selector -->
+        <div>
+          <label class="sr-only">Menu</label>
+          <select id="ctrlMenuSelect" onchange="renderPrintableMenu()" class="px-3 py-1.5 rounded-xl bg-[#144236] text-white font-bold border border-white/20 outline-none cursor-pointer">
+            <option value="active">Live Active Menu</option>
+            <option value="all">All Dishes (Sabhi Menus)</option>
+          </select>
+        </div>
+
+        <!-- Category Selector -->
+        <div>
+          <label class="sr-only">Category</label>
+          <select id="ctrlCategorySelect" onchange="renderPrintableMenu()" class="px-3 py-1.5 rounded-xl bg-[#144236] text-white font-bold border border-white/20 outline-none cursor-pointer">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+
+        <!-- Column Layout -->
+        <div>
+          <select id="ctrlLayoutSelect" onchange="renderPrintableMenu()" class="px-3 py-1.5 rounded-xl bg-[#144236] text-white font-bold border border-white/20 outline-none cursor-pointer">
+            <option value="2">2 Columns (Compact A4)</option>
+            <option value="1">1 Column (Large Text)</option>
+          </select>
+        </div>
+
+        <!-- Diet Icons Toggle -->
+        <label class="flex items-center gap-1.5 px-2.5 py-1.5 bg-white/10 rounded-xl cursor-pointer text-stone-200 font-semibold select-none">
+          <input type="checkbox" id="ctrlShowDiet" checked onchange="renderPrintableMenu()" class="rounded accent-[#dfb15b]" />
+          <span>Diet Badges</span>
+        </label>
+
+        <!-- Descriptions Toggle -->
+        <label class="flex items-center gap-1.5 px-2.5 py-1.5 bg-white/10 rounded-xl cursor-pointer text-stone-200 font-semibold select-none">
+          <input type="checkbox" id="ctrlShowDesc" onchange="renderPrintableMenu()" class="rounded accent-[#dfb15b]" />
+          <span>Descriptions</span>
+        </label>
+
+        <!-- Action Button: Print Now -->
+        <button
+          onclick="window.print()"
+          class="px-4 py-2 rounded-xl bg-[#dfb15b] hover:bg-[#cfa14b] text-[#09221b] font-bold flex items-center gap-1.5 shadow-md transition transform active:scale-95 cursor-pointer ml-1"
+        >
+          <i class="fa-solid fa-print"></i>
+          <span>Print / Save PDF (Ctrl + P)</span>
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Printable Paper Canvas Container -->
+  <main class="max-w-4xl mx-auto my-6 p-4 sm:p-6 no-print:bg-white no-print:rounded-3xl no-print:shadow-2xl no-print:border no-print:border-stone-300">
+    <div id="printableContent" class="p-2 sm:p-4">
+      <div class="py-12 text-center text-stone-400">
+        <i class="fa-solid fa-spinner animate-spin text-2xl mb-2 text-[#0d2d24]"></i>
+        <p class="text-sm font-semibold">Loading menu items...</p>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    let appData = {
+      settings: {},
+      categories: [],
+      items: []
+    };
+
+    async function loadData() {
+      try {
+        const res = await fetch('/api/data?t=' + Date.now());
+        const json = await res.json();
+        if (json && json.success && json.data) {
+          appData = json.data;
+        }
+      } catch (e) {
+        console.error('Failed to load local data:', e);
+      }
+
+      // Populate menus dropdown
+      const menus = (appData.settings && appData.settings.menus) || [
+        { id: 'menu-regular', name: 'Regular Menu (Purana)' },
+        { id: 'menu-special', name: 'Special Menu (Naya)' }
+      ];
+      const activeId = (appData.settings && appData.settings.activeMenuId) || 'menu-regular';
+
+      const menuSel = document.getElementById('ctrlMenuSelect');
+      if (menuSel) {
+        menuSel.innerHTML = `
+          <option value="active">🌟 Live Active: ${menus.find(m => m.id === activeId)?.name || 'Regular'}</option>
+          <option value="all">📁 All Menus (Complete Catalog)</option>
+          ${menus.map(m => `<option value="${m.id}">${m.name}</option>`).join('')}
+        `;
+      }
+
+      // Populate categories dropdown
+      const catSel = document.getElementById('ctrlCategorySelect');
+      if (catSel) {
+        catSel.innerHTML = `
+          <option value="all">All Categories (${appData.categories.length})</option>
+          ${appData.categories.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}
+        `;
+      }
+
+      // Check URL query parameters
+      const params = new URLSearchParams(window.location.search);
+      const urlMenu = params.get('menu');
+      const urlCat = params.get('cat');
+      if (urlMenu && menuSel) menuSel.value = urlMenu;
+      if (urlCat && catSel) catSel.value = urlCat;
+
+      renderPrintableMenu();
+    }
+
+    function renderPrintableMenu() {
+      const container = document.getElementById('printableContent');
+      if (!container) return;
+
+      const menuVal = document.getElementById('ctrlMenuSelect').value;
+      const catVal = document.getElementById('ctrlCategorySelect').value;
+      const layoutCols = document.getElementById('ctrlLayoutSelect').value;
+      const showDiet = document.getElementById('ctrlShowDiet').checked;
+      const showDesc = document.getElementById('ctrlShowDesc').checked;
+
+      const s = appData.settings || {};
+      const activeMenuId = s.activeMenuId || 'menu-regular';
+      const currency = s.currencySymbol || '₹';
+
+      // Filter by menu
+      let filteredItems = (appData.items || []).filter(item => {
+        if (menuVal === 'all') return true;
+        const targetMenu = menuVal === 'active' ? activeMenuId : menuVal;
+        const mIds = item.menuIds || ['menu-regular'];
+        return mIds.includes(targetMenu);
+      });
+
+      // Filter by category
+      if (catVal !== 'all') {
+        filteredItems = filteredItems.filter(i => i.categoryId === catVal);
+      }
+
+      // Filter categories to only those with items
+      const catsToRender = appData.categories.filter(c => {
+        if (catVal !== 'all' && c.id !== catVal) return false;
+        return filteredItems.some(i => i.categoryId === c.id);
+      });
+
+      // Find current menu label
+      let menuLabel = 'RATE CARD';
+      const menus = s.menus || [];
+      if (menuVal === 'active') {
+        const found = menus.find(m => m.id === activeMenuId);
+        menuLabel = (found ? found.name : 'Regular Menu').toUpperCase();
+      } else if (menuVal === 'all') {
+        menuLabel = 'COMPLETE MENU RATE CARD';
+      } else {
+        const found = menus.find(m => m.id === menuVal);
+        menuLabel = (found ? found.name : menuVal).toUpperCase();
+      }
+
+      let html = `
+        <!-- Print Header -->
+        <header class="text-center pb-5 mb-6 border-b-2 border-stone-800">
+          <div class="inline-block px-3 py-1 rounded-full border border-stone-700 text-[10px] font-bold uppercase tracking-widest text-stone-700 mb-1">
+            Pure Veg Multi Cuisine
+          </div>
+          <h1 class="font-serif font-black text-3xl sm:text-4xl text-stone-900 tracking-wider uppercase leading-tight">
+            ${s.restaurantName || 'LA MENSA'}
+          </h1>
+          <p class="font-serif italic text-xs sm:text-sm text-stone-600 mt-0.5">
+            ${s.tagline || 'Multi Cuisine Restaurant • Pure Taste & Greater Health'}
+          </p>
+
+          <div class="mt-2.5 pt-2 border-t border-stone-300 flex flex-wrap items-center justify-between text-[11px] font-semibold text-stone-600 gap-2">
+            <span><strong>MENU:</strong> ${menuLabel}</span>
+            <span><strong>TIMINGS:</strong> ${s.openTime || '11:00 AM'} - ${s.closeTime || '11:00 PM'}</span>
+            <span><strong>CONTACT / ORDER:</strong> ${s.whatsappNumber || '+91 98765 43210'}</span>
+          </div>
+        </header>
+
+        <!-- Categories & Dishes Container -->
+        <div class="${layoutCols === '2' ? 'grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-6' : 'space-y-6'}">
+      `;
+
+      catsToRender.forEach(cat => {
+        const catItems = filteredItems.filter(i => i.categoryId === cat.id);
+        if (catItems.length === 0) return;
+
+        html += `
+          <div class="category-section break-inside-avoid mb-4">
+            <!-- Category Header -->
+            <div class="flex items-center gap-2 pb-1 mb-2.5 border-b-2 border-stone-800">
+              <span class="font-serif font-black text-sm sm:text-base text-stone-900 uppercase tracking-wide">
+                ${cat.name}
+              </span>
+              <span class="text-[10px] font-bold text-stone-500 bg-stone-100 px-1.5 py-0.2 rounded">
+                (${catItems.length})
+              </span>
+            </div>
+
+            <!-- Items List -->
+            <div class="space-y-2">
+              ${catItems.map(item => `
+                <div>
+                  <div class="menu-item-row">
+                    <span class="menu-item-name text-xs sm:text-[13px]">
+                      ${item.name}
+                      ${showDiet && item.isJain ? '<span class="text-[9px] text-amber-700 bg-amber-50 border border-amber-300 px-1 rounded ml-1 font-bold">JAIN</span>' : ''}
+                      ${showDiet && item.isChefSpecial ? '<span class="text-[9px] text-emerald-800 bg-emerald-50 border border-emerald-300 px-1 rounded ml-1 font-bold">⭐ CHEF SPECIAL</span>' : ''}
+                    </span>
+                    <span class="menu-item-dots"></span>
+                    <span class="menu-item-price text-xs sm:text-[13px] font-mono">
+                      ${currency}${item.price}
+                    </span>
+                  </div>
+                  ${showDesc && item.description ? `
+                    <p class="text-[10px] text-stone-500 italic leading-snug pl-1 -mt-0.5">
+                      ${item.description}
+                    </p>
+                  ` : ''}
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      });
+
+      html += `
+        </div>
+
+        <!-- Print Footer -->
+        <footer class="mt-8 pt-4 border-t-2 border-stone-800 text-center text-xs text-stone-600">
+          <p class="font-serif italic font-bold">
+            "Thank You for Dining with Us • Have a Wonderful Meal"
+          </p>
+          <p class="text-[10px] text-stone-500 mt-1">
+            * GST and government taxes applicable. Prices subject to change without prior notice.
+          </p>
+        </footer>
+      `;
+
+      container.innerHTML = html;
+    }
+
+    // Auto load on start
+    document.addEventListener('DOMContentLoaded', loadData);
+  </script>
+</body>
+</html>

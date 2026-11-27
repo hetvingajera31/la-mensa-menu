@@ -39,17 +39,235 @@ app.get('/api/data', (req, res) => {
   res.json({ success: true, data: db });
 });
 
-// 2. Get customer menu (public)
+// 2. Get customer menu (public - filtered for currently active menu)
 app.get('/api/menu', (req, res) => {
   const db = readDb();
+  const activeMenuId = (db.settings && db.settings.activeMenuId) || 'menu-regular';
+  
+  // Filter items for active menu
+  const activeItems = (db.items || []).filter(item => {
+    if (!item.menuIds || !Array.isArray(item.menuIds) || item.menuIds.length === 0) {
+      return true;
+    }
+    return item.menuIds.includes(activeMenuId);
+  });
+
+  // Filter categories
+  const activeCatIds = new Set(activeItems.map(i => i.categoryId));
+  const activeCategories = (db.categories || []).filter(cat => {
+    if (cat.menuIds && Array.isArray(cat.menuIds) && cat.menuIds.length > 0) {
+      return cat.menuIds.includes(activeMenuId);
+    }
+    return activeCatIds.has(cat.id);
+  });
+
+  const menus = (db.settings && db.settings.menus) || [
+    { id: 'menu-regular', name: 'Regular Menu (Purana)', badge: 'Regular' },
+    { id: 'menu-special', name: 'Special Menu (Naya)', badge: 'Special' }
+  ];
+  const activeMenuObj = menus.find(m => m.id === activeMenuId) || menus[0];
+
   res.json({
     success: true,
+    activeMenuId,
+    activeMenu: activeMenuObj,
+    menus,
     settings: db.settings,
-    categories: db.categories,
-    items: db.items,
+    categories: activeCategories,
+    items: activeItems,
+    allItemsCount: (db.items || []).length,
     quickFilters: db.quickFilters || [],
     customDishOptions: db.customDishOptions || [],
     frontPageCards: db.frontPageCards || []
+  });
+});
+
+// Switch Active Menu
+app.post('/api/menu/switch', (req, res) => {
+  const db = readDb();
+  const { menuId } = req.body || {};
+  if (!menuId) return res.status(400).json({ success: false, message: 'menuId is required' });
+
+  if (!db.settings) db.settings = {};
+  db.settings.activeMenuId = menuId;
+  writeDb(db);
+
+  const menus = db.settings.menus || [
+    { id: 'menu-regular', name: 'Regular Menu (Purana)' },
+    { id: 'menu-special', name: 'Special Menu (Naya)' }
+  ];
+  const activeMenuObj = menus.find(m => m.id === menuId) || { id: menuId, name: menuId };
+
+  res.json({
+    success: true,
+    message: `Active menu set to: ${activeMenuObj.name}`,
+    activeMenuId: menuId,
+    activeMenu: activeMenuObj
+  });
+});
+
+// Clone Menu Items
+app.post('/api/menu/clone', (req, res) => {
+  const db = readDb();
+  const { fromMenuId, toMenuId, mode } = req.body || {};
+  if (!fromMenuId || !toMenuId) {
+    return res.status(400).json({ success: false, message: 'fromMenuId and toMenuId are required' });
+  }
+
+  const sourceItems = (db.items || []).filter(i => {
+    return !i.menuIds || i.menuIds.includes(fromMenuId);
+  });
+
+  let count = 0;
+  if (mode === 'assign') {
+    sourceItems.forEach(i => {
+      if (!i.menuIds) i.menuIds = [fromMenuId];
+      if (!i.menuIds.includes(toMenuId)) {
+        i.menuIds.push(toMenuId);
+        count++;
+      }
+    });
+  } else {
+    // Duplicate as independent dishes
+    const newCopies = sourceItems.map(orig => {
+      count++;
+      return {
+        ...orig,
+        id: 'item-' + Date.now() + '-' + Math.floor(Math.random() * 100000),
+        menuIds: [toMenuId]
+      };
+    });
+    db.items.push(...newCopies);
+  }
+
+  writeDb(db);
+  res.json({
+    success: true,
+    message: `Successfully cloned ${count} dishes to ${toMenuId}`,
+    clonedCount: count
+  });
+});
+
+// --- DYNAMIC MENUS MANAGEMENT CRUD ---
+// List All Menus
+app.get('/api/menus', (req, res) => {
+  const db = readDb();
+  const menus = (db.settings && db.settings.menus) || [
+    { id: 'menu-regular', name: 'Regular Menu (Purana)', badge: 'Regular' },
+    { id: 'menu-special', name: 'Special Menu (Naya)', badge: 'Special' }
+  ];
+  const activeMenuId = (db.settings && db.settings.activeMenuId) || 'menu-regular';
+  res.json({ success: true, menus, activeMenuId });
+});
+
+// Create New Menu
+app.post('/api/menus', (req, res) => {
+  const db = readDb();
+  const { name, badge, description, copyFromMenuId } = req.body || {};
+  if (!name || !name.trim()) {
+    return res.status(400).json({ success: false, message: 'Menu name is required' });
+  }
+
+  if (!db.settings) db.settings = {};
+  if (!db.settings.menus) {
+    db.settings.menus = [
+      { id: 'menu-regular', name: 'Regular Menu (Purana)', badge: 'Regular' },
+      { id: 'menu-special', name: 'Special Menu (Naya)', badge: 'Special' }
+    ];
+  }
+
+  const newMenuId = 'menu-' + Date.now();
+  const newMenu = {
+    id: newMenuId,
+    name: name.trim(),
+    badge: badge && badge.trim() ? badge.trim() : name.trim(),
+    description: description ? description.trim() : ''
+  };
+
+  db.settings.menus.push(newMenu);
+
+  // If user requested to copy dishes from an existing menu
+  let copiedCount = 0;
+  if (copyFromMenuId) {
+    const sourceItems = (db.items || []).filter(i => {
+      const mIds = i.menuIds || ['menu-regular'];
+      return mIds.includes(copyFromMenuId);
+    });
+
+    const newCopies = sourceItems.map(orig => {
+      copiedCount++;
+      return {
+        ...orig,
+        id: 'item-' + Date.now() + '-' + Math.floor(Math.random() * 100000),
+        menuIds: [newMenuId]
+      };
+    });
+    db.items.push(...newCopies);
+  }
+
+  writeDb(db);
+  res.json({
+    success: true,
+    message: `Menu "${newMenu.name}" created successfully${copiedCount > 0 ? ` with ${copiedCount} dishes copied` : ''}!`,
+    menu: newMenu,
+    menus: db.settings.menus,
+    copiedCount
+  });
+});
+
+// Update Menu
+app.put('/api/menus/:id', (req, res) => {
+  const db = readDb();
+  const menuId = req.params.id;
+  const { name, badge, description } = req.body || {};
+  if (!db.settings || !db.settings.menus) {
+    return res.status(404).json({ success: false, message: 'No menus found' });
+  }
+
+  const idx = db.settings.menus.findIndex(m => m.id === menuId);
+  if (idx === -1) return res.status(404).json({ success: false, message: 'Menu not found' });
+
+  if (name) db.settings.menus[idx].name = name.trim();
+  if (badge !== undefined) db.settings.menus[idx].badge = badge.trim();
+  if (description !== undefined) db.settings.menus[idx].description = description.trim();
+
+  writeDb(db);
+  res.json({ success: true, message: 'Menu updated', menu: db.settings.menus[idx], menus: db.settings.menus });
+});
+
+// Delete Menu
+app.delete('/api/menus/:id', (req, res) => {
+  const db = readDb();
+  const menuId = req.params.id;
+  if (menuId === 'menu-regular') {
+    return res.status(400).json({ success: false, message: 'Cannot delete primary regular menu' });
+  }
+
+  if (!db.settings || !db.settings.menus) {
+    return res.status(404).json({ success: false, message: 'No menus found' });
+  }
+
+  db.settings.menus = db.settings.menus.filter(m => m.id !== menuId);
+
+  // If active menu was deleted, switch back to regular
+  if (db.settings.activeMenuId === menuId) {
+    db.settings.activeMenuId = 'menu-regular';
+  }
+
+  // Remove this menuId from items
+  (db.items || []).forEach(item => {
+    if (item.menuIds && item.menuIds.includes(menuId)) {
+      item.menuIds = item.menuIds.filter(id => id !== menuId);
+      if (item.menuIds.length === 0) item.menuIds = ['menu-regular'];
+    }
+  });
+
+  writeDb(db);
+  res.json({
+    success: true,
+    message: 'Menu deleted successfully',
+    menus: db.settings.menus,
+    activeMenuId: db.settings.activeMenuId
   });
 });
 
@@ -110,7 +328,10 @@ app.post('/api/items', (req, res) => {
     image: image && image.trim() !== '' ? image.trim() : 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80',
     portion: portion ? portion.trim() : '1 Portion',
     prepTime: prepTime ? prepTime.trim() : '15 mins',
-    tags: Array.isArray(tags) ? tags : []
+    tags: Array.isArray(tags) ? tags : [],
+    menuIds: Array.isArray(req.body.menuIds) && req.body.menuIds.length > 0 
+      ? req.body.menuIds 
+      : [(db.settings && db.settings.activeMenuId) || 'menu-regular']
   };
 
   db.items.push(newItem);
@@ -150,7 +371,10 @@ app.put('/api/items/:id', (req, res) => {
     image: image !== undefined && image.trim() !== '' ? image.trim() : existing.image,
     portion: portion !== undefined ? portion.trim() : existing.portion,
     prepTime: prepTime !== undefined ? prepTime.trim() : existing.prepTime,
-    tags: tags !== undefined ? (Array.isArray(tags) ? tags : existing.tags) : (existing.tags || [])
+    tags: tags !== undefined ? (Array.isArray(tags) ? tags : existing.tags) : (existing.tags || []),
+    menuIds: req.body.menuIds !== undefined 
+      ? (Array.isArray(req.body.menuIds) ? req.body.menuIds : existing.menuIds) 
+      : (existing.menuIds || ['menu-regular'])
   };
 
   writeDb(db);

@@ -22,6 +22,8 @@ const adminState = {
   activeTab: 'dishes',
   searchQuery: '',
   categoryFilter: 'all',
+  menuFilter: 'all',
+  activeMenuId: 'menu-regular',
   stockFilter: 'all',
   dietFilter: 'all',
   quickFilters: [
@@ -514,6 +516,23 @@ async function fetchAdminData() {
     console.warn('Draft restoration warning:', draftErr);
   }
 
+  // Ensure menus list is loaded from server if missing
+  if (!adminState.settings || !adminState.settings.menus || !adminState.settings.menus.length) {
+    try {
+      const mRes = await fetch('/api/menus?t=' + Date.now());
+      const mData = await mRes.json();
+      if (mData && mData.success && mData.menus) {
+        if (!adminState.settings) adminState.settings = {};
+        adminState.settings.menus = mData.menus;
+        if (mData.activeMenuId && !adminState.settings.activeMenuId) {
+          adminState.settings.activeMenuId = mData.activeMenuId;
+        }
+      }
+    } catch (e) {
+      console.warn('Failed to load /api/menus:', e);
+    }
+  }
+
   updateMetrics();
   renderDishesTable();
   renderCategoriesGrid();
@@ -521,6 +540,419 @@ async function fetchAdminData() {
   populateProfileForm();
   populateFrontPageForm();
   updateDraftNavigationUI();
+  updateActiveMenuSwitcherUI();
+}
+
+// ================= DYNAMIC MULTI-MENU CONTROLLER =================
+function getAvailableMenus() {
+  if (adminState.settings && Array.isArray(adminState.settings.menus) && adminState.settings.menus.length > 0) {
+    return adminState.settings.menus;
+  }
+  return [
+    { id: 'menu-regular', name: 'Regular Menu (Purana)', badge: 'Regular' },
+    { id: 'menu-special', name: 'Special Menu (Naya)', badge: 'Special' }
+  ];
+}
+
+function getActiveMenuId() {
+  return (adminState.settings && adminState.settings.activeMenuId) || adminState.activeMenuId || 'menu-regular';
+}
+
+function updateActiveMenuSwitcherUI() {
+  const activeId = getActiveMenuId();
+  adminState.activeMenuId = activeId;
+  const menus = getAvailableMenus();
+
+  const activeMenu = menus.find(m => m.id === activeId) || menus[0] || { id: 'menu-regular', name: 'Regular Menu (Purana)' };
+
+  const badge = document.getElementById('activeMenuDisplayBadge');
+  const countBadge = document.getElementById('activeMenuDishCount');
+  const container = document.getElementById('dynamicMenuButtonsContainer');
+
+  const liveCount = (adminState.items || []).filter(i => {
+    const mIds = i.menuIds || ['menu-regular'];
+    return mIds.includes(activeId);
+  }).length;
+
+  if (badge) {
+    badge.textContent = activeMenu.name;
+  }
+  if (countBadge) {
+    countBadge.textContent = `${liveCount} dishes live`;
+  }
+
+  // Render Pill Buttons inside container
+  if (container) {
+    container.innerHTML = menus.map(m => {
+      const isCur = m.id === activeId;
+      if (isCur) {
+        return `
+          <button
+            type="button"
+            onclick="switchActiveMenu('${m.id}')"
+            class="px-3.5 py-1.5 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer bg-[#dfb15b] text-[#09221b] shadow-sm transform scale-100"
+            title="${m.name} is currently LIVE"
+          >
+            <i class="fa-solid fa-check text-[10px]"></i>
+            <span>${m.name}</span>
+          </button>
+        `;
+      } else {
+        return `
+          <button
+            type="button"
+            onclick="switchActiveMenu('${m.id}')"
+            class="px-3 py-1.5 rounded-xl text-xs font-bold transition flex items-center gap-1.5 cursor-pointer text-stone-300 hover:text-white hover:bg-white/10"
+            title="Click to make ${m.name} LIVE"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-stone-400"></span>
+            <span>${m.name}</span>
+          </button>
+        `;
+      }
+    }).join('');
+  }
+
+  // Also update dish filter dropdown #dishMenuFilter
+  const filterSel = document.getElementById('dishMenuFilter');
+  if (filterSel) {
+    const prevVal = filterSel.value || adminState.menuFilter || 'all';
+    filterSel.innerHTML = `
+      <option value="all">🌐 All Menus (${adminState.items ? adminState.items.length : 0})</option>
+      ${menus.map(m => {
+        const c = (adminState.items || []).filter(i => (i.menuIds || ['menu-regular']).includes(m.id)).length;
+        return `<option value="${m.id}">${m.name} (${c} items)</option>`;
+      }).join('')}
+    `;
+    if (Array.from(filterSel.options).some(o => o.value === prevVal)) {
+      filterSel.value = prevVal;
+    } else {
+      filterSel.value = 'all';
+      adminState.menuFilter = 'all';
+    }
+  }
+}
+
+async function switchActiveMenu(menuId) {
+  if (!adminState.settings) adminState.settings = {};
+  adminState.settings.activeMenuId = menuId;
+  adminState.activeMenuId = menuId;
+  updateActiveMenuSwitcherUI();
+
+  const menus = getAvailableMenus();
+  const targetMenu = menus.find(m => m.id === menuId);
+  const targetName = targetMenu ? targetMenu.name : menuId;
+
+  try {
+    const res = await fetch('/api/menu/switch', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ menuId })
+    });
+    const data = await res.json();
+    if (data.success) {
+      showAdminToast(`✓ Live customer menu switched to: ${targetName}`, 'success');
+      publishDraftToFirebase();
+    } else {
+      showAdminToast('Failed to switch: ' + data.message, 'error');
+    }
+  } catch (e) {
+    console.error('Menu switch error:', e);
+    showAdminToast('Menu switched locally', 'info');
+  }
+}
+
+// ================= DYNAMIC DISH MODAL MENU CHECKBOXES =================
+function populateDishModalMenuCheckboxes(selectedMenuIds = []) {
+  const container = document.getElementById('dishModalMenuCheckboxesContainer');
+  if (!container) return;
+
+  const menus = getAvailableMenus();
+  const curActive = getActiveMenuId();
+
+  if (!selectedMenuIds || selectedMenuIds.length === 0) {
+    selectedMenuIds = [curActive];
+  }
+
+  container.innerHTML = menus.map(m => {
+    const isChecked = selectedMenuIds.includes(m.id);
+    return `
+      <label class="flex items-center gap-2 p-2.5 bg-white rounded-xl border ${isChecked ? 'border-[#dfb15b] bg-amber-50/40' : 'border-stone-200'} cursor-pointer hover:bg-amber-50/50 transition">
+        <input
+          type="checkbox"
+          class="dish-menu-checkbox w-4 h-4 rounded accent-[#0d2d24] cursor-pointer"
+          data-menu-id="${m.id}"
+          ${isChecked ? 'checked' : ''}
+          onchange="this.closest('label').classList.toggle('border-[#dfb15b]', this.checked); this.closest('label').classList.toggle('bg-amber-50/40', this.checked);"
+        />
+        <div class="flex-1 min-w-0">
+          <div class="font-bold text-stone-800 text-xs truncate">${m.name}</div>
+          ${m.badge ? `<span class="text-[10px] text-amber-700 bg-amber-100 px-1.5 py-0.2 rounded font-semibold">${m.badge}</span>` : ''}
+        </div>
+      </label>
+    `;
+  }).join('');
+}
+
+// ================= CREATE MENU MODAL CONTROLLER =================
+function openCreateMenuModal() {
+  const modal = document.getElementById('createMenuModal');
+  if (!modal) return;
+
+  const form = document.getElementById('createMenuForm');
+  if (form) form.reset();
+
+  // Populate copy from dropdown
+  const copySel = document.getElementById('newMenuCopyFromSelect');
+  if (copySel) {
+    const menus = getAvailableMenus();
+    copySel.innerHTML = `
+      <option value="">Start Empty (0 Dishes)</option>
+      ${menus.map(m => `
+        <option value="${m.id}">Copy all dishes from ${m.name}</option>
+      `).join('')}
+    `;
+  }
+
+  modal.classList.remove('hidden');
+  const nameInput = document.getElementById('newMenuNameInput');
+  if (nameInput) setTimeout(() => nameInput.focus(), 50);
+}
+
+function closeCreateMenuModal() {
+  const modal = document.getElementById('createMenuModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+async function submitCreateNewMenu(event) {
+  event.preventDefault();
+  const nameInput = document.getElementById('newMenuNameInput');
+  const badgeInput = document.getElementById('newMenuBadgeInput');
+  const descInput = document.getElementById('newMenuDescInput');
+  const copySel = document.getElementById('newMenuCopyFromSelect');
+  const submitBtn = document.getElementById('createMenuSubmitBtn');
+
+  const name = nameInput ? nameInput.value.trim() : '';
+  const badge = badgeInput ? badgeInput.value.trim() : '';
+  const description = descInput ? descInput.value.trim() : '';
+  const copyFromMenuId = copySel ? copySel.value : '';
+
+  if (!name) {
+    alert('Please enter a menu name.');
+    return;
+  }
+
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<i class="fa-solid fa-spinner animate-spin text-xs"></i> Creating...';
+  }
+
+  try {
+    const res = await fetch('/api/menus', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, badge, description, copyFromMenuId })
+    });
+    const data = await res.json();
+    if (data.success) {
+      if (!adminState.settings) adminState.settings = {};
+      adminState.settings.menus = data.menus;
+      closeCreateMenuModal();
+      showAdminToast(`✓ Menu "${name}" created successfully!`, 'success');
+      await fetchAdminData();
+      publishDraftToFirebase();
+    } else {
+      alert('Error creating menu: ' + data.message);
+    }
+  } catch (err) {
+    console.error('Create menu error:', err);
+    alert('Failed to create menu.');
+  } finally {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.innerHTML = '<i class="fa-solid fa-check text-xs"></i> <span>Create Menu</span>';
+    }
+  }
+}
+
+// ================= MANAGE MENUS MODAL CONTROLLER =================
+function openManageMenusModal() {
+  const modal = document.getElementById('manageMenusModal');
+  if (!modal) return;
+
+  renderManageMenusList();
+  modal.classList.remove('hidden');
+}
+
+function closeManageMenusModal() {
+  const modal = document.getElementById('manageMenusModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+function renderManageMenusList() {
+  const container = document.getElementById('manageMenusListContainer');
+  if (!container) return;
+
+  const menus = getAvailableMenus();
+  const activeId = getActiveMenuId();
+
+  container.innerHTML = menus.map(m => {
+    const isLive = m.id === activeId;
+    const isDefault = m.id === 'menu-regular';
+    const dishCount = (adminState.items || []).filter(i => (i.menuIds || ['menu-regular']).includes(m.id)).length;
+
+    return `
+      <div class="p-3.5 rounded-2xl border ${isLive ? 'border-[#dfb15b] bg-amber-50/50' : 'border-stone-200 bg-white'} flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl ${isLive ? 'bg-[#dfb15b] text-[#09221b]' : 'bg-stone-100 text-stone-600'} flex items-center justify-center font-bold text-sm shrink-0">
+            <i class="fa-solid ${isLive ? 'fa-bell-concierge' : 'fa-book-open'}"></i>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-bold text-sm text-[#0d2d24]">${m.name}</span>
+              ${m.badge ? `<span class="text-[10px] bg-amber-100 text-amber-900 px-2 py-0.5 rounded-full font-bold">${m.badge}</span>` : ''}
+              ${isLive ? `<span class="text-[10px] bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full font-bold flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span> LIVE</span>` : ''}
+            </div>
+            <div class="text-xs text-stone-500 mt-0.5 flex items-center gap-3">
+              <span><i class="fa-solid fa-utensils text-[10px]"></i> <strong>${dishCount}</strong> dishes</span>
+              ${m.description ? `<span>• ${m.description}</span>` : ''}
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 w-full sm:w-auto justify-end">
+          ${!isLive ? `
+            <button
+              type="button"
+              onclick="switchActiveMenu('${m.id}'); renderManageMenusList();"
+              class="px-3 py-1.5 rounded-xl bg-[#0d2d24] hover:bg-[#153f33] text-[#ffdaa9] font-bold text-xs flex items-center gap-1 shadow-xs transition cursor-pointer"
+            >
+              <i class="fa-solid fa-check text-[10px]"></i>
+              <span>Make Live</span>
+            </button>
+          ` : `
+            <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-xl border border-emerald-200">
+              Active on QR
+            </span>
+          `}
+
+          ${!isDefault ? `
+            <button
+              type="button"
+              onclick="deleteCustomMenu('${m.id}', '${m.name.replace(/'/g, "\\'")}')"
+              class="p-2 rounded-xl text-rose-600 hover:bg-rose-50 hover:text-rose-700 transition cursor-pointer"
+              title="Delete Menu"
+            >
+              <i class="fa-solid fa-trash-can text-xs"></i>
+            </button>
+          ` : `
+            <span class="text-[11px] text-stone-400 italic px-2 py-1" title="Primary regular menu cannot be deleted">
+              Primary
+            </span>
+          `}
+        </div>
+      </div>
+    `;
+  }).join('');
+}
+
+async function deleteCustomMenu(menuId, menuName) {
+  if (!confirm(`Are you sure you want to delete the menu "${menuName}"?\nDishes assigned to this menu will remain safe in other menus.`)) {
+    return;
+  }
+
+  try {
+    const res = await fetch(`/api/menus/${menuId}`, {
+      method: 'DELETE'
+    });
+    const data = await res.json();
+    if (data.success) {
+      if (!adminState.settings) adminState.settings = {};
+      adminState.settings.menus = data.menus;
+      if (data.activeMenuId) adminState.settings.activeMenuId = data.activeMenuId;
+      showAdminToast(`✓ Menu "${menuName}" deleted`, 'info');
+      await fetchAdminData();
+      publishDraftToFirebase();
+      renderManageMenusList();
+    } else {
+      alert('Error deleting menu: ' + data.message);
+    }
+  } catch (err) {
+    console.error('Delete menu error:', err);
+    alert('Failed to delete menu.');
+  }
+}
+
+// ================= CLONE MENU MODAL CONTROLLER =================
+function openCloneMenuModal() {
+  const m = document.getElementById('cloneMenuModal');
+  if (!m) return;
+
+  const menus = getAvailableMenus();
+  const fromSel = document.getElementById('cloneFromMenuSelect');
+  const toSel = document.getElementById('cloneToMenuSelect');
+
+  if (fromSel && toSel) {
+    const optionsHtml = menus.map(x => `<option value="${x.id}">${x.name}</option>`).join('');
+    fromSel.innerHTML = optionsHtml;
+    toSel.innerHTML = optionsHtml;
+
+    if (menus.length > 1) {
+      toSel.selectedIndex = 1;
+    }
+  }
+
+  m.classList.remove('hidden');
+}
+
+function closeCloneMenuModal() {
+  const m = document.getElementById('cloneMenuModal');
+  if (m) m.classList.add('hidden');
+}
+
+async function executeCloneMenu() {
+  const fromSel = document.getElementById('cloneFromMenuSelect');
+  const toSel = document.getElementById('cloneToMenuSelect');
+  if (!fromSel || !toSel) return;
+
+  const fromMenuId = fromSel.value;
+  const toMenuId = toSel.value;
+
+  if (fromMenuId === toMenuId) {
+    alert('Source aur Destination alag-alag menu hone chahiye.');
+    return;
+  }
+
+  const btn = document.getElementById('startCloneBtn');
+  if (btn) {
+    btn.disabled = true;
+    btn.innerHTML = '<i class="fa-solid fa-spinner animate-spin text-xs"></i> Cloning Dishes...';
+  }
+
+  try {
+    const res = await fetch('/api/menu/clone', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ fromMenuId, toMenuId, mode: 'duplicate' })
+    });
+    const data = await res.json();
+    if (data.success) {
+      closeCloneMenuModal();
+      showAdminToast(`✓ ${data.clonedCount} dishes successfully cloned!`, 'success');
+      await fetchAdminData();
+      publishDraftToFirebase();
+    } else {
+      alert('Error cloning dishes: ' + data.message);
+    }
+  } catch (err) {
+    console.error('Clone error:', err);
+    alert('Failed to clone menu.');
+  } finally {
+    if (btn) {
+      btn.disabled = false;
+      btn.innerHTML = '<i class="fa-solid fa-copy text-xs"></i> Copy All Dishes Now';
+    }
+  }
 }
 
 // Live Firebase RTDB connection listener
@@ -672,6 +1104,12 @@ function renderDishesTable() {
       return false;
     }
 
+    // Menu filter
+    if (adminState.menuFilter && adminState.menuFilter !== 'all') {
+      const mIds = item.menuIds || ['menu-regular'];
+      if (!mIds.includes(adminState.menuFilter)) return false;
+    }
+
     // Stock filter
     const isAvail = item.isAvailable !== false;
     if (adminState.stockFilter === 'instock' && !isAvail) return false;
@@ -731,6 +1169,18 @@ function renderDishesTable() {
         <!-- Tags / Badges -->
         <td class="py-3.5 px-4">
           <div class="flex items-center gap-1.5 flex-wrap max-w-xs">
+            ${(() => {
+              const mIds = item.menuIds || ['menu-regular'];
+              const allMenus = getAvailableMenus();
+              if (allMenus.length > 1 && mIds.length >= allMenus.length) {
+                return '<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-purple-100 text-purple-900 border border-purple-300">All Menus</span>';
+              }
+              return mIds.map(id => {
+                const found = allMenus.find(m => m.id === id);
+                const label = found ? (found.badge || found.name) : id;
+                return `<span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-amber-50 text-amber-900 border border-amber-300">${label}</span>`;
+              }).join('');
+            })()}
             ${item.isChefSpecial ? `
               <span class="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#ffdaa9] text-[#0d2d24] border border-[#dfb15b]">
                 ⭐ Chef's Special
@@ -874,6 +1324,9 @@ function openAddDishModal() {
   renderDishModalOptions(null);
   populateDishPairingDropdown('', '');
   document.getElementById('dishImageUploadStatus').textContent = '';
+
+  populateDishModalMenuCheckboxes([getActiveMenuId()]);
+
   document.getElementById('dishModal').classList.remove('hidden');
 }
 
@@ -889,6 +1342,9 @@ function openEditDishModal(itemId) {
   document.getElementById('dishFormPrice').value = item.price;
   document.getElementById('dishFormImage').value = item.image || '';
   document.getElementById('dishFormDesc').value = item.description || '';
+
+  populateDishModalMenuCheckboxes(item.menuIds || ['menu-regular']);
+
   renderDishModalOptions(item);
   populateDishPairingDropdown(item.id, item.pairingDishId);
   document.getElementById('dishImageUploadStatus').textContent = '';
@@ -1144,6 +1600,12 @@ async function saveDish(e) {
   const isBestsellerEl = document.getElementById('dishFormIsBestseller');
   const pairingDishSel = document.getElementById('dishFormPairingDish');
 
+  const checkedBoxes = Array.from(document.querySelectorAll('.dish-menu-checkbox:checked'));
+  let menuIds = checkedBoxes.map(cb => cb.dataset.menuId).filter(Boolean);
+  if (menuIds.length === 0) {
+    menuIds = [getActiveMenuId()];
+  }
+
   const payload = {
     id: id || ('item-' + Date.now()),
     name: document.getElementById('dishFormName').value.trim(),
@@ -1160,7 +1622,8 @@ async function saveDish(e) {
     isChefSpecial: isSpecialEl ? isSpecialEl.checked : false,
     isBestseller: isBestsellerEl ? isBestsellerEl.checked : false,
     pairingDishId: pairingDishSel && pairingDishSel.value ? pairingDishSel.value : undefined,
-    customOptions: selectedCustomOptions
+    customOptions: selectedCustomOptions,
+    menuIds: menuIds
   };
 
   if (id) {
@@ -2547,6 +3010,15 @@ function setupEventListeners() {
     });
   }
 
+  // Dish menu filter
+  const menuFilter = document.getElementById('dishMenuFilter');
+  if (menuFilter) {
+    menuFilter.addEventListener('change', (e) => {
+      adminState.menuFilter = e.target.value;
+      renderDishesTable();
+    });
+  }
+
   // Dish category filter
   const catFilter = document.getElementById('dishCategoryFilter');
   if (catFilter) {
@@ -2740,4 +3212,142 @@ function showAdminToast(message, type = 'info') {
     toast.style.transition = 'all 0.3s ease';
     setTimeout(() => toast.remove(), 300);
   }, 2500);
+}
+
+// ================= PRINT MENU CONTROLLER =================
+function openPrintMenuModal() {
+  const modal = document.getElementById('printMenuModal');
+  if (!modal) return;
+
+  const menus = getAvailableMenus();
+  const activeId = getActiveMenuId();
+
+  // Populate menu select
+  const menuSel = document.getElementById('adminPrintMenuSelect');
+  if (menuSel) {
+    menuSel.innerHTML = `
+      <option value="active">🌟 Live Active Menu</option>
+      <option value="all">📁 All Menus (Sabhi)</option>
+      ${menus.map(m => `<option value="${m.id}">${m.name}</option>`).join('')}
+    `;
+  }
+
+  // Populate category select
+  const catSel = document.getElementById('adminPrintCategorySelect');
+  if (catSel) {
+    catSel.innerHTML = `
+      <option value="all">All Categories (${adminState.categories.length})</option>
+      ${adminState.categories.map(c => `<option value="${c.id}">${c.name}</option>`).join('')}
+    `;
+  }
+
+  renderAdminPrintPreview();
+  modal.classList.remove('hidden');
+}
+
+function closePrintMenuModal() {
+  const modal = document.getElementById('printMenuModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+function renderAdminPrintPreview() {
+  const container = document.getElementById('adminPrintPreviewContainer');
+  if (!container) return;
+
+  const menuVal = (document.getElementById('adminPrintMenuSelect') || {}).value || 'active';
+  const catVal = (document.getElementById('adminPrintCategorySelect') || {}).value || 'all';
+
+  const s = adminState.settings || {};
+  const activeId = getActiveMenuId();
+  const currency = s.currencySymbol || '₹';
+
+  let filteredItems = (adminState.items || []).filter(item => {
+    if (menuVal === 'all') return true;
+    const targetMenu = menuVal === 'active' ? activeId : menuVal;
+    const mIds = item.menuIds || ['menu-regular'];
+    return mIds.includes(targetMenu);
+  });
+
+  if (catVal !== 'all') {
+    filteredItems = filteredItems.filter(i => i.categoryId === catVal);
+  }
+
+  const catsToRender = adminState.categories.filter(c => {
+    if (catVal !== 'all' && c.id !== catVal) return false;
+    return filteredItems.some(i => i.categoryId === c.id);
+  });
+
+  const menus = getAvailableMenus();
+  let menuLabel = 'RATE CARD';
+  if (menuVal === 'active') {
+    const f = menus.find(m => m.id === activeId);
+    menuLabel = (f ? f.name : 'Regular Menu').toUpperCase();
+  } else if (menuVal === 'all') {
+    menuLabel = 'ALL MENUS';
+  } else {
+    const f = menus.find(m => m.id === menuVal);
+    menuLabel = (f ? f.name : menuVal).toUpperCase();
+  }
+
+  let html = `
+    <div class="p-4 bg-white border border-stone-200 rounded-xl shadow-xs">
+      <div class="text-center pb-3 mb-4 border-b border-stone-300">
+        <h2 class="font-serif font-black text-xl text-[#0d2d24] uppercase tracking-wider">${s.restaurantName || 'LA MENSA'}</h2>
+        <p class="font-serif italic text-xs text-stone-600">${s.tagline || 'Multi Cuisine Restaurant'}</p>
+        <div class="mt-2 text-[10px] text-stone-500 flex justify-between font-bold border-t border-stone-200 pt-1">
+          <span>MENU: ${menuLabel}</span>
+          <span>ITEMS: ${filteredItems.length}</span>
+          <span>ORDER: ${s.whatsappNumber || '+91 98765 43210'}</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
+  `;
+
+  catsToRender.forEach(cat => {
+    const items = filteredItems.filter(i => i.categoryId === cat.id);
+    if (items.length === 0) return;
+
+    html += `
+      <div class="mb-2">
+        <div class="font-serif font-black text-xs text-[#0d2d24] border-b border-stone-800 pb-0.5 mb-1.5 uppercase flex justify-between">
+          <span>${cat.name}</span>
+          <span class="text-[9px] text-stone-500 font-sans">(${items.length})</span>
+        </div>
+        <div class="space-y-1">
+          ${items.map(it => `
+            <div class="flex items-baseline justify-between text-[11px] gap-2">
+              <span class="font-semibold text-stone-800 truncate">${it.name} ${it.isJain ? '<span class="text-[9px] text-amber-700 bg-amber-100 px-1 rounded font-bold">Jain</span>' : ''}</span>
+              <span class="flex-1 border-b border-dotted border-stone-300 min-w-[20px] mb-1"></span>
+              <span class="font-black text-emerald-900 font-mono">${currency}${it.price}</span>
+            </div>
+          `).join('')}
+        </div>
+      </div>
+    `;
+  });
+
+  html += `
+      </div>
+      <div class="mt-4 pt-2 border-t border-stone-300 text-center text-[10px] text-stone-500 italic">
+        "Thank You for Dining with Us • Have a Wonderful Meal"
+      </div>
+    </div>
+  `;
+
+  container.innerHTML = html;
+}
+
+function triggerAdminPrint() {
+  const menuVal = (document.getElementById('adminPrintMenuSelect') || {}).value || 'active';
+  const catVal = (document.getElementById('adminPrintCategorySelect') || {}).value || 'all';
+  
+  const printUrl = `/print-menu.html?menu=${encodeURIComponent(menuVal)}&cat=${encodeURIComponent(catVal)}`;
+  const win = window.open(printUrl, '_blank');
+  if (win) {
+    win.focus();
+    win.addEventListener('load', () => {
+      setTimeout(() => win.print(), 600);
+    });
+  }
 }

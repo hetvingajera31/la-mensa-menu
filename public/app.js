@@ -231,6 +231,18 @@ function applySettingsToUI() {
     const tagEl = document.getElementById('restaurantTagline');
     if (tagEl) tagEl.textContent = s.tagline;
   }
+
+  // Active Menu Badge
+  const activeMenuId = s.activeMenuId || 'menu-regular';
+  const menuNameEl = document.getElementById('customerActiveMenuName');
+  if (menuNameEl) {
+    const menus = s.menus || [
+      { id: 'menu-regular', name: 'Regular Menu (Purana)' },
+      { id: 'menu-special', name: 'Special Menu (Naya)' }
+    ];
+    const found = menus.find(m => m.id === activeMenuId) || menus[0];
+    menuNameEl.textContent = found.name;
+  }
   if (s.openTime && s.closeTime) {
     const timingEl = document.getElementById('timingStatus');
     if (timingEl) timingEl.textContent = `🔥 Welcome to ${s.restaurantName || 'La Mensa'} • Pure Taste & Greater Health • Open ${s.openTime} - ${s.closeTime}`;
@@ -487,11 +499,17 @@ function renderMenu() {
   if (!container) return;
 
   const currency = state.settings.currencySymbol || '₹';
+  const activeMenuId = (state.settings && state.settings.activeMenuId) || 'menu-regular';
   const visibleCategories = state.categories.filter(c => c.isShown !== false && !c.isHidden);
   const visibleCategoryIds = new Set(visibleCategories.map(c => c.id));
 
   // Filter items based on active criteria
   let filteredItems = state.items.filter(item => {
+    // Active Menu filter
+    if (item.menuIds && Array.isArray(item.menuIds) && item.menuIds.length > 0) {
+      if (!item.menuIds.includes(activeMenuId)) return false;
+    }
+
     // If out of stock, completely hide from customer menu
     if (item.isAvailable === false) {
       return false;
