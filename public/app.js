@@ -31,9 +31,82 @@ const state = {
 document.addEventListener('DOMContentLoaded', () => {
   initMenuSource();
   setupEventListeners();
+  setupRealtimeMenuSync();
 });
 
 let firebaseInitialized = false;
+
+// Instant Real-Time Menu Switch Listener (No page refresh needed!)
+function setupRealtimeMenuSync() {
+  // 1. BroadcastChannel (0ms instantaneous sync across tabs in same browser)
+  if ('BroadcastChannel' in window) {
+    try {
+      const ch = new BroadcastChannel('lamensa_menu_sync');
+      ch.onmessage = (event) => {
+        if (event.data && event.data.type === 'MENU_SWITCHED') {
+          const newId = event.data.activeMenuId;
+          if (newId && (!state.settings || state.settings.activeMenuId !== newId)) {
+            if (!state.settings) state.settings = {};
+            state.settings.activeMenuId = newId;
+            console.log('⚡ [BroadcastChannel] Instant active menu switched to:', newId);
+            applySettingsToUI();
+            renderCategoryNav();
+            renderMenu();
+          }
+        }
+      };
+    } catch (e) {}
+  }
+
+  // 2. Storage Event (Cross-tab localStorage sync)
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'lamensa_active_menu_id' && e.newValue) {
+      if (!state.settings) state.settings = {};
+      if (state.settings.activeMenuId !== e.newValue) {
+        state.settings.activeMenuId = e.newValue;
+        console.log('⚡ [StorageEvent] Instant active menu switched to:', e.newValue);
+        applySettingsToUI();
+        renderCategoryNav();
+        renderMenu();
+      }
+    }
+  });
+
+  // 3. Firebase RTDB dedicated listener on 'menu/settings/activeMenuId'
+  const cfg = window.FIREBASE_CONFIG;
+  if (window.firebase && cfg && cfg.databaseURL && firebase.database) {
+    try {
+      firebase.database().ref('menu/settings/activeMenuId').on('value', (snap) => {
+        const newId = snap.val();
+        if (newId && (!state.settings || state.settings.activeMenuId !== newId)) {
+          if (!state.settings) state.settings = {};
+          state.settings.activeMenuId = newId;
+          console.log('⚡ [Firebase RTDB] Instant active menu switched to:', newId);
+          applySettingsToUI();
+          renderCategoryNav();
+          renderMenu();
+        }
+      });
+    } catch (e) {}
+  }
+
+  // 4. Polling fallback every 3 seconds for activeMenuId
+  setInterval(async () => {
+    const c = window.FIREBASE_CONFIG;
+    if (c && c.databaseURL) {
+      try {
+        const res = await fetch(`${c.databaseURL}/menu/settings/activeMenuId.json?t=${Date.now()}`);
+        const actId = await res.json();
+        if (actId && state.settings && state.settings.activeMenuId !== actId) {
+          state.settings.activeMenuId = actId;
+          applySettingsToUI();
+          renderCategoryNav();
+          renderMenu();
+        }
+      } catch (e) {}
+    }
+  }, 3000);
+}
 
 function initMenuSource() {
   const cfg = window.FIREBASE_CONFIG;

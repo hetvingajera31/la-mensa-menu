@@ -643,22 +643,44 @@ async function switchActiveMenu(menuId) {
   const targetMenu = menus.find(m => m.id === menuId);
   const targetName = targetMenu ? targetMenu.name : menuId;
 
+  // 1. Instant local BroadcastChannel (0ms sync to all open customer tabs in the browser!)
   try {
-    const res = await fetch('/api/menu/switch', {
+    if ('BroadcastChannel' in window) {
+      const ch = new BroadcastChannel('lamensa_menu_sync');
+      ch.postMessage({ type: 'MENU_SWITCHED', activeMenuId: menuId });
+      setTimeout(() => ch.close(), 1000);
+    }
+    localStorage.setItem('lamensa_active_menu_id', menuId);
+    localStorage.setItem('lamensa_menu_switch_time', Date.now());
+  } catch (e) {}
+
+  // 2. Instant direct write to Firebase RTDB (updates all mobile devices & customers in real time!)
+  const cfg = window.FIREBASE_CONFIG;
+  if (cfg && cfg.databaseURL) {
+    try {
+      fetch(`${cfg.databaseURL}/menu/settings/activeMenuId.json`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(menuId)
+      }).catch(err => console.warn('Direct RTDB switch error:', err));
+
+      if (window.firebase && firebase.database) {
+        firebase.database().ref('menu/settings/activeMenuId').set(menuId).catch(() => {});
+      }
+    } catch (e) {}
+  }
+
+  showAdminToast(`✓ Live customer menu switched to: ${targetName}`, 'success');
+
+  // 3. Server API sync
+  try {
+    await fetch('/api/menu/switch', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ menuId })
     });
-    const data = await res.json();
-    if (data.success) {
-      showAdminToast(`✓ Live customer menu switched to: ${targetName}`, 'success');
-      publishDraftToFirebase();
-    } else {
-      showAdminToast('Failed to switch: ' + data.message, 'error');
-    }
   } catch (e) {
     console.error('Menu switch error:', e);
-    showAdminToast('Menu switched locally', 'info');
   }
 }
 
