@@ -7750,12 +7750,12 @@
     "menus": [
       {
         "id": "menu-regular",
-        "name": "Regular Menu (Purana)",
+        "name": "Regular Menu",
         "badge": "Regular"
       },
       {
         "id": "menu-special",
-        "name": "Special Menu (Naya)",
+        "name": "Special Menu",
         "badge": "Special"
       }
     ]

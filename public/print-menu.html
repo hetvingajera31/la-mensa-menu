@@ -212,8 +212,8 @@
 
       // Populate menus dropdown
       const menus = (appData.settings && appData.settings.menus) || [
-        { id: 'menu-regular', name: 'Regular Menu (Purana)' },
-        { id: 'menu-special', name: 'Special Menu (Naya)' }
+        { id: 'menu-regular', name: 'Regular Menu' },
+        { id: 'menu-special', name: 'Special Menu' }
       ];
       const activeId = (appData.settings && appData.settings.activeMenuId) || 'menu-regular';
 
@@ -303,6 +303,7 @@
         const found = menus.find(m => m.id === menuVal);
         menuLabel = (found ? found.name : menuVal).toUpperCase();
       }
+      menuLabel = menuLabel.replace(/\s*\((PURANA|NAYA)\)/gi, '').trim();
 
       let html = `
         <!-- Print Header -->

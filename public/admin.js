@@ -549,8 +549,8 @@ function getAvailableMenus() {
     return adminState.settings.menus;
   }
   return [
-    { id: 'menu-regular', name: 'Regular Menu (Purana)', badge: 'Regular' },
-    { id: 'menu-special', name: 'Special Menu (Naya)', badge: 'Special' }
+    { id: 'menu-regular', name: 'Regular Menu', badge: 'Regular' },
+    { id: 'menu-special', name: 'Special Menu', badge: 'Special' }
   ];
 }
 
@@ -563,7 +563,7 @@ function updateActiveMenuSwitcherUI() {
   adminState.activeMenuId = activeId;
   const menus = getAvailableMenus();
 
-  const activeMenu = menus.find(m => m.id === activeId) || menus[0] || { id: 'menu-regular', name: 'Regular Menu (Purana)' };
+  const activeMenu = menus.find(m => m.id === activeId) || menus[0] || { id: 'menu-regular', name: 'Regular Menu' };
 
   const badge = document.getElementById('activeMenuDisplayBadge');
   const countBadge = document.getElementById('activeMenuDishCount');
