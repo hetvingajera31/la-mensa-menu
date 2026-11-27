@@ -3256,6 +3256,7 @@ function renderAdminPrintPreview() {
 
   const menuVal = (document.getElementById('adminPrintMenuSelect') || {}).value || 'active';
   const catVal = (document.getElementById('adminPrintCategorySelect') || {}).value || 'all';
+  const stockVal = (document.getElementById('adminPrintStockSelect') || {}).value || 'instock';
 
   const s = adminState.settings || {};
   const activeId = getActiveMenuId();
@@ -3267,6 +3268,12 @@ function renderAdminPrintPreview() {
     const mIds = item.menuIds || ['menu-regular'];
     return mIds.includes(targetMenu);
   });
+
+  if (stockVal === 'instock') {
+    filteredItems = filteredItems.filter(i => i.isAvailable !== false);
+  } else if (stockVal === 'soldout') {
+    filteredItems = filteredItems.filter(i => i.isAvailable === false);
+  }
 
   if (catVal !== 'all') {
     filteredItems = filteredItems.filter(i => i.categoryId === catVal);
@@ -3296,7 +3303,7 @@ function renderAdminPrintPreview() {
         <p class="font-serif italic text-xs text-stone-600">${s.tagline || 'Multi Cuisine Restaurant'}</p>
         <div class="mt-2 text-[10px] text-stone-500 flex justify-between font-bold border-t border-stone-200 pt-1">
           <span>MENU: ${menuLabel}</span>
-          <span>ITEMS: ${filteredItems.length}</span>
+          <span>ITEMS: ${filteredItems.length} (${stockVal === 'instock' ? 'In Stock' : stockVal === 'soldout' ? 'Sold Out' : 'All'})</span>
           <span>ORDER: ${s.whatsappNumber || '+91 98765 43210'}</span>
         </div>
       </div>
@@ -3316,8 +3323,12 @@ function renderAdminPrintPreview() {
         </div>
         <div class="space-y-1">
           ${items.map(it => `
-            <div class="flex items-baseline justify-between text-[11px] gap-2">
-              <span class="font-semibold text-stone-800 truncate">${it.name} ${it.isJain ? '<span class="text-[9px] text-amber-700 bg-amber-100 px-1 rounded font-bold">Jain</span>' : ''}</span>
+            <div class="flex items-baseline justify-between text-[11px] gap-2 ${it.isAvailable === false ? 'opacity-70' : ''}">
+              <span class="font-semibold text-stone-800 truncate">
+                ${it.name}
+                ${it.isAvailable === false ? '<span class="text-[9px] text-rose-700 bg-rose-50 border border-rose-300 px-1 rounded font-bold">Sold Out</span>' : ''}
+                ${it.isJain ? '<span class="text-[9px] text-amber-700 bg-amber-100 px-1 rounded font-bold">Jain</span>' : ''}
+              </span>
               <span class="flex-1 border-b border-dotted border-stone-300 min-w-[20px] mb-1"></span>
               <span class="font-black text-emerald-900 font-mono">${currency}${it.price}</span>
             </div>
@@ -3341,8 +3352,9 @@ function renderAdminPrintPreview() {
 function triggerAdminPrint() {
   const menuVal = (document.getElementById('adminPrintMenuSelect') || {}).value || 'active';
   const catVal = (document.getElementById('adminPrintCategorySelect') || {}).value || 'all';
+  const stockVal = (document.getElementById('adminPrintStockSelect') || {}).value || 'instock';
   
-  const printUrl = `/print-menu.html?menu=${encodeURIComponent(menuVal)}&cat=${encodeURIComponent(catVal)}`;
+  const printUrl = `/print-menu.html?menu=${encodeURIComponent(menuVal)}&cat=${encodeURIComponent(catVal)}&stock=${encodeURIComponent(stockVal)}`;
   const win = window.open(printUrl, '_blank');
   if (win) {
     win.focus();

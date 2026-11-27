@@ -1805,6 +1805,15 @@
         </div>
 
         <div class="flex items-center gap-2">
+          <span class="font-bold text-stone-700">Stock:</span>
+          <select id="adminPrintStockSelect" onchange="renderAdminPrintPreview()" class="px-2.5 py-1.5 rounded-xl bg-white border border-[#dcd7c9] font-bold text-xs text-[#0d2d24] outline-none cursor-pointer">
+            <option value="instock" selected>🟢 In Stock Only</option>
+            <option value="all">🌐 All Items</option>
+            <option value="soldout">🔴 Sold Out Only</option>
+          </select>
+        </div>
+
+        <div class="flex items-center gap-2">
           <a
             href="/print-menu.html"
             target="_blank"

@@ -116,6 +116,16 @@
           </select>
         </div>
 
+        <!-- Stock Filter Selector -->
+        <div>
+          <label class="sr-only">Stock Status</label>
+          <select id="ctrlStockSelect" onchange="renderPrintableMenu()" class="px-3 py-1.5 rounded-xl bg-[#144236] text-white font-bold border border-white/20 outline-none cursor-pointer">
+            <option value="instock" selected>🟢 In Stock Only</option>
+            <option value="all">🌐 All (In Stock + Sold Out)</option>
+            <option value="soldout">🔴 Sold Out Only</option>
+          </select>
+        </div>
+
         <!-- Diet Icons Toggle -->
         <label class="flex items-center gap-1.5 px-2.5 py-1.5 bg-white/10 rounded-xl cursor-pointer text-stone-200 font-semibold select-none">
           <input type="checkbox" id="ctrlShowDiet" checked onchange="renderPrintableMenu()" class="rounded accent-[#dfb15b]" />
@@ -199,8 +209,11 @@
       const params = new URLSearchParams(window.location.search);
       const urlMenu = params.get('menu');
       const urlCat = params.get('cat');
+      const urlStock = params.get('stock');
+      const stockSel = document.getElementById('ctrlStockSelect');
       if (urlMenu && menuSel) menuSel.value = urlMenu;
       if (urlCat && catSel) catSel.value = urlCat;
+      if (urlStock && stockSel) stockSel.value = urlStock;
 
       renderPrintableMenu();
     }
@@ -211,6 +224,7 @@
 
       const menuVal = document.getElementById('ctrlMenuSelect').value;
       const catVal = document.getElementById('ctrlCategorySelect').value;
+      const stockVal = (document.getElementById('ctrlStockSelect') || {}).value || 'instock';
       const layoutCols = document.getElementById('ctrlLayoutSelect').value;
       const showDiet = document.getElementById('ctrlShowDiet').checked;
       const showDesc = document.getElementById('ctrlShowDesc').checked;
@@ -226,6 +240,13 @@
         const mIds = item.menuIds || ['menu-regular'];
         return mIds.includes(targetMenu);
       });
+
+      // Filter by stock status
+      if (stockVal === 'instock') {
+        filteredItems = filteredItems.filter(i => i.isAvailable !== false);
+      } else if (stockVal === 'soldout') {
+        filteredItems = filteredItems.filter(i => i.isAvailable === false);
+      }
 
       // Filter by category
       if (catVal !== 'all') {
@@ -295,9 +316,10 @@
             <div class="space-y-2">
               ${catItems.map(item => `
                 <div>
-                  <div class="menu-item-row">
+                  <div class="menu-item-row ${item.isAvailable === false ? 'opacity-70' : ''}">
                     <span class="menu-item-name text-xs sm:text-[13px]">
                       ${item.name}
+                      ${item.isAvailable === false ? '<span class="text-[9px] text-rose-700 bg-rose-50 border border-rose-300 px-1 rounded ml-1 font-bold">SOLD OUT</span>' : ''}
                       ${showDiet && item.isJain ? '<span class="text-[9px] text-amber-700 bg-amber-50 border border-amber-300 px-1 rounded ml-1 font-bold">JAIN</span>' : ''}
                       ${showDiet && item.isChefSpecial ? '<span class="text-[9px] text-emerald-800 bg-emerald-50 border border-emerald-300 px-1 rounded ml-1 font-bold">⭐ CHEF SPECIAL</span>' : ''}
                     </span>
