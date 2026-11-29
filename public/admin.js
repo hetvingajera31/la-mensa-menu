@@ -1688,8 +1688,8 @@ function renderCategoriesGrid() {
 
   container.innerHTML = adminState.categories.map((cat, index) => {
     const totalInCat = adminState.items.filter(i => i.categoryId === cat.id).length;
-    const isSpecialCat = (cat.menuIds || []).includes('menu-special') || cat.id.startsWith('cat-new-');
-    const menuLabel = isSpecialCat ? 'Special Menu' : 'Regular Menu';
+    const inSpecialCount = adminState.items.filter(i => i.categoryId === cat.id && (i.menuIds || ['menu-regular']).includes('menu-special')).length;
+    const inRegularCount = adminState.items.filter(i => i.categoryId === cat.id && (i.menuIds || ['menu-regular']).includes('menu-regular')).length;
     const soldOutInCat = adminState.items.filter(i => i.categoryId === cat.id && i.isAvailable === false).length;
     const isCatShown = cat.isShown !== false && !cat.isHidden;
 
@@ -1711,14 +1711,13 @@ function renderCategoriesGrid() {
                 <h4 class="font-serif font-bold text-base sm:text-lg ${isCatShown ? 'text-[#0d2d24]' : 'text-stone-500 line-through decoration-stone-400'}">
                   ${cat.name}
                 </h4>
-                <span class="px-2 py-0.5 rounded-full font-bold text-[10px] ${isSpecialCat ? 'bg-purple-100 text-purple-900 border border-purple-300' : 'bg-amber-100 text-amber-900 border border-amber-300'}">
-                  <i class="fa-solid ${isSpecialCat ? 'fa-star' : 'fa-utensils'} mr-1"></i>${menuLabel}
-                </span>
                 ${!isCatShown ? `<span class="text-amber-800 font-bold px-1.5 py-0.5 rounded bg-amber-100 border border-amber-300 text-[10px]">Hidden</span>` : ''}
               </div>
               ${cat.subtitle ? `<p class="text-xs text-stone-500 line-clamp-1 mt-0.5">${cat.subtitle}</p>` : ''}
               <div class="text-[11px] text-stone-500 mt-1 flex items-center flex-wrap gap-1.5">
                 <span class="px-2 py-0.5 rounded-full font-bold bg-[#faf9f5] text-[#0d2d24] border border-[#dcd7c9]">${totalInCat} dishes</span>
+                <span class="px-2 py-0.5 rounded-full font-bold ${inSpecialCount > 0 ? 'bg-purple-50 text-purple-800 border border-purple-200' : 'bg-stone-100 text-stone-400 border border-stone-200'}">${inSpecialCount} in Special</span>
+                <span class="px-2 py-0.5 rounded-full font-bold ${inRegularCount > 0 ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-stone-100 text-stone-400 border border-stone-200'}">${inRegularCount} in Regular</span>
                 ${soldOutInCat > 0 ? `<span class="px-2 py-0.5 rounded-full font-bold bg-rose-50 text-rose-700 border border-rose-200">${soldOutInCat} Sold Out</span>` : ''}
                 ${cat.defaultImage ? `<span class="text-[#0d2d24] font-medium text-[10px]"><i class="fa-solid fa-image mr-1"></i>Image set</span>` : ''}
               </div>
@@ -3015,25 +3014,25 @@ function populateCategoryDropdowns() {
   const modalSel = document.getElementById('dishFormCategory');
   const bulkSel = document.getElementById('bulkCatImageCategory');
 
-  const formatCatOption = (c) => {
-    const isSpecial = (c.menuIds || []).includes('menu-special') || c.id.startsWith('cat-new-');
-    const menuLabel = isSpecial ? 'Special Menu' : 'Regular Menu';
-    return `<option value="${c.id}">${c.name} [${menuLabel}]</option>`;
-  };
-
   if (filterSel) {
     const curr = filterSel.value;
-    filterSel.innerHTML = '<option value="all">All Categories</option>' + adminState.categories.map(formatCatOption).join('');
+    filterSel.innerHTML = '<option value="all">All Categories</option>' + adminState.categories.map(c => `
+      <option value="${c.id}">${c.name}</option>
+    `).join('');
     filterSel.value = curr || 'all';
   }
 
   if (modalSel) {
-    modalSel.innerHTML = adminState.categories.map(formatCatOption).join('');
+    modalSel.innerHTML = adminState.categories.map(c => `
+      <option value="${c.id}">${c.name}</option>
+    `).join('');
   }
 
   if (bulkSel) {
     const currBulk = bulkSel.value;
-    bulkSel.innerHTML = '<option value="">Select category</option>' + adminState.categories.map(formatCatOption).join('');
+    bulkSel.innerHTML = '<option value="">Select category</option>' + adminState.categories.map(c => `
+      <option value="${c.id}">${c.name}</option>
+    `).join('');
     if (currBulk && adminState.categories.some(c => c.id === currBulk)) {
       bulkSel.value = currBulk;
     }

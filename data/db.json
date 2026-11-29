@@ -12,7 +12,8 @@
       "order": 1,
       "subtitle": "Comforting & Aromatic Warmers",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -28,7 +29,8 @@
       "order": 2,
       "subtitle": "Crisp Garden Greens, Raitas, Chaas & Papads",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -42,7 +44,8 @@
       "name": "Extra Items",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -56,7 +59,8 @@
       "name": "Accompaniments",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -71,7 +75,8 @@
       "order": 3,
       "subtitle": "Crispy Finger Foods & Quick Bites",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -86,7 +91,8 @@
       "order": 5,
       "subtitle": "Sizzling Wok Starters, Mains & Asian Noodles",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -101,7 +107,8 @@
       "order": 7,
       "subtitle": "Italian Pastas, Lasagne & Creamy Risottos",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -117,7 +124,8 @@
       "order": 8,
       "subtitle": "Mezze Platters, Falafel & Smoking Hot Sizzlers",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -132,7 +140,8 @@
       "order": 9,
       "subtitle": "Stone Oven Hand-Tossed Thin Crust Pizzas",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -146,7 +155,8 @@
       "name": "Sizzlers",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -161,7 +171,8 @@
       "order": 10,
       "subtitle": "Rich Royal North Indian Curries & Gravies",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -176,7 +187,8 @@
       "order": 11,
       "subtitle": "Classic Lentils, Pulaos & Dum Biryanis",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -191,7 +203,8 @@
       "order": 12,
       "subtitle": "Freshly Baked Naans, Rotis & Parathas",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -208,7 +221,8 @@
       "order": 15,
       "subtitle": "Refreshing Coolers, Mojitos & Brewed Ice Teas",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -224,7 +238,8 @@
       "order": 16,
       "subtitle": "Chilled Aerated Beverages, Sodas & Energy Drinks",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -240,7 +255,8 @@
       "order": 13,
       "subtitle": "Espresso, Lattes, Cold Brews & Manual Drips",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -254,7 +270,8 @@
       "name": "Artisan Iced Coffee",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -268,7 +285,8 @@
       "name": "Manual Brew",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -282,7 +300,8 @@
       "name": "Frappes",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -296,7 +315,8 @@
       "name": "Ice-Cream Blend's",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -310,7 +330,8 @@
       "name": "Shake",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -324,7 +345,8 @@
       "name": "Hot Chocolate",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -338,7 +360,8 @@
       "name": "Ice Tea's",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -352,7 +375,8 @@
       "name": "Mojito",
       "subtitle": "",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -368,7 +392,8 @@
       "order": 4,
       "subtitle": "Charcoal Grilled Tandoori Specials",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -384,7 +409,8 @@
       "order": 6,
       "subtitle": "Cheesy Fondues, Loaded Nachos & Enchiladas",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -400,7 +426,8 @@
       "order": 14,
       "subtitle": "Thick Shakes, Ice-Cream Blends & Hot Chocolates",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
     },
     {
@@ -416,411 +443,9 @@
       "order": 17,
       "subtitle": "Shahi Tukda, Sweet Endings & Delicacies",
       "menuIds": [
-        "menu-regular"
+        "menu-regular",
+        "menu-special"
       ]
-    },
-    {
-      "id": "cat-new-soups",
-      "name": "Soups",
-      "icon": "🥣",
-      "subtitle": "Comforting & Aromatic Warmers",
-      "order": 1,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-salads",
-      "name": "Salads",
-      "icon": "🥗",
-      "subtitle": "Crisp Garden Greens & Tossed Delights",
-      "order": 2,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-appetizers",
-      "name": "Appetizers - Western Cuisine",
-      "icon": "🧀",
-      "subtitle": "Gourmet Western Finger Foods & Starters",
-      "order": 3,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-mexican",
-      "name": "Mexican",
-      "icon": "🌮",
-      "subtitle": "Loaded Nachos, Burrito Bowls & Mexican Platters",
-      "order": 4,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-oriental-chinese",
-      "name": "Oriental & Chinese Cuisine",
-      "icon": "🥢",
-      "subtitle": "Crispy Indo-Chinese Appetizers & Starters",
-      "order": 5,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-tandoor",
-      "name": "Tandoor Se",
-      "icon": "🔥",
-      "subtitle": "Clay-Oven Charred Tikkas & Kebabs",
-      "order": 6,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-breads-bruschetta",
-      "name": "Breads & Bruschetta",
-      "icon": "🥖",
-      "subtitle": "Artisan Garlic Breads & Toasted Bruschetta",
-      "order": 7,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-pizza",
-      "name": "Pizza (Neapolitan & Thin Crust)",
-      "icon": "🍕",
-      "subtitle": "Hand-Tossed Brick Oven Gourmet Pizzas",
-      "order": 8,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-indian-mains",
-      "name": "Mains - Indian Cuisine",
-      "icon": "🍛",
-      "subtitle": "Royal Curries, Paneer & Kaju Specialties",
-      "order": 9,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-oriental-mains",
-      "name": "Oriental Cuisine (Mains)",
-      "icon": "🥡",
-      "subtitle": "Authentic Burmese Khow Suey & Thai Curries",
-      "order": 10,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-arabic",
-      "name": "Arabic Cuisine",
-      "icon": "🧆",
-      "subtitle": "Hummus, Falafel Pockets & Grand Feast Platters",
-      "order": 11,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-italian-mains",
-      "name": "Italian Main Course",
-      "icon": "🍝",
-      "subtitle": "Grilled Cottage Cheese & Herb Steaks",
-      "order": 12,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-sizzler",
-      "name": "Sizzler",
-      "icon": "♨️",
-      "subtitle": "Served with Butter Tossed Rice, Veggies, Spinach & Fries",
-      "order": 13,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-fondue",
-      "name": "Fondue",
-      "icon": "🫕",
-      "subtitle": "Warm Melted Cheese Pots with Artisan Accompaniments",
-      "order": 14,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-pasta",
-      "name": "Pasta",
-      "icon": "🍝",
-      "subtitle": "Choice of Penne, Spaghetti, Macaroni & Rich Sauces",
-      "order": 15,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-risotto",
-      "name": "Risotto",
-      "icon": "🍚",
-      "subtitle": "Slow-Simmered Arborio Rice Delicacies",
-      "order": 16,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-baked-dish",
-      "name": "Baked Dish",
-      "icon": "🍲",
-      "subtitle": "Golden Baked Mac & Cheese and Lasagne Casseroles",
-      "order": 17,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-rice-noodles",
-      "name": "Rice and Noodles",
-      "icon": "🍜",
-      "subtitle": "Wok-Tossed Fried Rice, Hakka Noodles & Biryanis",
-      "order": 18,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-daal",
-      "name": "Daal",
-      "icon": "🥘",
-      "subtitle": "Desi Ghee Tempered Dal Tadka & Slow-Cooked Dal Makhani",
-      "order": 19,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-sides-breads",
-      "name": "Sides & Breads",
-      "icon": "🫓",
-      "subtitle": "Fresh Tandoori Rotis, Naans, Parathas & Papads",
-      "order": 20,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-raita",
-      "name": "Raita",
-      "icon": "🥣",
-      "subtitle": "Cooling Chilled Yogurt Preparations & Buttermilk",
-      "order": 21,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-desserts",
-      "name": "Desserts",
-      "icon": "🍰",
-      "subtitle": "Royal Shahi Tukda, Phirni & Sizzling Brownies",
-      "order": 22,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-hot-coffee",
-      "name": "Hot Coffee",
-      "icon": "☕",
-      "subtitle": "Artisan Arabica Espressos, Cappuccinos & Lattes",
-      "order": 23,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-iced-coffee",
-      "name": "Iced Coffee",
-      "icon": "🧊",
-      "subtitle": "Chilled Cold Brews, Tonics, Affogato & Iced Lattes",
-      "order": 24,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-manual-brew",
-      "name": "Manual Brew",
-      "icon": "☕",
-      "subtitle": "V60 Pour Over, AeroPress, Syphon & French Press",
-      "order": 25,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-frappes",
-      "name": "Frappes",
-      "icon": "🥤",
-      "subtitle": "Blended Iced Frappes with Rich Flavors",
-      "order": 26,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-ice-cream-blends",
-      "name": "Ice-Cream Blends",
-      "icon": "🍨",
-      "subtitle": "Thick Ice Cream Blends with Decadent Mix-ins",
-      "order": 27,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-shakes",
-      "name": "Shakes",
-      "icon": "🥛",
-      "subtitle": "Creamy Thick Milkshakes",
-      "order": 28,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-hot-chocolate",
-      "name": "Hot Chocolate",
-      "icon": "🍫",
-      "subtitle": "Velvety Belgian Hot Chocolates",
-      "order": 29,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-ice-teas",
-      "name": "Ice Teas",
-      "icon": "🧋",
-      "subtitle": "Crisp Chilled Fruit & Herb Infused Iced Teas",
-      "order": 30,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
-    },
-    {
-      "id": "cat-new-mocktails",
-      "name": "Mocktails",
-      "icon": "🍹",
-      "subtitle": "Crafted Refreshing Signature Mocktails & Mojitos",
-      "order": 31,
-      "isShown": true,
-      "isActive": true,
-      "menuIds": [
-        "menu-special"
-      ],
-      "defaultImage": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png"
     }
   ],
   "customDishOptions": [
@@ -898,7 +523,7 @@
   ],
   "items": [
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "description": "double shot coffee, ice-cream and brownie...",
       "id": "item-1795520117335",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -988,7 +613,7 @@
       "price": 499
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "description": "Chunks of paneer marinated with roasted crushed garlic and aromatic tandoori masala",
       "id": "item-1795098895176",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1007,7 +632,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "description": "Fresh broccoli florets marinated in wholesome garlic spiced yoghurt and grilled in tandoor",
       "id": "item-1795098871994",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1044,7 +669,7 @@
       "price": 519
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "description": "Chunks of paneer marinated in spicy yellow yoghurt, garlic and Indian herbs, grilled in tandoor",
       "id": "item-1795098797546",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1063,7 +688,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "description": "",
       "id": "item-1795098772871",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1081,7 +706,7 @@
       "price": 499
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "description": "",
       "id": "item-1795098745474",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1207,7 +832,7 @@
       "price": 59
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "description": "Rich warm chocolate fudge brownie served with a scoop of creamy vanilla ice cream",
       "id": "item-1792763373788",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1226,7 +851,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "description": "",
       "id": "item-1792763337349",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1262,7 +887,7 @@
       "price": 79
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "description": "Zesty Mexican sauce, refried baked beans, exotic veggies, sweet corn, sundried tomato, mozzarella & cheddar cheese",
       "id": "item-1792676203963",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1281,7 +906,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-breads-bruschetta",
+      "categoryId": "cat-titbits",
       "description": "Chef's signature smoky charcoal-fired garlic bread loaded with blend of artisan cheeses",
       "id": "item-1792676108107",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1336,7 +961,7 @@
       "price": 399
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "description": "Fiery charcoal-smoked cottage cheese curry with red chillies, whole spices and ginger juliennes",
       "id": "item-1792675846142",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1373,7 +998,7 @@
       "price": 449
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "description": "Zesty blend of orange, lemon and lime juices infused into chilled iced tea",
       "id": "item-1792074686613",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1464,7 +1089,7 @@
       "price": 75
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "description": "",
       "id": "item-1791552902188",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1482,7 +1107,7 @@
       "price": 130
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "description": "Soft, pillowy tandoori kulcha glazed generously with butter",
       "id": "item-1791552458306",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1627,7 +1252,7 @@
       "price": 250
     },
     {
-      "categoryId": "cat-new-shakes",
+      "categoryId": "cat-1791457069283",
       "description": "All-time favorite cookies and cream thick shake with crunchy Oreo crumble",
       "id": "item-1791457229627",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1682,7 +1307,7 @@
       "price": 259
     },
     {
-      "categoryId": "cat-new-shakes",
+      "categoryId": "cat-1791457069283",
       "description": "",
       "id": "item-1791457182549",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1700,7 +1325,7 @@
       "price": 240
     },
     {
-      "categoryId": "cat-new-shakes",
+      "categoryId": "cat-1791457069283",
       "description": "Rich and luscious Dutch chocolate shake topped with cocoa drizzle",
       "id": "item-1791457143911",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1719,7 +1344,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-shakes",
+      "categoryId": "cat-1791457069283",
       "description": "Classic creamy milk shake flavored with pure Madagascar vanilla extract",
       "id": "item-1791457130183",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1756,7 +1381,7 @@
       "price": 369
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "description": "",
       "id": "item-1791456979220",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1792,7 +1417,7 @@
       "price": 249
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "description": "",
       "id": "item-1791456942081",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1810,7 +1435,7 @@
       "price": 349
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "description": "",
       "id": "item-1791456921010",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1864,7 +1489,7 @@
       "price": 259
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "description": "Double shot coffee, ice-cream and oreo",
       "id": "item-1791456828121",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1882,7 +1507,7 @@
       "price": 440
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "description": "Double shot coffee, ice-cream and chocolate",
       "id": "item-1791456796930",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1900,7 +1525,7 @@
       "price": 359
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "description": "Double shot coffee and ice-cream",
       "id": "item-1791456750478",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1936,7 +1561,7 @@
       "price": 279
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "description": "Fragrant infusion of wild rose syrup, fresh rosemary sprig and sparkling tonic",
       "id": "item-1791452175253",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1955,7 +1580,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "description": "Sparkling pomegranate and cranberry nectar with a hint of cinnamon and citrus",
       "id": "item-1791452148498",
       "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
@@ -1974,7 +1599,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "customOptions": [
         "Masala"
       ],
@@ -1996,7 +1621,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Rich & fragrant slow-simmered tomato soup served with crunchy breadsticks",
       "id": "soup-1",
@@ -2016,7 +1641,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "A clear vegetable soup flavoured with lemon & fresh coriander leaves",
       "id": "soup-2",
@@ -2036,7 +1661,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Assorted fresh vegetables stewed in a hot tangy consomme",
       "id": "soup-3",
@@ -2056,7 +1681,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "",
       "id": "soup-4",
@@ -2075,7 +1700,7 @@
       "price": 219
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Protein-rich creamy soup with delicious nutty roasted almond flavor",
       "id": "soup-5",
@@ -2110,7 +1735,7 @@
       "price": 310
     },
     {
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "categoryName": "Salads & Accompaniments",
       "description": "Juicy watermelon slices with salty crumbled feta and fresh mint over extra virgin olive oil & balsamic glaze",
       "id": "salad-1",
@@ -2128,7 +1753,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "categoryName": "Salads & Accompaniments",
       "description": "Bell peppers, onion, cucumber & Parmesan cheese croutons in tangy lemon dressing topped with fresh avocado slices",
       "id": "salad-2",
@@ -2146,7 +1771,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "categoryName": "Salads & Accompaniments",
       "description": "Crunchy bell peppers, English cucumbers, cherry tomatoes, and crispy sumac pita chips in a zesty pomegranate lemon vinaigrette.",
       "id": "salad-3",
@@ -2231,7 +1856,7 @@
       "price": 159
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Chef's highly recommended: cottage cheese marinated in fragrant North African chermoula herbs and grilled",
       "id": "tandoor-1",
@@ -2249,7 +1874,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Chunks of fresh malai paneer marinated in spiced mustard oil yogurt marinade, skewered with onions and capsicum in tandoor.",
       "id": "tandoor-2",
@@ -2283,7 +1908,7 @@
       "price": 319
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Fresh broccoli florets marinated in roasted garlic cream, cashewnut paste, and yellow cheddar, gently broiled in tandoor.",
       "id": "tandoor-4",
@@ -2317,7 +1942,7 @@
       "price": 999
     },
     {
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "",
       "id": "chinese-1",
@@ -2372,7 +1997,7 @@
       "price": 335
     },
     {
-      "categoryId": "cat-new-appetizers",
+      "categoryId": "cat-titbits",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Crispy golden croquettes filled with melted cheese, sweet corn, chilli & jalapenos",
       "id": "chinese-4",
@@ -2441,7 +2066,7 @@
       "price": 1299
     },
     {
-      "categoryId": "cat-new-breads-bruschetta",
+      "categoryId": "cat-titbits",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Toasted artisanal French baguette topped with roasted garlic butter, fresh mozzarella, cheddar, and Italian oregano.",
       "id": "pasta-4",
@@ -2494,7 +2119,7 @@
       "price": 649
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Pizza sauce, mozzarella cheese, crunchy onion, French beans, bell peppers, black olives and Italian herbs",
       "id": "pizza-2",
@@ -2533,7 +2158,7 @@
       "price": 719
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Succulent paneer cubes simmered in spiced tomato and onion gravy finished with grated paneer",
       "id": "main-1",
@@ -2553,7 +2178,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "",
       "id": "main-2",
@@ -2572,7 +2197,7 @@
       "price": 399
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Fiery and robust mixed vegetable curry cooked in authentic Maharashtrian Kolhapuri spices",
       "id": "main-3",
@@ -2592,7 +2217,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "",
       "id": "main-4",
@@ -2611,7 +2236,7 @@
       "price": 389
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Whole golden roasted cashews simmered in rich velvety onion-tomato and cashew gravy",
       "id": "main-5",
@@ -2631,7 +2256,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-daal",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Yellow lentils tempered with aromatic desi ghee, whole cumin seeds, garlic, dried red chillies and hing",
       "id": "dal-1",
@@ -2651,7 +2276,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-daal",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Whole black urad lentils and kidney beans simmered overnight with cream, white butter and gentle spices",
       "id": "dal-2",
@@ -2688,7 +2313,7 @@
       "price": 190
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Steamed basmati rice tempered with roasted cumin seeds and desi ghee",
       "id": "rice-2",
@@ -2708,7 +2333,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Layered Basmati rice and spiced vegetables slow-cooked in a sealed handi with saffron and rose water, served with cucumber raita.",
       "id": "rice-3",
@@ -2725,7 +2350,7 @@
       "price": 349
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "Soft leavened refined flour flatbread freshly roasted in tandoor",
       "id": "bread-1",
@@ -2745,7 +2370,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "Multi-layered crispy, flaky whole wheat paratha baked in clay oven",
       "id": "bread-2",
@@ -2765,7 +2390,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "",
       "id": "bread-3",
@@ -2784,7 +2409,7 @@
       "price": 99
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "",
       "id": "bread-4",
@@ -2803,7 +2428,7 @@
       "price": 139
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "Leavened flatbread stuffed with melted mozzarella cheese and topped with minced garlic",
       "id": "bread-5",
@@ -2842,7 +2467,7 @@
       "price": 339
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "customOptions": [
         "Regular"
@@ -2865,7 +2490,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Luscious Alphonso mango pulp muddled with fresh mint, cucumber and spicy ginger ale",
       "id": "mocktail-3",
@@ -2885,7 +2510,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Sparkling golden apple and passion fruit mocktail with fresh mint",
       "id": "mocktail-4",
@@ -2905,7 +2530,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Vibrant blue curacao citrus mocktail with fresh lemon juice and club soda",
       "id": "mocktail-5",
@@ -2925,7 +2550,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-raita",
+      "categoryId": "cat-1791451005238",
       "categoryName": "Salads & Accompaniments",
       "description": "Refreshing churned spiced buttermilk with mint, ginger and roasted cumin",
       "id": "bev-1",
@@ -3013,7 +2638,7 @@
       "price": 120
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "The all-time favourite Chinese soup with soy, chilli, veggies and crispy fried noodles",
       "id": "pdf-dish-muxl87oo-1",
@@ -3082,7 +2707,7 @@
       "price": 230
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Protein-rich creamy broccoli soup roasted with toasted almond slivers for a luxurious nutty flavour.",
       "id": "pdf-dish-muxl87oo-7",
@@ -3099,7 +2724,7 @@
       "price": 250
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Spicy & sour soup with fragrant spices & herbs, lemongrass, kaffir lime leaves & galangal",
       "id": "pdf-dish-muxl87oo-8",
@@ -3117,7 +2742,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Rich and creamy yet tangy and savory Thai coconut flavoured soup",
       "id": "pdf-dish-muxl87oo-9",
@@ -3135,7 +2760,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Rich broccoli & cheddar soup served with crisp lavash topped with cream cheese",
       "id": "pdf-dish-muxl87oo-10",
@@ -3153,7 +2778,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-soups",
+      "categoryId": "cat-soups",
       "categoryName": "Soups",
       "description": "Mildly spiced carrot & tangy orange made with vegetable stock served with a side of cheese bread",
       "id": "pdf-dish-muxl87oo-11",
@@ -3171,7 +2796,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sizzler",
+      "categoryId": "cat-1791451354388",
       "categoryName": "Soups",
       "description": "Steaming hot platter with buttered rice, garlic potato wedges, tossed seasonal veggies and rich brown mushroom sauce",
       "id": "pdf-dish-muxl87oo-12",
@@ -3240,7 +2865,7 @@
       "price": 199
     },
     {
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "categoryName": "Salads & Accompaniments",
       "description": "Crisp fresh lettuce and herb croutons tossed in rich homemade Caesar dressing",
       "id": "pdf-dish-muxl87oo-17",
@@ -3260,7 +2885,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "categoryName": "Salads & Accompaniments",
       "description": "Crunchy bell peppers, onions, English cucumbers, cherry tomatoes and parmesan croutons in a tangy lemon dressing.",
       "id": "pdf-dish-muxl87oo-18",
@@ -3294,7 +2919,7 @@
       "price": 130
     },
     {
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "categoryName": "Salads & Accompaniments",
       "description": "Sautéed exotic vegetables finished with aged balsamic glaze and parmesan",
       "id": "pdf-dish-muxl87oo-20",
@@ -3350,7 +2975,7 @@
       "price": 290
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Salads & Accompaniments",
       "description": "Crisp spiced urad dal wafer, choice of dry tandoor roasted or golden fried",
       "id": "pdf-dish-muxl87oo-23",
@@ -3370,7 +2995,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Salads & Accompaniments",
       "description": "",
       "id": "pdf-dish-muxl87oo-24",
@@ -3389,7 +3014,7 @@
       "price": 60
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Salads & Accompaniments",
       "description": "Crunchy roasted papad topped with tangy diced onions, tomatoes, coriander, green chillies and chaat masala",
       "id": "pdf-dish-muxl87oo-25",
@@ -3409,7 +3034,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Salads & Accompaniments",
       "description": "",
       "id": "pdf-dish-muxl87oo-26",
@@ -3505,7 +3130,7 @@
       "price": 329
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Titbits & Starters",
       "description": "Marinara sauce, onion, bell pepper, tomato, black olives, spicy peri peri paneer, garlic and green chilli",
       "id": "pdf-dish-muxl87oo-33",
@@ -3663,7 +3288,7 @@
       "price": 339
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Classic tender cottage cheese cubes marinated in spiced mustard oil yoghurt and roasted in clay oven",
       "id": "pdf-dish-muxl87oo-42",
@@ -3698,7 +3323,7 @@
       "price": 365
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Our Chef's highly recommended dish — fresh cottage cheese marinated in a zesty North African herb and garlic chermoula glaze.",
       "id": "pdf-dish-muxl87oo-44",
@@ -3715,7 +3340,7 @@
       "price": 380
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Protein-rich soya chaap skewers marinated in rich yoghurt spices and roasted in tandoor",
       "id": "pdf-dish-muxl87oo-45",
@@ -3767,7 +3392,7 @@
       "price": 989
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Fresh button mushrooms coated in signature house tandoori glaze and slow-roasted",
       "id": "pdf-dish-muxl87oo-48",
@@ -3819,7 +3444,7 @@
       "price": 330
     },
     {
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "categoryName": "Tandoor Se",
       "description": "Melt-in-mouth soft vegetable and cheese seekh kebabs subtly spiced and golden grilled",
       "id": "pdf-dish-muxl87oo-51",
@@ -3837,7 +3462,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Everyone's all-time favourite Indo-Chinese crispy vegetable balls in savory dark soy-garlic gravy",
       "id": "pdf-dish-muxl87oo-52",
@@ -3855,7 +3480,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Crunchy batter-fried baton vegetables stir-fried in spicy soy chilli sauce",
       "id": "pdf-dish-muxl87oo-53",
@@ -3924,7 +3549,7 @@
       "price": 360
     },
     {
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Crisp fried sweet corn tossed with tri-color bell peppers, spring onion and cracked peppercorns",
       "id": "pdf-dish-muxl87oo-57",
@@ -3942,7 +3567,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Our chef's highly recommended medley of garden vegetables sautéed in aromatic garlic butter",
       "id": "pdf-dish-muxl87oo-58",
@@ -4047,7 +3672,7 @@
       "price": 410
     },
     {
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Crispy crunchy lotus root slices tossed with fragrant curry leaves and freshly cracked black pepper",
       "id": "pdf-dish-muxl87oo-64",
@@ -4065,7 +3690,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-oriental-mains",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Fresh cottage cheese cubes tossed in spicy pungent garlic chilli sauce",
       "id": "pdf-dish-muxl87oo-65",
@@ -4083,7 +3708,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-oriental-mains",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Fresh paneer cubes cooked in a bold, pungent and spicy Chinese hot garlic gravy.",
       "id": "pdf-dish-muxl87oo-66",
@@ -4134,7 +3759,7 @@
       "price": 340
     },
     {
-      "categoryId": "cat-new-oriental-mains",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Aromatic Burmese spiced coconut milk curry served with noodles or rice and an array of crunchy condiments",
       "id": "pdf-dish-muxl87oo-69",
@@ -4152,7 +3777,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Spicy wok-tossed fried rice infused with fiery homemade Schezwan sauce and scallions",
       "id": "pdf-dish-muxl87oo-70",
@@ -4170,7 +3795,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Aromatic wok-tossed fried rice flavored with crunchy golden burnt garlic and vegetables",
       "id": "pdf-dish-muxl87oo-71",
@@ -4222,7 +3847,7 @@
       "price": 599
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Clay-pot style seasoned aromatic rice topped with spicy stir-fry vegetables in savory Malaysian sauce",
       "id": "pdf-dish-muxl87oo-74",
@@ -4240,7 +3865,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Fiery noodles wok-tossed in spicy Schezwan sauce with crisp seasonal vegetables",
       "id": "pdf-dish-muxl87oo-75",
@@ -4258,7 +3883,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Fiery wok-tossed noodles prepared with spicy home-made Schezwan chilli pepper sauce.",
       "id": "pdf-dish-muxl87oo-76",
@@ -4292,7 +3917,7 @@
       "price": 345
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Crispy fried noodles topped with sweet and tangy Cantonese vegetable sauce",
       "id": "pdf-dish-muxl87oo-78",
@@ -4310,7 +3935,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Traditional Thai flat rice noodles stir-fried with bean sprouts, crushed peanuts and sweet-sour tamarind sauce",
       "id": "pdf-dish-muxl87oo-79",
@@ -4362,7 +3987,7 @@
       "price": 359
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Signature butterfly pea flower blue Japanese rice tossed with carrot, baby corn, shiitake mushroom & fried garlic",
       "id": "pdf-dish-muxl87oo-82",
@@ -4397,7 +4022,7 @@
       "price": 269
     },
     {
-      "categoryId": "cat-new-oriental-mains",
+      "categoryId": "cat-chinese",
       "categoryName": "Indo-Chinese & Asian",
       "description": "Authentic coconut milk curry with Thai basil, bamboo shoots, galangal and lemongrass served with steamed rice",
       "id": "pdf-dish-muxl87oo-84",
@@ -4432,7 +4057,7 @@
       "price": 539
     },
     {
-      "categoryId": "cat-new-fondue",
+      "categoryId": "cat-fondue-mexican",
       "categoryName": "Fondue & Mexican",
       "description": "Warm melted Swiss cheese fondue served with artisan bread cubes, crisp nachos & golden potato wedges",
       "id": "pdf-dish-muxl87oo-86",
@@ -4450,7 +4075,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-fondue",
+      "categoryId": "cat-fondue-mexican",
       "categoryName": "Fondue & Mexican",
       "description": "Rich hot cheese fondue pot served with paneer cube fries & butter tossed vegetables",
       "id": "pdf-dish-muxl87oo-87",
@@ -4468,7 +4093,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mexican",
+      "categoryId": "cat-fondue-mexican",
       "categoryName": "Fondue & Mexican",
       "description": "Crispy corn nachos chips topped with shredded lettuce, salsa, refried beans, sour cream & warm liquid cheese",
       "id": "pdf-dish-muxl87oo-88",
@@ -4503,7 +4128,7 @@
       "price": 439
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Fondue & Mexican",
       "description": "Aromatic white rice cooked with bell peppers, tomatoes, chillies & sweet corn served with zesty salsa",
       "id": "pdf-dish-muxl87oo-90",
@@ -4521,7 +4146,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mexican",
+      "categoryId": "cat-fondue-mexican",
       "categoryName": "Fondue & Mexican",
       "description": "Zesty cilantro & paprika rice layered with kidney beans, crisp salad veggies, pico de gallo and sour cream",
       "id": "pdf-dish-muxl87oo-91",
@@ -4539,7 +4164,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mexican",
+      "categoryId": "cat-fondue-mexican",
       "categoryName": "Fondue & Mexican",
       "description": "Generous platter of loaded tortilla chips served with refried beans, cheese sauce, salsa and jalapenos",
       "id": "pdf-dish-muxl87oo-92",
@@ -4557,7 +4182,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-italian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Fondue & Mexican",
       "description": "Spinach cottage cheese steak served with tossed vegetables, mashed potatoes, herbed rice & garlic Mexican sauce",
       "id": "pdf-dish-muxl87oo-93",
@@ -4575,7 +4200,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-italian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Fondue & Mexican",
       "description": "Grilled cottage cheese served with tossed vegetables, mashed potatoes, herbed rice & peri peri sauce",
       "id": "pdf-dish-muxl87oo-94",
@@ -4593,7 +4218,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Choice of Penne, Spaghetti or Macaroni in fresh tomato concasse cooked in garlic, onion and tempered with sweet basil",
       "id": "pdf-dish-muxl87oo-95",
@@ -4613,7 +4238,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Choice of Penne, Spaghetti or Macaroni in rich cheesy white sauce with Italian herbs and lots of cheese",
       "id": "pdf-dish-muxl87oo-96",
@@ -4633,7 +4258,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Choice of Penne, Spaghetti or Macaroni in creamy pink sauce offering sweet, tangy and cheesy flavour",
       "id": "pdf-dish-muxl87oo-97",
@@ -4653,7 +4278,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Choice of Penne, Spaghetti or Macaroni in Indian spiced white sauce infused with fresh coriander and green chillies",
       "id": "pdf-dish-muxl87oo-98",
@@ -4671,7 +4296,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Choice of Penne or Spaghetti in classic nutty fresh basil pesto sauce made with pine nuts and olive oil",
       "id": "pdf-dish-muxl87oo-99",
@@ -4706,7 +4331,7 @@
       "price": 480
     },
     {
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Choice of Penne or Spaghetti tossed in extra virgin olive oil, lot of browned garlic, chilli flakes and Italian herbs",
       "id": "pdf-dish-muxl87oo-101",
@@ -4724,7 +4349,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-baked-dish",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Exotic baked layered pasta sheets with creamy cheese, ricotta, vegetables and rich tomato sauce",
       "id": "pdf-dish-muxl87oo-102",
@@ -4761,7 +4386,7 @@
       "price": 490
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Exotic vegetables layered with cheesy tomato concassé and baked to bubbling perfection in a casserole.",
       "id": "pdf-dish-muxl87oo-104",
@@ -4778,7 +4403,7 @@
       "price": 490
     },
     {
-      "categoryId": "cat-new-baked-dish",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Classic baked macaroni and cheese finished with a delicious twist of tangy sweet pineapple chunks",
       "id": "pdf-dish-muxl87oo-105",
@@ -4813,7 +4438,7 @@
       "price": 430
     },
     {
-      "categoryId": "cat-new-risotto",
+      "categoryId": "cat-pasta",
       "categoryName": "Pasta, Baked & Risotto",
       "description": "Arborio rice simmered with Italian sundried tomatoes in rich tomato concasse and melted parmesan",
       "id": "pdf-dish-muxl87oo-107",
@@ -4848,7 +4473,7 @@
       "price": 510
     },
     {
-      "categoryId": "cat-new-arabic",
+      "categoryId": "cat-lebanese-sizzler",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Traditional velvety chickpea and tahini hummus drizzled with extra virgin olive oil, served with warm pita bread",
       "id": "pdf-dish-muxl87oo-109",
@@ -4866,7 +4491,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-arabic",
+      "categoryId": "cat-lebanese-sizzler",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Crispy golden herb falafels, Arabic hummus, tahini and pickled salad stuffed in fresh pita pockets",
       "id": "pdf-dish-muxl87oo-110",
@@ -4886,7 +4511,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-arabic",
+      "categoryId": "cat-lebanese-sizzler",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Falafels, Arabic hummus, fattoush salad, baba ghanoush, garlic tahini, tzatziki, muhammara, Arabic pickles, olives and tamma tam dip with pita bread",
       "id": "pdf-dish-muxl87oo-111",
@@ -4906,7 +4531,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sizzler",
+      "categoryId": "cat-1791451354388",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Served with butter tossed rice, sauteed veggies, spinach & french fries on a smoking platter",
       "id": "pdf-dish-muxl87oo-113",
@@ -4926,7 +4551,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-sizzler",
+      "categoryId": "cat-1791451354388",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Skewered paneer cubes grilled with capsicum and onions served over fragrant butter rice with pepper sauce and fries",
       "id": "pdf-dish-muxl87oo-114",
@@ -4963,7 +4588,7 @@
       "price": 680
     },
     {
-      "categoryId": "cat-new-sizzler",
+      "categoryId": "cat-1791451354388",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Fiery stir-fried noodles, exotic vegetables, spring rolls and spicy Schezwan sauce on a hot sizzler iron",
       "id": "pdf-dish-muxl87oo-116",
@@ -4998,7 +4623,7 @@
       "price": 660
     },
     {
-      "categoryId": "cat-new-sizzler",
+      "categoryId": "cat-1791451354388",
       "categoryName": "Lebanese & Sizzlers",
       "description": "Chef's grand sizzling feast with cottage cheese steaks, butter rice, exotic vegetables, pasta and garlic dips",
       "id": "pdf-dish-muxl87oo-118",
@@ -5071,7 +4696,7 @@
       "price": 370
     },
     {
-      "categoryId": "cat-new-breads-bruschetta",
+      "categoryId": "cat-titbits",
       "categoryName": "Brick Oven Pizza",
       "description": "Fresh toasted baguette slices brushed with fragrant garlic butter and loaded with melted mozzarella",
       "id": "pdf-dish-muxl87oo-122",
@@ -5108,7 +4733,7 @@
       "price": 299
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Stone-baked pizza with pizza sauce, mozzarella cheese, onions, French beans, bell peppers, black olives and herbs.",
       "id": "pdf-dish-muxl87oo-124",
@@ -5125,7 +4750,7 @@
       "price": 549
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Marinara sauce, mozzarella cheese, smoky tandoori paneer, bell pepper, garlic, black olives, onion and fresh coriander",
       "id": "pdf-dish-muxl87oo-125",
@@ -5143,7 +4768,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Marinara sauce, roasted garlic, fresh green chilli and pan-sautéed mushrooms with mozzarella",
       "id": "pdf-dish-muxl87oo-126",
@@ -5161,7 +4786,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Marinara sauce, mozzarella cheese, broccoli florets, sweet American corn, cherry tomato and onions",
       "id": "pdf-dish-muxl87oo-127",
@@ -5179,7 +4804,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Loaded pizza with pizza sauce, mozzarella, crunchy capsicum, tomatoes, black olives and tender baby corn.",
       "id": "pdf-dish-muxl87oo-128",
@@ -5264,7 +4889,7 @@
       "price": 610
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Pesto sauce base, mozzarella cheese, onion relish, tender broccoli, black olives and cherry tomatoes",
       "id": "pdf-dish-muxl87oo-133",
@@ -5284,7 +4909,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Tangy Indian achari pickle sauce, mozzarella, spiced paneer chunks, crunchy capsicum, onions and tomatoes.",
       "id": "pdf-dish-muxl87oo-134",
@@ -5301,7 +4926,7 @@
       "price": 620
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Chef's special blockbuster three-flavor pizza loaded with royal toppings and gourmet cheese",
       "id": "pdf-dish-muxl87oo-135",
@@ -5321,7 +4946,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Zesty Mexican sauce, refried baked beans, exotic vegetables, sweet corn, sun-dried tomatoes, mozzarella and cheddar.",
       "id": "pdf-dish-muxl87oo-136",
@@ -5338,7 +4963,7 @@
       "price": 680
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "",
       "id": "pdf-dish-muxl87oo-137",
@@ -5357,7 +4982,7 @@
       "price": 699
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Sundried tomato pesto sauce base, mozzarella & cheddar cheese topped with fresh exotic vegetables",
       "id": "pdf-dish-muxl87oo-138",
@@ -5377,7 +5002,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Buttery makhani sauce, mozzarella cheese, spiced paneer cubes, red onions, tomatoes, capsicum and olives.",
       "id": "pdf-dish-muxl87oo-140",
@@ -5447,7 +5072,7 @@
       "price": 810
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Pesto sauce, mozzarella & cheddar cheese, garlic, baby spinach, parmesan cheese, bell pepper, corn and olives",
       "id": "pdf-dish-muxl87oo-144",
@@ -5465,7 +5090,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Zesty cilantro pesto sauce, mozzarella & cheddar cheese, cottage cheese, bell peppers & sliced onions",
       "id": "pdf-dish-muxl87oo-145",
@@ -5483,7 +5108,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "categoryName": "Brick Oven Pizza",
       "description": "Decadent quartet of cheeses: rich feta cheese, smoked cheese, ricotta cheese and mozzarella",
       "id": "pdf-dish-muxl87oo-146",
@@ -5518,7 +5143,7 @@
       "price": 610
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Assorted garden vegetables cooked in traditional clay pot with spinach and rich brown gravy",
       "id": "pdf-dish-muxl87oo-149",
@@ -5555,7 +5180,7 @@
       "price": 319
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Minced garden vegetables and soy granules slow-cooked in spicy onion-tomato masala",
       "id": "pdf-dish-muxl87oo-151",
@@ -5575,7 +5200,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Rajasthani specialty of seasonal vegetables and roasted crushed papad in spicy red gravy",
       "id": "pdf-dish-muxl87oo-152",
@@ -5633,7 +5258,7 @@
       "price": 369
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "All-time favourite tender paneer cubes in silky, mildly sweet buttery tomato gravy",
       "id": "pdf-dish-muxl87oo-156",
@@ -5651,7 +5276,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Paneer cubes simmered in burnt golden garlic and creamy green spinach-herb gravy",
       "id": "pdf-dish-muxl87oo-158",
@@ -5705,7 +5330,7 @@
       "price": 419
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Stuffed paneer sandwiches shallow-fried and simmered in aromatic royal cashew-cardamom gravy",
       "id": "pdf-dish-muxl87oo-161",
@@ -5725,7 +5350,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "",
       "id": "pdf-dish-muxl87oo-162",
@@ -5818,7 +5443,7 @@
       "price": 415
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Melt-in-mouth cashew and cottage cheese koftas simmered in luscious shahi saffron gravy",
       "id": "pdf-dish-muxl87oo-167",
@@ -5838,7 +5463,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Golden roasted whole cashew nuts cooked in a spicy, full-flavoured Punjabi onion and tomato masala.",
       "id": "pdf-dish-muxl87oo-168",
@@ -5855,7 +5480,7 @@
       "price": 462
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Premium roasted cashews simmered in a velvety, rich and aromatic cashew-onion gravy.",
       "id": "pdf-dish-muxl87oo-169",
@@ -5912,7 +5537,7 @@
       "price": 449
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "",
       "id": "pdf-dish-muxl87oo-172",
@@ -5931,7 +5556,7 @@
       "price": 449
     },
     {
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "categoryName": "Indian Main Course",
       "description": "Nutritious fresh spinach puree and lentils generously tempered with browned golden garlic",
       "id": "pdf-dish-muxl87oo-173",
@@ -5968,7 +5593,7 @@
       "price": 429
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "Traditional unleavened whole wheat flatbread baked fresh in the clay oven (Available Plain ₹45 or Butter ₹49).",
       "id": "pdf-dish-muxl87oo-175",
@@ -6019,7 +5644,7 @@
       "price": 105
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "Clay-oven roasted naan generously topped with chopped garlic and coriander",
       "id": "pdf-dish-muxl87oo-178",
@@ -6054,7 +5679,7 @@
       "price": 199
     },
     {
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "categoryName": "Tandoori Breads",
       "description": "Soft leavened tandoori bread garnished with sesame seeds and fresh coriander (Plain ₹90 / Butter ₹110).",
       "id": "pdf-dish-muxl87oo-182",
@@ -6122,7 +5747,7 @@
       "price": 390
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Fluffy, fragrant long-grain steamed basmati rice",
       "id": "pdf-dish-muxl87oo-186",
@@ -6159,7 +5784,7 @@
       "price": 258
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Wholesome homestyle preparation of yellow lentils and rice tempered with cumin, garlic and pure ghee",
       "id": "pdf-dish-muxl87oo-189",
@@ -6179,7 +5804,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "",
       "id": "pdf-dish-muxl87oo-190",
@@ -6198,7 +5823,7 @@
       "price": 369
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Traditional slow-dum cooked fragrant basmati rice layered with spiced vegetables, saffron and fried onions",
       "id": "pdf-dish-muxl87oo-191",
@@ -6218,7 +5843,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Char-grilled tandoori paneer tikkas layered with fragrant spiced biryani rice and mint",
       "id": "pdf-dish-muxl87oo-192",
@@ -6236,7 +5861,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-daal",
+      "categoryId": "cat-dal-rice",
       "categoryName": "Dal & Rice",
       "description": "Nutritious yellow lentils and fresh spinach tempered with extra golden roasted garlic and whole red chillies.",
       "id": "pdf-dish-muxl87oo-194",
@@ -6270,7 +5895,7 @@
       "price": 259
     },
     {
-      "categoryId": "cat-new-raita",
+      "categoryId": "cat-1791451005238",
       "categoryName": "Dal & Rice",
       "description": "Fresh thick set homemade natural curd",
       "id": "pdf-dish-muxl87oo-197",
@@ -6288,7 +5913,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-raita",
+      "categoryId": "cat-1791451005238",
       "categoryName": "Dal & Rice",
       "description": "Chilled whipped yoghurt mixed with cucumber, tomato, onion and roasted cumin powder",
       "id": "pdf-dish-muxl87oo-198",
@@ -6323,7 +5948,7 @@
       "price": 120
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "categoryName": "Desserts & Treats",
       "description": "Royal Hyderabadi dessert of crisp ghee-fried bread soaked in cardamom syrup topped with creamy rabdi and pistachios",
       "id": "pdf-dish-muxl87oo-200",
@@ -6360,7 +5985,7 @@
       "price": 299
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "categoryName": "Desserts & Treats",
       "description": "Warm chocolate brownie served on a smoking hot sizzler plate, crowned with vanilla ice cream and hot chocolate fudge.",
       "id": "pdf-dish-muxl87oo-202",
@@ -6396,7 +6021,7 @@
       "price": 330
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "categoryName": "Desserts & Treats",
       "description": "Warm, melt-in-mouth gulab jamuns paired with a scoop of chilled rich vanilla bean ice cream.",
       "id": "pdf-dish-muxl87oo-204",
@@ -6481,7 +6106,7 @@
       "price": 60
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "customOptions": [
         "Regular"
@@ -6504,7 +6129,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Classic espresso diluted with hot water for a rich, smooth and bold cup",
       "id": "pdf-dish-muxl87oo-210",
@@ -6524,7 +6149,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Espresso served with a twist of fresh lemon peel accentuating the coffee's bright notes",
       "id": "pdf-dish-muxl87oo-211",
@@ -6544,7 +6169,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Bold espresso marked with a delicate dollop of velvety steamed milk foam",
       "id": "pdf-dish-muxl87oo-212",
@@ -6564,7 +6189,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Equal parts espresso, steamed milk and a thick layer of dense velvety milk froth",
       "id": "pdf-dish-muxl87oo-213",
@@ -6584,7 +6209,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "customOptions": [
         "Regular"
@@ -6607,7 +6232,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Smooth espresso combined with generous steamed milk and a light coat of foam",
       "id": "pdf-dish-muxl87oo-215",
@@ -6627,7 +6252,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Warm silky latte infused with aromatic Ceylon cinnamon spice and steamed milk",
       "id": "pdf-dish-muxl87oo-216",
@@ -6647,7 +6272,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Espresso combined with rich Dutch cocoa chocolate and velvety steamed milk",
       "id": "pdf-dish-muxl87oo-217",
@@ -6667,7 +6292,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Aromatic blend of dark chocolate mocha infused with fragrant freshly ground green cardamom",
       "id": "pdf-dish-muxl87oo-218",
@@ -6687,7 +6312,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Equal parts rich espresso and silky warm milk cutting the acidity smoothly",
       "id": "pdf-dish-muxl87oo-219",
@@ -6707,7 +6332,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-coffee",
+      "categoryId": "cat-coffee",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Double ristretto espresso topped with velvety steamed whole micro-foam milk",
       "id": "pdf-dish-muxl87oo-220",
@@ -6727,7 +6352,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Refreshing chilled coffee blended with milk, ice cream and a hint of vanilla",
       "id": "pdf-dish-muxl87oo-221",
@@ -6747,7 +6372,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "A scoop of premium vanilla bean gelato drowned in a hot shot of freshly pulled espresso",
       "id": "pdf-dish-muxl87oo-222",
@@ -6767,7 +6392,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Decadent walnut brownie and vanilla gelato drowned in a rich shot of hot espresso",
       "id": "pdf-dish-muxl87oo-223",
@@ -6785,7 +6410,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "customOptions": [
         "Regular",
@@ -6809,7 +6434,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Crisp botanical tonic water poured over our signature slow-steeped cold brew with citrus",
       "id": "pdf-dish-muxl87oo-225",
@@ -6829,7 +6454,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Sparkling fiery ginger ale layered over rich cold brew on ice",
       "id": "pdf-dish-muxl87oo-226",
@@ -6849,7 +6474,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Zesty fresh cloudy lemonade paired harmoniously with smooth cold brew coffee",
       "id": "pdf-dish-muxl87oo-227",
@@ -6869,7 +6494,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Natural wild honey infused cold brew poured over effervescent tonic water",
       "id": "pdf-dish-muxl87oo-228",
@@ -6889,7 +6514,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Muddled fresh garden mint and lime with sparkling soda and bold chilled espresso",
       "id": "pdf-dish-muxl87oo-229",
@@ -6909,7 +6534,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Tart premium cranberry nectar layered with a bold shot of dark roasted espresso",
       "id": "pdf-dish-muxl87oo-230",
@@ -6929,7 +6554,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "customOptions": [
         "Regular"
@@ -6952,7 +6577,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Exotic passion fruit and pineapple notes blended with sparkling tonic and chilled espresso",
       "id": "pdf-dish-muxl87oo-232",
@@ -6972,7 +6597,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Freshly squeezed Valencia orange juice topped with a floating shot of rich espresso",
       "id": "pdf-dish-muxl87oo-233",
@@ -6992,7 +6617,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Fizzy chilled Coca-Cola infused with an aromatic shot of bold dark espresso",
       "id": "pdf-dish-muxl87oo-234",
@@ -7012,7 +6637,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Shaken mocktail of espresso, rich chocolate syrup, vanilla and creamy foam",
       "id": "pdf-dish-muxl87oo-235",
@@ -7032,7 +6657,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Japanese citrus yuzu and delicate rose water infused into tonic water and cold brew",
       "id": "pdf-dish-muxl87oo-236",
@@ -7050,7 +6675,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Chilled espresso and milk topped with a luscious crown of thick cold foam and cocoa",
       "id": "pdf-dish-muxl87oo-237",
@@ -7070,7 +6695,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Chilled espresso shaken with dark chocolate sauce, cold milk and ice",
       "id": "pdf-dish-muxl87oo-238",
@@ -7090,7 +6715,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Iced chocolate mocha enriched with roasted hazelnut praline syrup and whipped cream",
       "id": "pdf-dish-muxl87oo-239",
@@ -7110,7 +6735,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Espresso poured over iced sweetened condensed milk and fresh chilled milk",
       "id": "pdf-dish-muxl87oo-240",
@@ -7130,7 +6755,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Real Italian Nutella hazelnut cocoa spread swirled with chilled espresso and milk",
       "id": "pdf-dish-muxl87oo-241",
@@ -7150,7 +6775,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Chilled vanilla milk marked with espresso and drizzled with buttery salted caramel",
       "id": "pdf-dish-muxl87oo-242",
@@ -7223,7 +6848,7 @@
       "price": 299
     },
     {
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Hand-poured V60 drip coffee highlighting nuanced floral and fruity origin notes",
       "id": "pdf-dish-muxl87oo-246",
@@ -7243,7 +6868,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Japanese style flash-chilled V60 pour over brewed directly over clear ice cubes",
       "id": "pdf-dish-muxl87oo-247",
@@ -7301,7 +6926,7 @@
       "price": 220
     },
     {
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Theatrical vacuum-brewed coffee delivering unmatched aromatic clarity and body",
       "id": "pdf-dish-muxl87oo-250",
@@ -7321,7 +6946,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Full-immersion manual brew producing a full-bodied, robust and comforting cup",
       "id": "pdf-dish-muxl87oo-251",
@@ -7341,7 +6966,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Ultimate caffeine blast: freshly brewed coffee packed with three shots of espresso",
       "id": "pdf-dish-muxl87oo-252",
@@ -7361,7 +6986,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "categoryName": "Artisan Coffee & Brews",
       "description": "Freshly brewed drip coffee energized with two powerful shots of espresso",
       "id": "pdf-dish-muxl87oo-253",
@@ -7381,7 +7006,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "categoryName": "Artisan Coffee & Brews",
       "description": "",
       "id": "pdf-dish-muxl87oo-254",
@@ -7400,7 +7025,7 @@
       "price": 240
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Ice-blended coffee beverage with rich milk and smooth whipped topping",
       "id": "pdf-dish-muxl87oo-255",
@@ -7420,7 +7045,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Creamy blended iced coffee infused with sweet French vanilla bean syrup",
       "id": "pdf-dish-muxl87oo-256",
@@ -7440,7 +7065,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Blended coffee frappe swirled with buttery golden caramel sauce and cream",
       "id": "pdf-dish-muxl87oo-257",
@@ -7460,7 +7085,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Rich blended coffee infused with aromatic roasted hazelnut syrup",
       "id": "pdf-dish-muxl87oo-258",
@@ -7480,7 +7105,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Non-alcoholic Irish cream flavored smooth blended iced coffee",
       "id": "pdf-dish-muxl87oo-259",
@@ -7500,7 +7125,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Harmonious blend of roasted hazelnut and Irish cream coffee frappe",
       "id": "pdf-dish-muxl87oo-260",
@@ -7520,7 +7145,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Decadent fusion of dark cocoa chocolate, bold espresso and blended milk",
       "id": "pdf-dish-muxl87oo-261",
@@ -7540,7 +7165,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-frappes",
+      "categoryId": "cat-1791456309169",
       "categoryName": "Frappes & Thick Shakes",
       "description": "La Mensa's exclusive secret recipe blended coffee crowned with artisan toppings",
       "id": "pdf-dish-muxl87oo-262",
@@ -7560,7 +7185,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Rich, creamy vanilla ice cream blended thick with whole milk",
       "id": "pdf-dish-muxl87oo-263",
@@ -7578,7 +7203,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Dark Belgian chocolate ice cream thick blend loaded with chocolate chips",
       "id": "pdf-dish-muxl87oo-264",
@@ -7596,7 +7221,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Decadent fudge brownie chunks blended with vanilla and chocolate ice cream",
       "id": "pdf-dish-muxl87oo-265",
@@ -7614,7 +7239,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Crunchy Oreo cookies blended with creamy vanilla ice cream and chocolate drizzle",
       "id": "pdf-dish-muxl87oo-266",
@@ -7632,7 +7257,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Generous swirls of hazelnut Nutella blended with rich ice cream",
       "id": "pdf-dish-muxl87oo-267",
@@ -7650,7 +7275,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-cream-blends",
+      "categoryId": "cat-1791456648428",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Caramelized Lotus Biscoff spread and biscuit crumbs blended with velvety ice cream",
       "id": "pdf-dish-muxl87oo-268",
@@ -7668,7 +7293,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Loaded milkshake with crushed Oreo cookies and warm walnut brownie chunks",
       "id": "pdf-dish-muxl87oo-271",
@@ -7688,7 +7313,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-shakes",
+      "categoryId": "cat-1791457069283",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Protein-rich creamy peanut butter and whole roasted cashews blended with thick milk",
       "id": "pdf-dish-muxl87oo-272",
@@ -7706,7 +7331,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-chocolate",
+      "categoryId": "cat-1791457269174",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Rich steamed whole milk infused with melted Belgian chocolate and cocoa",
       "id": "pdf-dish-muxl87oo-273",
@@ -7726,7 +7351,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-chocolate",
+      "categoryId": "cat-1791457269174",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Hot velvety chocolate infused with roasted hazelnut syrup and salted caramel drizzle",
       "id": "pdf-dish-muxl87oo-274",
@@ -7746,7 +7371,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-chocolate",
+      "categoryId": "cat-1791457269174",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Luscious hot chocolate melted with generous spoonfuls of authentic Nutella",
       "id": "pdf-dish-muxl87oo-275",
@@ -7766,7 +7391,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-chocolate",
+      "categoryId": "cat-1791457269174",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Warm hot cocoa infused with caramelized Lotus Biscoff speculoos spread",
       "id": "pdf-dish-muxl87oo-276",
@@ -7786,7 +7411,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-hot-chocolate",
+      "categoryId": "cat-1791457269174",
       "categoryName": "Frappes & Thick Shakes",
       "description": "Chef's gourmet dark chocolate blend with marshmallows and chocolate curls",
       "id": "pdf-dish-muxl87oo-277",
@@ -7806,7 +7431,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Freshly brewed black tea infused with tangy lemon juice and mint over ice",
       "id": "pdf-dish-muxl87oo-278",
@@ -7826,7 +7451,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Crisp iced tea infused with sweet fragrant sun-ripened peach essence",
       "id": "pdf-dish-muxl87oo-279",
@@ -7846,7 +7471,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "",
       "id": "pdf-dish-muxl87oo-280",
@@ -7865,7 +7490,7 @@
       "price": 299
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Delicate fragrant Damask rose syrup blended with iced black tea and lemon",
       "id": "pdf-dish-muxl87oo-281",
@@ -7885,7 +7510,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Tart and refreshing cranberry juice layered with chilled brewed tea on ice",
       "id": "pdf-dish-muxl87oo-282",
@@ -7905,7 +7530,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "",
       "id": "pdf-dish-muxl87oo-283",
@@ -7924,7 +7549,7 @@
       "price": 289
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Romantic blend of strawberries, cranberry, passion fruit and sparkling soda",
       "id": "pdf-dish-muxl87oo-284",
@@ -7944,7 +7569,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Retro citrus cooler with blue curacao, lime juice and fizzy sprite",
       "id": "pdf-dish-muxl87oo-285",
@@ -7964,7 +7589,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Fresh muddled strawberries, mint sprigs and lime topped with chilled soda",
       "id": "pdf-dish-muxl87oo-286",
@@ -8006,7 +7631,7 @@
       "price": 210
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "customOptions": [
         "Regular",
@@ -8030,7 +7655,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Cool ocean breeze blend of pineapple nectar, coconut cream and blue lagoon",
       "id": "pdf-dish-muxl87oo-292",
@@ -8050,7 +7675,7 @@
       "veg": true
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Creamy blend of fresh strawberries, vanilla cream and sparkling cranberry",
       "id": "pdf-dish-muxl87oo-294",
@@ -8106,7 +7731,7 @@
       "price": 270
     },
     {
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "categoryName": "Signature Mocktails & Ice Teas",
       "description": "Deep purple wild blackcurrant crush with crushed ice and sparkling lemonade",
       "id": "pdf-dish-muxl87oo-297",
@@ -8358,7 +7983,7 @@
       "name": "Garden Fresh Salad",
       "price": 199,
       "description": "Assorted seasonal fresh green garden vegetables served with lemon wedges",
-      "categoryId": "cat-new-salads",
+      "categoryId": "cat-salads",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8373,7 +7998,7 @@
       "name": "Sautéed Mushroom",
       "price": 399,
       "description": "Tender button mushrooms sautéed in garlic herb butter with black pepper",
-      "categoryId": "cat-new-appetizers",
+      "categoryId": "cat-titbits",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8388,7 +8013,7 @@
       "name": "Peri Peri Cottage Cheese",
       "price": 499,
       "description": "Golden fried chunks of fresh paneer tossed in fiery peri peri seasoning and sauce",
-      "categoryId": "cat-new-appetizers",
+      "categoryId": "cat-titbits",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8403,7 +8028,7 @@
       "name": "Thread Paneer (Must Try)",
       "price": 499,
       "description": "Our chef's highly recommended specialty: succulent paneer fingers wrapped in crispy golden wonton threads",
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8418,7 +8043,7 @@
       "name": "Chilli Cottage Cheese",
       "price": 459,
       "description": "Fried paneer chunks tossed with bell peppers, onions and green chillies in spicy garlic sauce",
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8433,7 +8058,7 @@
       "name": "Thai Chilli Cottage Cheese",
       "price": 459,
       "description": "Fried paneer cooked in spicy chilli garlic sauce infused with coconut sauce, curry paste & spice powder",
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8448,7 +8073,7 @@
       "name": "Thai Veg Crispy",
       "price": 349,
       "description": "Batter-fried baton vegetables stir-fried in fragrant coconut green chilli sauce",
-      "categoryId": "cat-new-oriental-chinese",
+      "categoryId": "cat-chinese",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8463,7 +8088,7 @@
       "name": "Mushroom Bharwan (Parloopt)",
       "price": 519,
       "description": "Juicy button mushrooms stuffed with spiced cheese and herbs, char-grilled in tandoor",
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8478,7 +8103,7 @@
       "name": "Tandoori Platter (21 Pcs)",
       "price": 1199,
       "description": "Grand feast of chef's finest tandoori assortment: Paneer Tikka, Seekh Kebab, Soya Chaap & Mushrooms",
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8493,7 +8118,7 @@
       "name": "LM Chef Special Paneer",
       "price": 569,
       "description": "Chef's secret marinade layered over royal cottage cheese slices grilled to perfection",
-      "categoryId": "cat-new-tandoor",
+      "categoryId": "cat-tandoor",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8508,7 +8133,7 @@
       "name": "Vegetables Bruschetta",
       "price": 369,
       "description": "Crisp toasted Italian bread topped with marinated diced tomatoes, basil, garlic and olive oil",
-      "categoryId": "cat-new-breads-bruschetta",
+      "categoryId": "cat-titbits",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8523,7 +8148,7 @@
       "name": "Avocado Bruschetta",
       "price": 469,
       "description": "Crusty toasted bread topped with creamy seasoned avocado mash, cherry tomatoes and herbs",
-      "categoryId": "cat-new-breads-bruschetta",
+      "categoryId": "cat-titbits",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8538,7 +8163,7 @@
       "name": "Classic Italian Margherita Pizza",
       "price": 649,
       "description": "Authentic marinara sauce, fresh mozzarella cheese, sweet cherry tomatoes and aromatic basil leaves",
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8553,7 +8178,7 @@
       "name": "Bianco Pizza",
       "price": 799,
       "description": "Marinara sauce, artichokes, cherry tomatoes, feta cheese, smoked cheese and fresh arugula",
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8568,7 +8193,7 @@
       "name": "LM Special Cheese Garden Fresh Pizza",
       "price": 799,
       "description": "Chef special sauce, cherry tomatoes, mascarpone cheese, parmesan cheese and peppery arugula",
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8583,7 +8208,7 @@
       "name": "Your Choice Pizza (Any 5 Toppings)",
       "price": 999,
       "description": "Signature pizza sauce, mozzarella cheese, customized with your choice of any 5 fresh toppings",
-      "categoryId": "cat-new-pizza",
+      "categoryId": "cat-pizza",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8598,7 +8223,7 @@
       "name": "Veg Laziz",
       "price": 469,
       "description": "Exquisite combination of assorted vegetables simmered in creamy rich Mughlai gravy",
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8613,7 +8238,7 @@
       "name": "Veg Sesame Kofta",
       "price": 569,
       "description": "Crispy vegetable dumplings coated with roasted sesame seeds simmered in creamy gravy",
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8628,7 +8253,7 @@
       "name": "Kaju Paneer / Cheese",
       "price": 569,
       "description": "Whole cashews and fresh cottage cheese cooked in creamy makhani butter gravy",
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8643,7 +8268,7 @@
       "name": "Paneer Khurchan",
       "price": 489,
       "description": "Tawa-scraped shredded paneer tossed with tri-color capsicum, tomatoes and freshly pounded spices",
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8658,7 +8283,7 @@
       "name": "Paneer Mughlai",
       "price": 499,
       "description": "Royal preparation of paneer cooked with ground dry fruits, saffron and rich white gravy",
-      "categoryId": "cat-new-indian-mains",
+      "categoryId": "cat-main",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8673,7 +8298,7 @@
       "name": "Arrabiata Pasta",
       "price": 499,
       "description": "Choice of Penne, Spaghetti or Macaroni in spicy tomato concasse cooked in garlic, onion, tempered with basil, chilli flakes and herbs",
-      "categoryId": "cat-new-pasta",
+      "categoryId": "cat-pasta",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8688,7 +8313,7 @@
       "name": "Creamy Cheese Risotto",
       "price": 499,
       "description": "Italian Arborio rice, broccoli, bell peppers, zucchini and exotic veggies in rich creamy cheese sauce",
-      "categoryId": "cat-new-risotto",
+      "categoryId": "cat-pasta",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8703,7 +8328,7 @@
       "name": "Mushroom Risotto",
       "price": 499,
       "description": "Slow-cooked Arborio rice, mascarpone cheese sauce, sautéed button mushrooms and exotic veggies",
-      "categoryId": "cat-new-risotto",
+      "categoryId": "cat-pasta",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8718,7 +8343,7 @@
       "name": "Avocado Risotto",
       "price": 499,
       "description": "Arborio rice cooked in rich avocado cream, mascarpone cheese and garden exotic veggies",
-      "categoryId": "cat-new-risotto",
+      "categoryId": "cat-pasta",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8733,7 +8358,7 @@
       "name": "Veg Exotica Baked Dish",
       "price": 599,
       "description": "Exotica vegetables layered with cheesy tomato concasse sauce baked to golden perfection in a casserole",
-      "categoryId": "cat-new-baked-dish",
+      "categoryId": "cat-pasta",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8748,7 +8373,7 @@
       "name": "Veg Pulao (Plain / Masala)",
       "price": 349,
       "description": "Fragrant basmati rice gently cooked with fresh seasonal vegetables and whole aromatic spices",
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8763,7 +8388,7 @@
       "name": "Chur Chur Naan",
       "price": 159,
       "description": "Crisp and crumbly multi-layered spiced Amritsari naan crushed with rich butter",
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8778,7 +8403,7 @@
       "name": "Roomali Roti",
       "price": 59,
       "description": "Handkerchief-thin delicate flatbread cooked on inverted tawa",
-      "categoryId": "cat-new-sides-breads",
+      "categoryId": "cat-breads",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8793,7 +8418,7 @@
       "name": "Pineapple Raita",
       "price": 199,
       "description": "Creamy chilled yoghurt blended with sweet juicy pineapple titbits",
-      "categoryId": "cat-new-raita",
+      "categoryId": "cat-1791451005238",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8808,7 +8433,7 @@
       "name": "Phirni",
       "price": 369,
       "description": "Traditional Kashmiri slow-cooked ground rice pudding infused with saffron, cardamom and silver vark",
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8823,7 +8448,7 @@
       "name": "Triple Sundae",
       "price": 469,
       "description": "Decadent trio of gourmet ice cream scoops topped with hot chocolate fudge, roasted almonds and wafers",
-      "categoryId": "cat-new-desserts",
+      "categoryId": "cat-desserts",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8838,7 +8463,7 @@
       "name": "Honey Crispy Noodles with Ice-Cream",
       "price": 349,
       "description": "Golden fried crispy noodles tossed in sweet honey glaze and toasted sesame seeds, served with vanilla ice cream",
-      "categoryId": "cat-new-rice-noodles",
+      "categoryId": "cat-dal-rice",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8853,7 +8478,7 @@
       "name": "Hot AeroPress",
       "price": 260,
       "description": "Air-pressure extracted manual brew delivering a clean, rich, smooth-bodied cup",
-      "categoryId": "cat-new-manual-brew",
+      "categoryId": "cat-1791456035693",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8868,7 +8493,7 @@
       "name": "Ice AeroPress",
       "price": 299,
       "description": "Concentrated AeroPress extraction plunged over ice for intense crisp coffee flavor",
-      "categoryId": "cat-new-iced-coffee",
+      "categoryId": "cat-1791455573207",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8883,7 +8508,7 @@
       "name": "Red Bull Ice Tea",
       "price": 360,
       "description": "Energizing iced tea charged with sparkling Red Bull energy and citrus",
-      "categoryId": "cat-new-ice-teas",
+      "categoryId": "cat-1791457426923",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8898,7 +8523,7 @@
       "name": "Yuzu Mocktail",
       "price": 360,
       "description": "Exotic Japanese yuzu citrus paired with botanicals and sparkling bubbles",
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8913,7 +8538,7 @@
       "name": "Mint Mojito (Mint / Orange / Cranberry / Watermelon)",
       "price": 210,
       "description": "Classic Cuban refresher with muddled mint leaves, lime wedges, simple syrup and your choice of flavor topped with soda",
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
@@ -8928,7 +8553,7 @@
       "name": "Mango Spicy",
       "price": 210,
       "description": "Alphonso mango puree with a tingling rim of chilli salt, jalapeño and lime",
-      "categoryId": "cat-new-mocktails",
+      "categoryId": "cat-mocktails",
       "isAvailable": true,
       "veg": true,
       "isVeg": true,
