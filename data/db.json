@@ -423,11 +423,7 @@
       "name": "Brownie Blend",
       "portion": "",
       "prepTime": "",
-      "price": 390,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 390
     },
     {
       "categoryId": "cat-1791467207692",
@@ -442,11 +438,7 @@
       "name": "Extra Mushrooms",
       "portion": "",
       "prepTime": "",
-      "price": 78,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 78
     },
     {
       "categoryId": "cat-titbits",
@@ -461,11 +453,7 @@
       "name": "Tandoori Platter",
       "portion": "",
       "prepTime": "",
-      "price": 1199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 1199
     },
     {
       "categoryId": "cat-titbits",
@@ -480,11 +468,7 @@
       "name": "Velvet Seek Kabaab",
       "portion": "",
       "prepTime": "",
-      "price": 519,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 519
     },
     {
       "categoryId": "cat-titbits",
@@ -499,11 +483,7 @@
       "name": "Awadhi Seek Kabaab",
       "portion": "",
       "prepTime": "",
-      "price": 499,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 499
     },
     {
       "categoryId": "cat-titbits",
@@ -518,11 +498,7 @@
       "name": "Lasooni Paneer Tikka",
       "portion": "",
       "prepTime": "",
-      "price": 499,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 499
     },
     {
       "categoryId": "cat-titbits",
@@ -537,11 +513,7 @@
       "name": "Lasooni Broccoli",
       "portion": "",
       "prepTime": "",
-      "price": 519,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 519
     },
     {
       "categoryId": "cat-titbits",
@@ -556,11 +528,7 @@
       "name": "Paneer Charmola",
       "portion": "",
       "prepTime": "",
-      "price": 519,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 519
     },
     {
       "categoryId": "cat-titbits",
@@ -575,11 +543,7 @@
       "name": "Paneer Banjara",
       "portion": "",
       "prepTime": "",
-      "price": 519,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 519
     },
     {
       "categoryId": "cat-titbits",
@@ -594,11 +558,7 @@
       "name": "Pahadi Paneer",
       "portion": "",
       "prepTime": "",
-      "price": 499,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 499
     },
     {
       "categoryId": "cat-titbits",
@@ -613,11 +573,7 @@
       "name": "Paneer Tikka",
       "portion": "",
       "prepTime": "",
-      "price": 499,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 499
     },
     {
       "categoryId": "cat-1791456035693",
@@ -632,11 +588,7 @@
       "name": "Wine Barrel",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791456035693",
@@ -651,11 +603,7 @@
       "name": "Rum Barrel",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791456035693",
@@ -670,11 +618,7 @@
       "name": "Whiskey Barrel",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791455573207",
@@ -689,11 +633,7 @@
       "name": "Redbull Espresso",
       "portion": "",
       "prepTime": "",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -708,11 +648,7 @@
       "name": "Red Bull",
       "portion": "",
       "prepTime": "",
-      "price": 180,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 180
     },
     {
       "categoryId": "cat-desserts",
@@ -727,11 +663,7 @@
       "name": "Vanilla/Chocolate Ice cream",
       "portion": "",
       "prepTime": "",
-      "price": 59,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 59
     },
     {
       "categoryId": "cat-desserts",
@@ -746,11 +678,7 @@
       "name": "Brownie with ice cream",
       "portion": "",
       "prepTime": "",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-desserts",
@@ -765,11 +693,7 @@
       "name": "Hot Chocolate Brownie",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -784,11 +708,7 @@
       "name": "Limca",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-pizza",
@@ -803,11 +723,7 @@
       "name": "Mexican Delight",
       "portion": "",
       "prepTime": "",
-      "price": 749,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 749
     },
     {
       "categoryId": "cat-pizza",
@@ -822,11 +738,7 @@
       "name": "LM Smoky Garlic Bread",
       "portion": "",
       "prepTime": "",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-chinese",
@@ -841,11 +753,7 @@
       "name": "Mashroom Chilli",
       "portion": "",
       "prepTime": "",
-      "price": 369,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 369
     },
     {
       "categoryId": "cat-main",
@@ -860,11 +768,7 @@
       "name": "Veg. Kadai",
       "portion": "",
       "prepTime": "",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-main",
@@ -879,11 +783,7 @@
       "name": "Paneer Angara",
       "portion": "",
       "prepTime": "",
-      "price": 449,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 449
     },
     {
       "categoryId": "cat-main",
@@ -898,11 +798,7 @@
       "name": "Kaju Do Pyaza",
       "portion": "",
       "prepTime": "",
-      "price": 449,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 449
     },
     {
       "categoryId": "cat-1791457426923",
@@ -917,11 +813,7 @@
       "name": "Citrus Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791457069283",
@@ -936,11 +828,7 @@
       "name": "Nutella Shake",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-1791457069283",
@@ -955,11 +843,7 @@
       "name": "Kitkat Shake",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -974,11 +858,7 @@
       "name": "Pita Bread",
       "portion": "",
       "prepTime": "",
-      "price": 80,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 80
     },
     {
       "categoryId": "cat-1791467207692",
@@ -993,11 +873,7 @@
       "name": "Extra Veggies",
       "portion": "",
       "prepTime": "",
-      "price": 75,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 75
     },
     {
       "categoryId": "cat-breads",
@@ -1012,11 +888,7 @@
       "name": "Garlic Naan",
       "portion": "",
       "prepTime": "",
-      "price": 130,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 130
     },
     {
       "categoryId": "cat-breads",
@@ -1031,11 +903,7 @@
       "name": "Butter Kulcha",
       "portion": "",
       "prepTime": "",
-      "price": 99,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 99
     },
     {
       "categoryId": "cat-1791467207692",
@@ -1050,11 +918,7 @@
       "name": "Extra Paneer",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-1791467207692",
@@ -1069,11 +933,7 @@
       "name": "Extra Ghee",
       "portion": "",
       "prepTime": "",
-      "price": 59,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 59
     },
     {
       "categoryId": "cat-1791467207692",
@@ -1088,11 +948,7 @@
       "name": "Extra Butter",
       "portion": "",
       "prepTime": "",
-      "price": 59,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 59
     },
     {
       "categoryId": "cat-1791467207692",
@@ -1107,11 +963,7 @@
       "name": "Extra Sizzler Sauce",
       "portion": "",
       "prepTime": "",
-      "price": 99,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 99
     },
     {
       "categoryId": "cat-1791467207692",
@@ -1126,11 +978,7 @@
       "name": "Extra Chhese Dip",
       "portion": "",
       "prepTime": "",
-      "price": 75,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 75
     },
     {
       "categoryId": "cat-1791457660179",
@@ -1145,11 +993,7 @@
       "name": "Litchi Mojito",
       "portion": "",
       "prepTime": "",
-      "price": 230,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 230
     },
     {
       "categoryId": "cat-1791457660179",
@@ -1164,11 +1008,7 @@
       "name": "Passion fruit mojito",
       "portion": "",
       "prepTime": "",
-      "price": 250,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 250
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1183,11 +1023,7 @@
       "name": "Oreo Shake",
       "portion": "",
       "prepTime": "",
-      "price": 289,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 289
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1202,11 +1038,7 @@
       "name": "Coconut Shake",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1221,11 +1053,7 @@
       "name": "Butterscotch Shake",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1240,11 +1068,7 @@
       "name": "Peanut Butter and Kaju Shake",
       "portion": "",
       "prepTime": "",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1259,11 +1083,7 @@
       "name": "Chocolate Shake",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1278,11 +1098,7 @@
       "name": "Vanilla Shake",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791457069283",
@@ -1297,11 +1113,7 @@
       "name": "Biscoff Shake",
       "portion": "",
       "prepTime": "",
-      "price": 369,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 369
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1316,11 +1128,7 @@
       "name": "Peanut Butter & Kaju Blend",
       "portion": "",
       "prepTime": "",
-      "price": 289,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 289
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1335,11 +1143,7 @@
       "name": "Caramel Blend",
       "portion": "",
       "prepTime": "",
-      "price": 249,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 249
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1354,11 +1158,7 @@
       "name": "Biscoff Blend",
       "portion": "",
       "prepTime": "",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1373,11 +1173,7 @@
       "name": "Nutella Blend",
       "portion": "",
       "prepTime": "",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1392,11 +1188,7 @@
       "name": "Irish Blend",
       "portion": "",
       "prepTime": "",
-      "price": 249,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 249
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1411,11 +1203,7 @@
       "name": "Hazelnut Blend",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1430,11 +1218,7 @@
       "name": "Oreo Blend",
       "portion": "",
       "prepTime": "",
-      "price": 440,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 440
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1449,11 +1233,7 @@
       "name": "Chocolate Blend",
       "portion": "",
       "prepTime": "",
-      "price": 359,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 359
     },
     {
       "categoryId": "cat-1791456648428",
@@ -1468,11 +1248,7 @@
       "name": "Ice-Cream Blend",
       "portion": "",
       "prepTime": "",
-      "price": 249,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 249
     },
     {
       "categoryId": "cat-1791456309169",
@@ -1487,11 +1263,7 @@
       "name": "Butter Scotch Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-mocktails",
@@ -1506,11 +1278,7 @@
       "name": "Rose Mary",
       "portion": "",
       "prepTime": "",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-mocktails",
@@ -1525,11 +1293,7 @@
       "name": "Red Kiss",
       "portion": "",
       "prepTime": "",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-mocktails",
@@ -1547,11 +1311,7 @@
       "name": "Fresh Lime Soda",
       "portion": "",
       "prepTime": "",
-      "price": 120,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 120
     },
     {
       "categoryId": "cat-soups",
@@ -1567,11 +1327,7 @@
       "name": "Tomato Basil Soup",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-soups",
@@ -1587,11 +1343,7 @@
       "name": "Lemon Coriander Soup",
       "portion": "",
       "prepTime": "",
-      "price": 209,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 209
     },
     {
       "categoryId": "cat-soups",
@@ -1607,11 +1359,7 @@
       "name": "Hot Garlic Soup",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-soups",
@@ -1627,11 +1375,7 @@
       "name": "Veg Manchow Soup",
       "portion": "",
       "prepTime": "",
-      "price": 219,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 219
     },
     {
       "categoryId": "cat-soups",
@@ -1645,11 +1389,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Almond Broccoli Velouté",
-      "price": 225,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 225
     },
     {
       "categoryId": "cat-soups",
@@ -1663,11 +1403,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Burnt Garlic Thai Khow Suey Soup",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-salads",
@@ -1681,11 +1417,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Watermelon & Feta Salad",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-salads",
@@ -1699,11 +1431,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Avocado Caesar Salad",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-salads",
@@ -1717,11 +1445,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Fattoush Mediterranean Salad",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-titbits",
@@ -1735,11 +1459,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Artisanal Cheese Bombs",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-titbits",
@@ -1753,11 +1473,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Hara Bhara Kebab",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-titbits",
@@ -1771,11 +1487,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tomato Barbeque Cottage Cheese",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-titbits",
@@ -1789,11 +1501,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Peri Peri Loaded Fries",
-      "price": 159,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 159
     },
     {
       "categoryId": "cat-tandoor",
@@ -1807,11 +1515,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Chermoula Tikka",
-      "price": 359,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 359
     },
     {
       "categoryId": "cat-tandoor",
@@ -1825,11 +1529,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Classic Paneer Tikka",
-      "price": 345,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 345
     },
     {
       "categoryId": "cat-tandoor",
@@ -1843,11 +1543,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tandoori Stuffed Button Mushrooms",
-      "price": 319,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 319
     },
     {
       "categoryId": "cat-tandoor",
@@ -1861,11 +1557,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Lasooni Broccoli Florets",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-tandoor",
@@ -1879,11 +1571,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "La Mensa Grand Tandoori Platter",
-      "price": 999,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 999
     },
     {
       "categoryId": "cat-chinese",
@@ -1899,11 +1587,7 @@
       "name": "Veg Manchurian Dry",
       "portion": "",
       "prepTime": "",
-      "price": 300,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 300
     },
     {
       "categoryId": "cat-chinese",
@@ -1919,11 +1603,7 @@
       "name": "Paneer Chilli Dry",
       "portion": "",
       "prepTime": "",
-      "price": 339,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 339
     },
     {
       "categoryId": "cat-chinese",
@@ -1937,11 +1617,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Thread Paneer Rolls",
-      "price": 335,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 335
     },
     {
       "categoryId": "cat-chinese",
@@ -1955,11 +1631,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Corn Chinese Balls",
-      "price": 370,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 370
     },
     {
       "categoryId": "cat-pasta",
@@ -1973,11 +1645,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Fettuccine Alfredo Bianco",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-pasta",
@@ -1991,11 +1659,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Pink Sauce Penne Rose",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -2009,11 +1673,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Falafel & Hummus Mezze Platter",
-      "price": 1299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 1299
     },
     {
       "categoryId": "cat-pasta",
@@ -2027,11 +1687,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Four Cheese Garlic Bread",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-pasta",
@@ -2045,11 +1701,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Classic Tomato Bruschetta",
-      "price": 439,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 439
     },
     {
       "categoryId": "cat-pizza",
@@ -2065,11 +1717,7 @@
       "name": "Margherita Classica",
       "portion": "",
       "prepTime": "",
-      "price": 649,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 649
     },
     {
       "categoryId": "cat-pizza",
@@ -2085,11 +1733,7 @@
       "name": "Veg Exotica Gourmet Pizza",
       "portion": "",
       "prepTime": "",
-      "price": 749,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 749
     },
     {
       "categoryId": "cat-pizza",
@@ -2105,11 +1749,7 @@
       "name": "Paneer Makhani Fusion Pizza",
       "portion": "",
       "prepTime": "",
-      "price": 719,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 719
     },
     {
       "categoryId": "cat-main",
@@ -2125,11 +1765,7 @@
       "name": "Paneer Lababdar",
       "portion": "",
       "prepTime": "",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-main",
@@ -2145,11 +1781,7 @@
       "name": "Lasooni Paneer",
       "portion": "",
       "prepTime": "",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-main",
@@ -2165,11 +1797,7 @@
       "name": "Veg Kolhapuri",
       "portion": "",
       "prepTime": "",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-main",
@@ -2185,11 +1813,7 @@
       "name": "Veg Deewani Handi",
       "portion": "",
       "prepTime": "",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-main",
@@ -2205,11 +1829,7 @@
       "name": "Kaju Butter Masala",
       "portion": "",
       "prepTime": "",
-      "price": 439,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 439
     },
     {
       "categoryId": "cat-dal-rice",
@@ -2225,11 +1845,7 @@
       "name": "Dal Fry / Dal Tadka",
       "portion": "",
       "prepTime": "",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-dal-rice",
@@ -2245,11 +1861,7 @@
       "name": "Dal Makhani",
       "portion": "",
       "prepTime": "",
-      "price": 429,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 429
     },
     {
       "categoryId": "cat-dal-rice",
@@ -2263,11 +1875,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Steamed Royal Basmati Rice",
-      "price": 190,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 190
     },
     {
       "categoryId": "cat-dal-rice",
@@ -2283,11 +1891,7 @@
       "name": "Jeera Rice",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-dal-rice",
@@ -2301,11 +1905,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Dum Pukht Veg Biryani",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-breads",
@@ -2321,11 +1921,7 @@
       "name": "Tandoori Roti (Plain / Butter)",
       "portion": "",
       "prepTime": "",
-      "price": 65,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 65
     },
     {
       "categoryId": "cat-breads",
@@ -2341,11 +1937,7 @@
       "name": "Lachha Paratha",
       "portion": "",
       "prepTime": "",
-      "price": 110,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 110
     },
     {
       "categoryId": "cat-breads",
@@ -2361,11 +1953,7 @@
       "name": "Naan (Plain / Butter)",
       "portion": "",
       "prepTime": "",
-      "price": 99,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 99
     },
     {
       "categoryId": "cat-breads",
@@ -2381,11 +1969,7 @@
       "name": "Chilli Garlic Naan",
       "portion": "",
       "prepTime": "",
-      "price": 139,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 139
     },
     {
       "categoryId": "cat-breads",
@@ -2401,11 +1985,7 @@
       "name": "Cheese Garlic Naan",
       "portion": "",
       "prepTime": "",
-      "price": 159,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 159
     },
     {
       "categoryId": "cat-mocktails",
@@ -2421,11 +2001,7 @@
       "name": "Yuzu",
       "portion": "",
       "prepTime": "",
-      "price": 339,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 339
     },
     {
       "categoryId": "cat-mocktails",
@@ -2444,11 +2020,7 @@
       "name": "La-Pino",
       "portion": "",
       "prepTime": "",
-      "price": 339,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 339
     },
     {
       "categoryId": "cat-mocktails",
@@ -2464,11 +2036,7 @@
       "name": "Mango Mule",
       "portion": "",
       "prepTime": "",
-      "price": 260,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 260
     },
     {
       "categoryId": "cat-mocktails",
@@ -2484,11 +2052,7 @@
       "name": "Golden River",
       "portion": "",
       "prepTime": "",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-mocktails",
@@ -2504,11 +2068,7 @@
       "name": "Blue Lagoon",
       "portion": "",
       "prepTime": "",
-      "price": 349,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 349
     },
     {
       "categoryId": "cat-salads",
@@ -2522,11 +2082,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Masala Butter Milk (Chaas)",
-      "price": 85,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 85
     },
     {
       "categoryId": "cat-salads",
@@ -2540,11 +2096,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Royal Mango Lassi",
-      "price": 110,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 110
     },
     {
       "categoryId": "cat-desserts",
@@ -2560,11 +2112,7 @@
       "name": "Sizzling Brownie",
       "portion": "",
       "prepTime": "",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-desserts",
@@ -2578,11 +2126,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Gulab Jamun with Kesar Rabdi",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-desserts",
@@ -2596,11 +2140,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Assorted Gourmet Ice Cream",
-      "price": 120,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 120
     },
     {
       "categoryId": "cat-soups",
@@ -2614,11 +2154,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Manchow Soup",
-      "price": 210,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 210
     },
     {
       "categoryId": "cat-soups",
@@ -2632,11 +2168,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Minestrone Soup",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-soups",
@@ -2650,11 +2182,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Wild Mushroom Soup",
-      "price": 230,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 230
     },
     {
       "categoryId": "cat-soups",
@@ -2668,11 +2196,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Chilly Bean Soup",
-      "price": 230,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 230
     },
     {
       "categoryId": "cat-soups",
@@ -2686,11 +2210,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Roasted Almond Broccoli Soup",
-      "price": 250,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 250
     },
     {
       "categoryId": "cat-soups",
@@ -2704,11 +2224,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tom Yum Soup",
-      "price": 250,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 250
     },
     {
       "categoryId": "cat-soups",
@@ -2722,11 +2238,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Khow Suey Soup",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-soups",
@@ -2740,11 +2252,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Broccoli & Cheddar Soup",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-soups",
@@ -2758,11 +2266,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Dumpling Soup",
-      "price": 230,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 230
     },
     {
       "categoryId": "cat-soups",
@@ -2776,11 +2280,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Hot Pot Soup",
-      "price": 650,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 650
     },
     {
       "categoryId": "cat-soups",
@@ -2794,11 +2294,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Filipino Soup",
-      "price": 260,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 260
     },
     {
       "categoryId": "cat-soups",
@@ -2812,11 +2308,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tom Kha Soup",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-soups",
@@ -2830,11 +2322,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Sweetcorn Soup",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-salads",
@@ -2850,11 +2338,7 @@
       "name": "Caesar Salad",
       "portion": "",
       "prepTime": "",
-      "price": 289,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 289
     },
     {
       "categoryId": "cat-salads",
@@ -2868,11 +2352,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Fattoush Salad",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-salads",
@@ -2886,11 +2366,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Green Salad",
-      "price": 130,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 130
     },
     {
       "categoryId": "cat-salads",
@@ -2906,11 +2382,7 @@
       "name": "Antipasti Salad",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-salads",
@@ -2926,11 +2398,7 @@
       "name": "Green Salad",
       "portion": "",
       "prepTime": "",
-      "price": 170,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 170
     },
     {
       "categoryId": "cat-salads",
@@ -2944,11 +2412,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Som Tom Salad",
-      "price": 290,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 290
     },
     {
       "categoryId": "cat-1791451005238",
@@ -2964,11 +2428,7 @@
       "name": "Roasted Papad",
       "portion": "",
       "prepTime": "",
-      "price": 50,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 50
     },
     {
       "categoryId": "cat-1791451005238",
@@ -2984,11 +2444,7 @@
       "name": "Fried Papad",
       "portion": "",
       "prepTime": "",
-      "price": 60,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 60
     },
     {
       "categoryId": "cat-1791451005238",
@@ -3004,11 +2460,7 @@
       "name": "Masala Papad",
       "portion": "",
       "prepTime": "",
-      "price": 85,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 85
     },
     {
       "categoryId": "cat-1791451005238",
@@ -3024,11 +2476,7 @@
       "name": "Cheese Masala Papad",
       "portion": "",
       "prepTime": "",
-      "price": 129,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 129
     },
     {
       "categoryId": "cat-1791451005238",
@@ -3049,11 +2497,7 @@
       "name": "Butter Milk",
       "portion": "",
       "prepTime": "",
-      "price": 85,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 85
     },
     {
       "categoryId": "cat-1791451005238",
@@ -3069,11 +2513,7 @@
       "name": "Lassi",
       "portion": "",
       "prepTime": "",
-      "price": 110,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 110
     },
     {
       "categoryId": "cat-titbits",
@@ -3087,11 +2527,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Croquettes",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-titbits",
@@ -3105,11 +2541,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Dynamite Cheese Bombs",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-titbits",
@@ -3123,11 +2555,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Peri Peri Paneer",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-titbits",
@@ -3141,11 +2569,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Potato Corn Jacket",
-      "price": 369,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 369
     },
     {
       "categoryId": "cat-titbits",
@@ -3159,11 +2583,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Crackling Spinach with Almond Silver",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-titbits",
@@ -3177,11 +2597,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Saute Mushroom",
-      "price": 390,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 390
     },
     {
       "categoryId": "cat-titbits",
@@ -3195,11 +2611,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tikhi Matar Ki Potli",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-titbits",
@@ -3215,11 +2627,7 @@
       "name": "French Fries",
       "portion": "",
       "prepTime": "",
-      "price": 149,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 149
     },
     {
       "categoryId": "cat-titbits",
@@ -3235,11 +2643,7 @@
       "name": "Peri Peri Fries",
       "portion": "",
       "prepTime": "",
-      "price": 159,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 159
     },
     {
       "categoryId": "cat-titbits",
@@ -3253,11 +2657,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Potato Wedges",
-      "price": 210,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 210
     },
     {
       "categoryId": "cat-tandoor",
@@ -3271,11 +2671,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tandoori Stuffed Mushrooms",
-      "price": 339,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 339
     },
     {
       "categoryId": "cat-tandoor",
@@ -3289,11 +2685,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Tikka",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-tandoor",
@@ -3307,11 +2699,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Multani",
-      "price": 365,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 365
     },
     {
       "categoryId": "cat-tandoor",
@@ -3325,11 +2713,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Chermoula",
-      "price": 380,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 380
     },
     {
       "categoryId": "cat-tandoor",
@@ -3343,11 +2727,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tandoori Soya Chaap",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-tandoor",
@@ -3361,11 +2741,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Lassoni Broccoli",
-      "price": 410,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 410
     },
     {
       "categoryId": "cat-tandoor",
@@ -3379,11 +2755,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tandoori Platter",
-      "price": 989,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 989
     },
     {
       "categoryId": "cat-tandoor",
@@ -3397,11 +2769,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Chef Special Mushroom",
-      "price": 380,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 380
     },
     {
       "categoryId": "cat-tandoor",
@@ -3415,11 +2783,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "BBQ Paneer",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-tandoor",
@@ -3433,11 +2797,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Aloo Ki Najakat",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-tandoor",
@@ -3451,11 +2811,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Velvet Seekh Kebab",
-      "price": 350,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 350
     },
     {
       "categoryId": "cat-chinese",
@@ -3469,11 +2825,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Manchurian",
-      "price": 290,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 290
     },
     {
       "categoryId": "cat-chinese",
@@ -3487,11 +2839,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Crispy (Green/Red)",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-chinese",
@@ -3505,11 +2853,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Chilli Baby Corn",
-      "price": 335,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 335
     },
     {
       "categoryId": "cat-chinese",
@@ -3523,11 +2867,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Jungli Paneer",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-chinese",
@@ -3541,11 +2881,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Red Cook / Paneer Chilli",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-chinese",
@@ -3559,11 +2895,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "American Corn Salt & Pepper",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-chinese",
@@ -3577,11 +2909,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Butter Garlic Vegetable",
-      "price": 470,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 470
     },
     {
       "categoryId": "cat-chinese",
@@ -3595,11 +2923,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Saiwoo Paneer",
-      "price": 390,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 390
     },
     {
       "categoryId": "cat-chinese",
@@ -3615,11 +2939,7 @@
       "name": "Thread Paneer",
       "portion": "",
       "prepTime": "",
-      "price": 429,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 429
     },
     {
       "categoryId": "cat-chinese",
@@ -3633,11 +2953,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Spinach Cottage Cheese Ball in Sweet & Spicy Sauce",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-chinese",
@@ -3651,11 +2967,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Shanghai Spring Roll",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-chinese",
@@ -3669,11 +2981,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Smoke Chilly Cottage Cheese Mushroom & Water Chestnut",
-      "price": 410,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 410
     },
     {
       "categoryId": "cat-chinese",
@@ -3687,11 +2995,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Crispy Lotus Stem with Curry Leaves & Black Pepper",
-      "price": 380,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 380
     },
     {
       "categoryId": "cat-chinese",
@@ -3705,11 +3009,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Hot Garlic Sauce",
-      "price": 269,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 269
     },
     {
       "categoryId": "cat-chinese",
@@ -3723,11 +3023,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Hot Garlic Sauce",
-      "price": 340,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 340
     },
     {
       "categoryId": "cat-chinese",
@@ -3741,11 +3037,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Black Bean Sauce",
-      "price": 269,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 269
     },
     {
       "categoryId": "cat-chinese",
@@ -3759,11 +3051,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Black Bean Sauce",
-      "price": 340,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 340
     },
     {
       "categoryId": "cat-chinese",
@@ -3777,11 +3065,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Burmese Khao-Suey Rice/Noodles",
-      "price": 599,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 599
     },
     {
       "categoryId": "cat-chinese",
@@ -3795,11 +3079,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Fried Rice",
-      "price": 285,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 285
     },
     {
       "categoryId": "cat-chinese",
@@ -3813,11 +3093,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Burnt Garlic Fried Rice",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-chinese",
@@ -3831,11 +3107,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Nasi Goreng",
-      "price": 599,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 599
     },
     {
       "categoryId": "cat-chinese",
@@ -3849,11 +3121,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Mee Goreng",
-      "price": 599,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 599
     },
     {
       "categoryId": "cat-chinese",
@@ -3867,11 +3135,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Malaysian Pot Rice",
-      "price": 379,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 379
     },
     {
       "categoryId": "cat-chinese",
@@ -3885,11 +3149,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Hakka Noodles",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-chinese",
@@ -3903,11 +3163,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Schezwan Noodles",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-chinese",
@@ -3921,11 +3177,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Singapore Noodles",
-      "price": 345,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 345
     },
     {
       "categoryId": "cat-chinese",
@@ -3939,11 +3191,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "American Chop Suey",
-      "price": 320,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 320
     },
     {
       "categoryId": "cat-chinese",
@@ -3957,11 +3205,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Pad Thai Noodles",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-chinese",
@@ -3975,11 +3219,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Chilly Garlic Noodles",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-chinese",
@@ -3993,11 +3233,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Japanese Wheat Noodles",
-      "price": 359,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 359
     },
     {
       "categoryId": "cat-chinese",
@@ -4011,11 +3247,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Japanese Blue Fried Rice",
-      "price": 379,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 379
     },
     {
       "categoryId": "cat-chinese",
@@ -4029,11 +3261,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Black Pepper Sauce",
-      "price": 269,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 269
     },
     {
       "categoryId": "cat-chinese",
@@ -4047,11 +3275,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Thai Curry (Red/Green)",
-      "price": 469,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 469
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4065,11 +3289,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Black Pav Bhaji Fondue",
-      "price": 539,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 539
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4083,11 +3303,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Cheese Fondue",
-      "price": 640,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 640
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4101,11 +3317,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Desi Treat Fondue",
-      "price": 670,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 670
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4119,11 +3331,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tex Mex Nachos",
-      "price": 429,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 429
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4137,11 +3345,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Enchiladas",
-      "price": 439,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 439
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4155,11 +3359,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Mexican Rice with Salsa",
-      "price": 450,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 450
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4173,11 +3373,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Burrito Bowl",
-      "price": 470,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 470
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4191,11 +3387,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Nachos Platter",
-      "price": 599,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 599
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4209,11 +3401,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Spinach Cottage Cheese Steak with Garlic Pepper Sauce",
-      "price": 610,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 610
     },
     {
       "categoryId": "cat-fondue-mexican",
@@ -4227,11 +3415,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Grilled Cottage Cheese with Peri Peri Sauce",
-      "price": 610,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 610
     },
     {
       "categoryId": "cat-pasta",
@@ -4247,11 +3431,7 @@
       "name": "Pomodoro Pasta",
       "portion": "",
       "prepTime": "",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-pasta",
@@ -4267,11 +3447,7 @@
       "name": "Cheese Alfredo Pasta",
       "portion": "",
       "prepTime": "",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-pasta",
@@ -4287,11 +3463,7 @@
       "name": "Pink Sauce Pasta",
       "portion": "",
       "prepTime": "",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-pasta",
@@ -4305,11 +3477,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Masala Mafia Pasta",
-      "price": 360,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 360
     },
     {
       "categoryId": "cat-pasta",
@@ -4323,11 +3491,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Pesto Pasta",
-      "price": 420,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 420
     },
     {
       "categoryId": "cat-pasta",
@@ -4341,11 +3505,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Spinach & Corn Cheese Ravioli",
-      "price": 480,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 480
     },
     {
       "categoryId": "cat-pasta",
@@ -4359,11 +3519,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Spaghetti Aglio Olio",
-      "price": 460,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 460
     },
     {
       "categoryId": "cat-pasta",
@@ -4379,11 +3535,7 @@
       "name": "Veg. Lasagne",
       "portion": "",
       "prepTime": "",
-      "price": 689,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 689
     },
     {
       "categoryId": "cat-pasta",
@@ -4397,11 +3549,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Veg. Au Gratin",
-      "price": 490,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 490
     },
     {
       "categoryId": "cat-pasta",
@@ -4415,11 +3563,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg. Exotica",
-      "price": 490,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 490
     },
     {
       "categoryId": "cat-pasta",
@@ -4433,11 +3577,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Pineapple Mac and Cheese",
-      "price": 490,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 490
     },
     {
       "categoryId": "cat-pasta",
@@ -4451,11 +3591,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Marinara Risotto",
-      "price": 430,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 430
     },
     {
       "categoryId": "cat-pasta",
@@ -4469,11 +3605,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Sundried Tomato Risotto",
-      "price": 480,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 480
     },
     {
       "categoryId": "cat-pasta",
@@ -4487,11 +3619,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Formaggio Risotto",
-      "price": 510,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 510
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -4505,11 +3633,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Hummus with Pita",
-      "price": 290,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 290
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -4525,11 +3649,7 @@
       "name": "Falafel Pita Pocket",
       "portion": "",
       "prepTime": "",
-      "price": 359,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 359
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -4545,11 +3665,7 @@
       "name": "Falafel Platter",
       "portion": "",
       "prepTime": "",
-      "price": 1299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 1299
     },
     {
       "categoryId": "cat-1791451354388",
@@ -4565,11 +3681,7 @@
       "name": "Veg. Cutlet in Mexican Sauce Sizzler",
       "portion": "",
       "prepTime": "",
-      "price": 660,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 660
     },
     {
       "categoryId": "cat-1791451354388",
@@ -4585,11 +3697,7 @@
       "name": "Paneer Shashlik Sizzler",
       "portion": "",
       "prepTime": "",
-      "price": 670,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 670
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -4603,11 +3711,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Stuffed Mushroom in Smoked Barbeque Sauce Sizzler",
-      "price": 680,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 680
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -4621,11 +3725,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Asian Fire Sizzler",
-      "price": 640,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 640
     },
     {
       "categoryId": "cat-lebanese-sizzler",
@@ -4639,11 +3739,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Teppanyaki Sizzler",
-      "price": 660,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 660
     },
     {
       "categoryId": "cat-1791451354388",
@@ -4659,11 +3755,7 @@
       "name": "Chef's Special Sizzler",
       "portion": "",
       "prepTime": "",
-      "price": 730,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 730
     },
     {
       "categoryId": "cat-pizza",
@@ -4677,11 +3769,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Creamy Spinach Corn Wild Mushroom & 3 Cheese Toast",
-      "price": 390,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 390
     },
     {
       "categoryId": "cat-pizza",
@@ -4695,11 +3783,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Sundried Tomato Ricotta Toast",
-      "price": 340,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 340
     },
     {
       "categoryId": "cat-pizza",
@@ -4715,11 +3799,7 @@
       "name": "Vegetable Bruschetta",
       "portion": "",
       "prepTime": "",
-      "price": 370,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 370
     },
     {
       "categoryId": "cat-pizza",
@@ -4735,11 +3815,7 @@
       "name": "Cheese Garlic Bread",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-pizza",
@@ -4753,11 +3829,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Cheese Tomato Chilly Toast",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-pizza",
@@ -4771,11 +3843,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Express Pizza",
-      "price": 549,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 549
     },
     {
       "categoryId": "cat-pizza",
@@ -4789,11 +3857,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tandoori Paneer Delight Pizza",
-      "price": 560,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 560
     },
     {
       "categoryId": "cat-pizza",
@@ -4807,11 +3871,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Mushroom Masala Pizza",
-      "price": 670,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 670
     },
     {
       "categoryId": "cat-pizza",
@@ -4825,11 +3885,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Broccoli Corn Cheese Pizza",
-      "price": 720,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 720
     },
     {
       "categoryId": "cat-pizza",
@@ -4843,11 +3899,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Supreme Pizza",
-      "price": 610,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 610
     },
     {
       "categoryId": "cat-pizza",
@@ -4861,11 +3913,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Chef Special Pizza",
-      "price": 780,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 780
     },
     {
       "categoryId": "cat-pizza",
@@ -4879,11 +3927,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Make Your Own Pizza",
-      "price": 890,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 890
     },
     {
       "categoryId": "cat-pizza",
@@ -4897,11 +3941,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Alaskan Ranch Pizza",
-      "price": 560,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 560
     },
     {
       "categoryId": "cat-pizza",
@@ -4915,11 +3955,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Alfredo Pizza",
-      "price": 610,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 610
     },
     {
       "categoryId": "cat-pizza",
@@ -4935,11 +3971,7 @@
       "name": "Pizza Al Pesto",
       "portion": "",
       "prepTime": "",
-      "price": 799,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 799
     },
     {
       "categoryId": "cat-pizza",
@@ -4953,11 +3985,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Achari Paneer Pizza",
-      "price": 620,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 620
     },
     {
       "categoryId": "cat-pizza",
@@ -4973,11 +4001,7 @@
       "name": "RRR Pizza",
       "portion": "",
       "prepTime": "",
-      "price": 1099,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 1099
     },
     {
       "categoryId": "cat-pizza",
@@ -4991,11 +4015,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Mexican Pizza",
-      "price": 680,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 680
     },
     {
       "categoryId": "cat-pizza",
@@ -5011,11 +4031,7 @@
       "name": "Paneer Chatpata Pizza",
       "portion": "",
       "prepTime": "",
-      "price": 699,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 699
     },
     {
       "categoryId": "cat-pizza",
@@ -5031,11 +4047,7 @@
       "name": "Sundried Tomato Pesto Pizza",
       "portion": "",
       "prepTime": "",
-      "price": 1099,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 1099
     },
     {
       "categoryId": "cat-pizza",
@@ -5051,11 +4063,7 @@
       "name": "Paneer Makhni Pizza",
       "portion": "",
       "prepTime": "",
-      "price": 719,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 719
     },
     {
       "categoryId": "cat-pizza",
@@ -5069,11 +4077,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Spicy Vegetable Pizza",
-      "price": 820,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 820
     },
     {
       "categoryId": "cat-pizza",
@@ -5087,11 +4091,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tri Pepper Pizza",
-      "price": 570,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 570
     },
     {
       "categoryId": "cat-pizza",
@@ -5105,11 +4105,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Tandoori Kebab Pizza",
-      "price": 810,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 810
     },
     {
       "categoryId": "cat-pizza",
@@ -5123,11 +4119,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Spinach Basil Pesto Pizza",
-      "price": 770,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 770
     },
     {
       "categoryId": "cat-pizza",
@@ -5141,11 +4133,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Cilantro Chilly Pesto Pizza",
-      "price": 920,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 920
     },
     {
       "categoryId": "cat-pizza",
@@ -5159,11 +4147,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Five Cheese Pizza",
-      "price": 810,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 810
     },
     {
       "categoryId": "cat-pizza",
@@ -5177,11 +4161,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Five Pepper Pizza",
-      "price": 610,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 610
     },
     {
       "categoryId": "cat-main",
@@ -5195,11 +4175,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Veg Diwani Handi",
-      "price": 310,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 310
     },
     {
       "categoryId": "cat-main",
@@ -5215,11 +4191,7 @@
       "name": "Veg Lazeez",
       "portion": "",
       "prepTime": "",
-      "price": 319,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 319
     },
     {
       "categoryId": "cat-main",
@@ -5235,11 +4207,7 @@
       "name": "Veg Keema Masala",
       "portion": "",
       "prepTime": "",
-      "price": 439,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 439
     },
     {
       "categoryId": "cat-main",
@@ -5255,11 +4223,7 @@
       "name": "Veg Jaipuri",
       "portion": "",
       "prepTime": "",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-main",
@@ -5275,11 +4239,7 @@
       "name": "Veg Patiyala",
       "portion": "",
       "prepTime": "",
-      "price": 340,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 340
     },
     {
       "categoryId": "cat-main",
@@ -5295,11 +4255,7 @@
       "name": "Palak Paneer",
       "portion": "",
       "prepTime": "",
-      "price": 369,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 369
     },
     {
       "categoryId": "cat-main",
@@ -5313,11 +4269,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Paneer Butter Masala",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-main",
@@ -5331,11 +4283,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Lasooni Paneer",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-main",
@@ -5349,11 +4297,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Kadai",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-main",
@@ -5369,11 +4313,7 @@
       "name": "Paneer Cheese Tikka Masala",
       "portion": "",
       "prepTime": "",
-      "price": 419,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 419
     },
     {
       "categoryId": "cat-main",
@@ -5389,11 +4329,7 @@
       "name": "Paneer Pasanda",
       "portion": "",
       "prepTime": "",
-      "price": 429,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 429
     },
     {
       "categoryId": "cat-main",
@@ -5409,11 +4345,7 @@
       "name": "Paneer Keema Masala",
       "portion": "",
       "prepTime": "",
-      "price": 359,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 359
     },
     {
       "categoryId": "cat-main",
@@ -5427,11 +4359,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Mushroom Tikka Masala",
-      "price": 420,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 420
     },
     {
       "categoryId": "cat-main",
@@ -5447,11 +4375,7 @@
       "name": "Malai Kofta",
       "portion": "",
       "prepTime": "",
-      "price": 415,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 415
     },
     {
       "categoryId": "cat-main",
@@ -5467,11 +4391,7 @@
       "name": "Sesamee Kofta",
       "portion": "",
       "prepTime": "",
-      "price": 419,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 419
     },
     {
       "categoryId": "cat-main",
@@ -5487,11 +4407,7 @@
       "name": "Cheese Kofta",
       "portion": "",
       "prepTime": "",
-      "price": 415,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 415
     },
     {
       "categoryId": "cat-main",
@@ -5507,11 +4423,7 @@
       "name": "Kaju Kofta",
       "portion": "",
       "prepTime": "",
-      "price": 519,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 519
     },
     {
       "categoryId": "cat-main",
@@ -5525,11 +4437,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Kaju Masala",
-      "price": 462,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 462
     },
     {
       "categoryId": "cat-main",
@@ -5545,11 +4453,7 @@
       "name": "Kaju Curry",
       "portion": "",
       "prepTime": "",
-      "price": 425,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 425
     },
     {
       "categoryId": "cat-main",
@@ -5565,11 +4469,7 @@
       "name": "Kaju Makhanwala",
       "portion": "",
       "prepTime": "",
-      "price": 479,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 479
     },
     {
       "categoryId": "cat-main",
@@ -5585,11 +4485,7 @@
       "name": "Soya Chap Curry",
       "portion": "",
       "prepTime": "",
-      "price": 449,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 449
     },
     {
       "categoryId": "cat-main",
@@ -5605,11 +4501,7 @@
       "name": "Cheese Butter Masala",
       "portion": "",
       "prepTime": "",
-      "price": 449,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 449
     },
     {
       "categoryId": "cat-main",
@@ -5623,11 +4515,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Lasooni Palak Mushroom",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-main",
@@ -5643,11 +4531,7 @@
       "name": "Lasooni Soya Chap",
       "portion": "",
       "prepTime": "",
-      "price": 429,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 429
     },
     {
       "categoryId": "cat-breads",
@@ -5661,11 +4545,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Roti (Plain / Butter)",
-      "price": 49,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 49
     },
     {
       "categoryId": "cat-breads",
@@ -5679,11 +4559,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Missi Roti",
-      "price": 70,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 70
     },
     {
       "categoryId": "cat-breads",
@@ -5697,11 +4573,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Laccha Paratha",
-      "price": 105,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 105
     },
     {
       "categoryId": "cat-breads",
@@ -5715,11 +4587,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Naan (Plain / Butter)",
-      "price": 89,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 89
     },
     {
       "categoryId": "cat-breads",
@@ -5733,11 +4601,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Kashmiri Naan",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-breads",
@@ -5751,11 +4615,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Kulcha (Plain / Butter)",
-      "price": 110,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 110
     },
     {
       "categoryId": "cat-breads",
@@ -5769,11 +4629,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Cheese Kulcha",
-      "price": 159,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 159
     },
     {
       "categoryId": "cat-breads",
@@ -5787,11 +4643,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Masala Kulcha",
-      "price": 160,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 160
     },
     {
       "categoryId": "cat-breads",
@@ -5805,11 +4657,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Bread Basket",
-      "price": 390,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 390
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5825,11 +4673,7 @@
       "name": "Steamed Rice",
       "portion": "",
       "prepTime": "",
-      "price": 190,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 190
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5843,11 +4687,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Kashmiri Pulao",
-      "price": 258,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 258
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5863,11 +4703,7 @@
       "name": "Chef's Special Dal Khichdi",
       "portion": "",
       "prepTime": "",
-      "price": 235,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 235
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5883,11 +4719,7 @@
       "name": "Veg. Dum Biryani",
       "portion": "",
       "prepTime": "",
-      "price": 369,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 369
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5903,11 +4735,7 @@
       "name": "Veg. Hyderabadi Dum Biryani",
       "portion": "",
       "prepTime": "",
-      "price": 369,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 369
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5921,11 +4749,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Paneer Tikka Dum Biryani",
-      "price": 380,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 380
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5939,11 +4763,7 @@
       "isJain": false,
       "isVeg": true,
       "name": "Lasooni Dal Palak",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5957,11 +4777,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Tadka Wala Dahi",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5975,11 +4791,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Plain Curd",
-      "price": 60,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 60
     },
     {
       "categoryId": "cat-dal-rice",
@@ -5993,11 +4805,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Veg. Raita / Boondi Raita",
-      "price": 99,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 99
     },
     {
       "categoryId": "cat-dal-rice",
@@ -6011,11 +4819,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Pineapple / Mix Fruit Raita",
-      "price": 120,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 120
     },
     {
       "categoryId": "cat-desserts",
@@ -6029,11 +4833,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Shahi Tukda",
-      "price": 250,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 250
     },
     {
       "categoryId": "cat-desserts",
@@ -6049,11 +4849,7 @@
       "name": "Chocolate Brownie",
       "portion": "",
       "prepTime": "",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-desserts",
@@ -6069,11 +4865,7 @@
       "name": "Sizzling Chocolate Brownie with Ice-Cream",
       "portion": "",
       "prepTime": "",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-desserts",
@@ -6087,11 +4879,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Hot Gulab Jamun",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-desserts",
@@ -6105,11 +4893,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Hot Gulab Jamun with Ice Cream",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-desserts",
@@ -6123,11 +4907,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Chocolate Roll (4 Pcs)",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-desserts",
@@ -6141,11 +4921,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Extra Cheese",
-      "price": 60,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 60
     },
     {
       "categoryId": "cat-desserts",
@@ -6159,11 +4935,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Extra Dip",
-      "price": 60,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 60
     },
     {
       "categoryId": "cat-desserts",
@@ -6177,11 +4949,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Extra Veggies",
-      "price": 60,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 60
     },
     {
       "categoryId": "cat-coffee",
@@ -6200,11 +4968,7 @@
       "name": "Espresso",
       "portion": "",
       "prepTime": "",
-      "price": 159,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 159
     },
     {
       "categoryId": "cat-coffee",
@@ -6220,11 +4984,7 @@
       "name": "Caffe Americano",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-coffee",
@@ -6240,11 +5000,7 @@
       "name": "Caffe Romano",
       "portion": "",
       "prepTime": "",
-      "price": 150,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 150
     },
     {
       "categoryId": "cat-coffee",
@@ -6260,11 +5016,7 @@
       "name": "Caffe Macchiato",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-coffee",
@@ -6280,11 +5032,7 @@
       "name": "Cappuccino",
       "portion": "",
       "prepTime": "",
-      "price": 229,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 229
     },
     {
       "categoryId": "cat-coffee",
@@ -6303,11 +5051,7 @@
       "name": "Biscoff Cappuccino",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-coffee",
@@ -6323,11 +5067,7 @@
       "name": "Caffe Latte",
       "portion": "",
       "prepTime": "",
-      "price": 225,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 225
     },
     {
       "categoryId": "cat-coffee",
@@ -6343,11 +5083,7 @@
       "name": "Cinnamon Latte",
       "portion": "",
       "prepTime": "",
-      "price": 235,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 235
     },
     {
       "categoryId": "cat-coffee",
@@ -6363,11 +5099,7 @@
       "name": "Caffe Mocha",
       "portion": "",
       "prepTime": "",
-      "price": 225,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 225
     },
     {
       "categoryId": "cat-coffee",
@@ -6383,11 +5115,7 @@
       "name": "Cardamom Mocha",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-coffee",
@@ -6403,11 +5131,7 @@
       "name": "Cortado",
       "portion": "",
       "prepTime": "",
-      "price": 185,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 185
     },
     {
       "categoryId": "cat-coffee",
@@ -6423,11 +5147,7 @@
       "name": "Flat White",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6443,11 +5163,7 @@
       "name": "Classic Cold Coffee",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6463,11 +5179,7 @@
       "name": "Affogato",
       "portion": "",
       "prepTime": "",
-      "price": 250,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 250
     },
     {
       "categoryId": "cat-coffee",
@@ -6481,11 +5193,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Brownie Affogato",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6505,11 +5213,7 @@
       "name": "Cold Brew",
       "portion": "",
       "prepTime": "",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-coffee",
@@ -6525,11 +5229,7 @@
       "name": "Cold Brew Tonic",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791456035693",
@@ -6545,11 +5245,7 @@
       "name": "Cold Brew Ginger Ale",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-coffee",
@@ -6565,11 +5261,7 @@
       "name": "Cold Brew Lemonade",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-coffee",
@@ -6585,11 +5277,7 @@
       "name": "Honey Blend Cold Brew Tonic",
       "portion": "",
       "prepTime": "",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-1791457660179",
@@ -6605,11 +5293,7 @@
       "name": "Coffee Mojito",
       "portion": "",
       "prepTime": "",
-      "price": 300,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 300
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6625,11 +5309,7 @@
       "name": "Cranberry with Espresso",
       "portion": "",
       "prepTime": "",
-      "price": 275,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 275
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6648,11 +5328,7 @@
       "name": "Espresso Tonic",
       "portion": "",
       "prepTime": "",
-      "price": 289,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 289
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6668,11 +5344,7 @@
       "name": "Tropical Espresso Tonic",
       "portion": "",
       "prepTime": "",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6688,11 +5360,7 @@
       "name": "Orange Espresso",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6708,11 +5376,7 @@
       "name": "Espresso with Coke",
       "portion": "",
       "prepTime": "",
-      "price": 289,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 289
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6728,11 +5392,7 @@
       "name": "Espresso Martini",
       "portion": "",
       "prepTime": "",
-      "price": 329,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 329
     },
     {
       "categoryId": "cat-coffee",
@@ -6746,11 +5406,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Yuzu Rose Cold Brew Tonic",
-      "price": 275,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 275
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6766,11 +5422,7 @@
       "name": "Ice Cappuccino",
       "portion": "",
       "prepTime": "",
-      "price": 249,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 249
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6786,11 +5438,7 @@
       "name": "Ice Mocha",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6806,11 +5454,7 @@
       "name": "Ice Hazelnut Mocha",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6826,11 +5470,7 @@
       "name": "Ice Spanish Latte",
       "portion": "",
       "prepTime": "",
-      "price": 259,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 259
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6846,11 +5486,7 @@
       "name": "Ice Nutella Latte",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-1791455573207",
@@ -6866,11 +5502,7 @@
       "name": "Ice Caramel Macchiato",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-coffee",
@@ -6886,11 +5518,7 @@
       "name": "Mazagran",
       "portion": "",
       "prepTime": "",
-      "price": 190,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 190
     },
     {
       "categoryId": "cat-coffee",
@@ -6904,11 +5532,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Mazagran Tonic",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-coffee",
@@ -6922,11 +5546,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Katingdaeng Coffee",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-1791456035693",
@@ -6942,11 +5562,7 @@
       "name": "Hot Pour Over",
       "portion": "",
       "prepTime": "",
-      "price": 190,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 190
     },
     {
       "categoryId": "cat-1791456035693",
@@ -6962,11 +5578,7 @@
       "name": "Ice Pour Over",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-1791456035693",
@@ -6982,11 +5594,7 @@
       "name": "Hot Aero-Press",
       "portion": "",
       "prepTime": "",
-      "price": 210,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 210
     },
     {
       "categoryId": "cat-1791456035693",
@@ -7002,11 +5610,7 @@
       "name": "Ice Aero-Press",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791456035693",
@@ -7022,11 +5626,7 @@
       "name": "Syphon Coffee",
       "portion": "",
       "prepTime": "",
-      "price": 300,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 300
     },
     {
       "categoryId": "cat-1791456035693",
@@ -7042,11 +5642,7 @@
       "name": "French-Press Coffee",
       "portion": "",
       "prepTime": "",
-      "price": 210,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 210
     },
     {
       "categoryId": "cat-1791456035693",
@@ -7062,11 +5658,7 @@
       "name": "Red Eye Coffee",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-1791456035693",
@@ -7082,11 +5674,7 @@
       "name": "Black Eye Coffee",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791456035693",
@@ -7102,11 +5690,7 @@
       "name": "Dead Eyes Coffee",
       "portion": "",
       "prepTime": "",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7122,11 +5706,7 @@
       "name": "Classic Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7142,11 +5722,7 @@
       "name": "Vanilla Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7162,11 +5738,7 @@
       "name": "Caramel Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7182,11 +5754,7 @@
       "name": "Hazelnut Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7202,11 +5770,7 @@
       "name": "Irish Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7222,11 +5786,7 @@
       "name": "Hazelnut Irish Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 265,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 265
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7242,11 +5802,7 @@
       "name": "Mocha Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 269,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 269
     },
     {
       "categoryId": "cat-1791456309169",
@@ -7262,11 +5818,7 @@
       "name": "Signature Frappe",
       "portion": "",
       "prepTime": "",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-shakes",
@@ -7280,11 +5832,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Ice-Cream Blend",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-shakes",
@@ -7298,11 +5846,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Chocolate Blend",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-shakes",
@@ -7316,11 +5860,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Brownie Blend",
-      "price": 330,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 330
     },
     {
       "categoryId": "cat-shakes",
@@ -7334,11 +5874,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Oreo Blend",
-      "price": 440,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 440
     },
     {
       "categoryId": "cat-shakes",
@@ -7352,11 +5888,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Nutella Blend",
-      "price": 265,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 265
     },
     {
       "categoryId": "cat-shakes",
@@ -7370,11 +5902,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Biscoff Blend",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-shakes",
@@ -7390,11 +5918,7 @@
       "name": "Brownie Oreo Shake",
       "portion": "",
       "prepTime": "",
-      "price": 389,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 389
     },
     {
       "categoryId": "cat-shakes",
@@ -7408,11 +5932,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Peanut Butter and Kaju Shake",
-      "price": 240,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 240
     },
     {
       "categoryId": "cat-1791457269174",
@@ -7428,11 +5948,7 @@
       "name": "Classic Hot Chocolate",
       "portion": "",
       "prepTime": "",
-      "price": 165,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 165
     },
     {
       "categoryId": "cat-1791457269174",
@@ -7448,11 +5964,7 @@
       "name": "Hazelnut Caramel Hot Chocolate",
       "portion": "",
       "prepTime": "",
-      "price": 190,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 190
     },
     {
       "categoryId": "cat-1791457269174",
@@ -7468,11 +5980,7 @@
       "name": "Nutella Hot Chocolate",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-1791457269174",
@@ -7488,11 +5996,7 @@
       "name": "Biscoff Hot Chocolate",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-1791457269174",
@@ -7508,11 +6012,7 @@
       "name": "Signature Hot Chocolate",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791457426923",
@@ -7528,11 +6028,7 @@
       "name": "Lemon Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 199,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 199
     },
     {
       "categoryId": "cat-1791457426923",
@@ -7548,11 +6044,7 @@
       "name": "Peach Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791457426923",
@@ -7568,11 +6060,7 @@
       "name": "Passion Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 299,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 299
     },
     {
       "categoryId": "cat-1791457426923",
@@ -7588,11 +6076,7 @@
       "name": "Rose Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 239,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 239
     },
     {
       "categoryId": "cat-1791457426923",
@@ -7608,11 +6092,7 @@
       "name": "Cranberry Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 279,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 279
     },
     {
       "categoryId": "cat-1791457426923",
@@ -7628,11 +6108,7 @@
       "name": "Redbull Ice Tea",
       "portion": "",
       "prepTime": "",
-      "price": 289,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 289
     },
     {
       "categoryId": "cat-mocktails",
@@ -7648,11 +6124,7 @@
       "name": "Love Potion",
       "portion": "",
       "prepTime": "",
-      "price": 230,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 230
     },
     {
       "categoryId": "cat-mocktails",
@@ -7668,11 +6140,7 @@
       "name": "Nostalgia",
       "portion": "",
       "prepTime": "",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-mocktails",
@@ -7688,11 +6156,7 @@
       "name": "Strawberry & Lime Cooler",
       "portion": "",
       "prepTime": "",
-      "price": 220,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 220
     },
     {
       "categoryId": "cat-1791457660179",
@@ -7711,11 +6175,7 @@
       "name": "Mojito (Mint, Lemon & Flavours)",
       "portion": "",
       "prepTime": "",
-      "price": 210,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 210
     },
     {
       "categoryId": "cat-mocktails",
@@ -7735,11 +6195,7 @@
       "name": "Pina Colada",
       "portion": "",
       "prepTime": "",
-      "price": 260,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 260
     },
     {
       "categoryId": "cat-mocktails",
@@ -7755,11 +6211,7 @@
       "name": "Pina Breeza",
       "portion": "",
       "prepTime": "",
-      "price": 270,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 270
     },
     {
       "categoryId": "cat-mocktails",
@@ -7775,11 +6227,7 @@
       "name": "Strawberry Delight",
       "portion": "",
       "prepTime": "",
-      "price": 260,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 260
     },
     {
       "categoryId": "cat-mocktails",
@@ -7795,11 +6243,7 @@
       "name": "Kiwi Cooler",
       "portion": "",
       "prepTime": "",
-      "price": 320,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 320
     },
     {
       "categoryId": "cat-mocktails",
@@ -7813,11 +6257,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Bubbleeco",
-      "price": 270,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 270
     },
     {
       "categoryId": "cat-mocktails",
@@ -7831,11 +6271,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Black Currant Cooler",
-      "price": 260,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 260
     },
     {
       "categoryId": "cat-mocktails",
@@ -7855,11 +6291,7 @@
       "name": "Blue Heaven",
       "portion": "",
       "prepTime": "",
-      "price": 399,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 399
     },
     {
       "categoryId": "cat-shakes",
@@ -7873,11 +6305,7 @@
       "isJain": true,
       "isVeg": true,
       "name": "Banana with Kaju Shake",
-      "price": 280,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 280
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -7893,11 +6321,7 @@
       "name": "Red Bull Energy Drink",
       "portion": "",
       "prepTime": "",
-      "price": 180,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 180
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -7913,11 +6337,7 @@
       "name": "Ginger Ale",
       "portion": "",
       "prepTime": "",
-      "price": 99,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 99
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -7933,11 +6353,7 @@
       "name": "Sprite",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -7953,11 +6369,7 @@
       "name": "Diet Coke",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -7973,11 +6385,7 @@
       "name": "Fanta",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -7993,11 +6401,7 @@
       "name": "Mazza",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -8013,11 +6417,7 @@
       "name": "Monster Energy Drink",
       "portion": "",
       "prepTime": "",
-      "price": 180,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 180
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -8033,11 +6433,7 @@
       "name": "Thums Up",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -8053,11 +6449,7 @@
       "name": "Tonic Water",
       "portion": "",
       "prepTime": "",
-      "price": 99,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 99
     },
     {
       "categoryId": "cat-soft-drinks",
@@ -8073,11 +6465,7 @@
       "name": "Coca-Cola",
       "portion": "",
       "prepTime": "",
-      "price": 79,
-      "menuIds": [
-        "menu-regular",
-        "menu-special"
-      ]
+      "price": 79
     }
   ],
   "quickFilters": [
@@ -8116,7 +6504,6 @@
     }
   ],
   "settings": {
-    "activeMenuId": "menu-regular",
     "address": "Ramkatha Road, Beside Gunjan Park, Near SRK Sports Complex, Katargam, Surat, Gujarat",
     "announcement": "✨ Welcome to La Mensa! Freshly prepared artisanal multi-cuisine delicacies. No artificial food colors or MSG.",
     "bgImgUrl": "",
@@ -8149,19 +6536,7 @@
     "twoFactorSecret": "5K3VIQAOFULYDVDH",
     "whatsappNumber": "+91 7567267890",
     "wifiName": "LaMensa_Guest",
-    "wifiPassword": "goodfoodbettervibes",
-    "menus": [
-      {
-        "id": "menu-regular",
-        "name": "Regular Menu",
-        "badge": "Regular"
-      },
-      {
-        "id": "menu-special",
-        "name": "Special Menu",
-        "badge": "Special"
-      }
-    ]
+    "wifiPassword": "goodfoodbettervibes"
   },
   "updatedAt": "2026-11-27T07:10:46.980Z"
 }
