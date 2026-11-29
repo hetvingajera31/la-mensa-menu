@@ -454,9 +454,19 @@ function renderCategoryNav() {
   const container = document.getElementById('categoryNavContainer');
   if (!container) return;
 
+  const activeMenuId = (state.settings && state.settings.activeMenuId) || 'menu-regular';
   const visibleCategories = state.categories.filter(c => c.isShown !== false && !c.isHidden);
   const visibleCategoryIds = new Set(visibleCategories.map(c => c.id));
-  const availableItems = state.items.filter(i => i.isAvailable !== false && visibleCategoryIds.has(i.categoryId));
+
+  // Filter items by availability, visible categories, AND current active menu
+  const availableItems = state.items.filter(i => {
+    if (i.isAvailable === false) return false;
+    if (!visibleCategoryIds.has(i.categoryId)) return false;
+    if (i.menuIds && Array.isArray(i.menuIds) && i.menuIds.length > 0) {
+      if (!i.menuIds.includes(activeMenuId)) return false;
+    }
+    return true;
+  });
   const totalCount = availableItems.length;
 
   if (state.activeCategory !== 'all' && !visibleCategoryIds.has(state.activeCategory)) {
@@ -471,7 +481,7 @@ function renderCategoryNav() {
 
   visibleCategories.forEach(cat => {
     const catItemsCount = availableItems.filter(i => i.categoryId === cat.id).length;
-    if (catItemsCount === 0) return; // Do not show empty categories
+    if (catItemsCount === 0) return; // Do not show empty categories for this active menu
 
     const isActive = state.activeCategory === cat.id;
     html += `

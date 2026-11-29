@@ -1688,6 +1688,8 @@ function renderCategoriesGrid() {
 
   container.innerHTML = adminState.categories.map((cat, index) => {
     const totalInCat = adminState.items.filter(i => i.categoryId === cat.id).length;
+    const inSpecialCount = adminState.items.filter(i => i.categoryId === cat.id && (i.menuIds || ['menu-regular']).includes('menu-special')).length;
+    const inRegularCount = adminState.items.filter(i => i.categoryId === cat.id && (i.menuIds || ['menu-regular']).includes('menu-regular')).length;
     const soldOutInCat = adminState.items.filter(i => i.categoryId === cat.id && i.isAvailable === false).length;
     const isCatShown = cat.isShown !== false && !cat.isHidden;
 
@@ -1713,7 +1715,9 @@ function renderCategoriesGrid() {
               </div>
               ${cat.subtitle ? `<p class="text-xs text-stone-500 line-clamp-1 mt-0.5">${cat.subtitle}</p>` : ''}
               <div class="text-[11px] text-stone-500 mt-1 flex items-center flex-wrap gap-1.5">
-                <span class="px-2 py-0.5 rounded-full font-bold ${isCatShown ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-stone-100 text-stone-600 border border-stone-200'}">${totalInCat} dishes</span>
+                <span class="px-2 py-0.5 rounded-full font-bold bg-[#faf9f5] text-[#0d2d24] border border-[#dcd7c9]">${totalInCat} total</span>
+                <span class="px-2 py-0.5 rounded-full font-bold ${inSpecialCount > 0 ? 'bg-purple-50 text-purple-800 border border-purple-200' : 'bg-stone-100 text-stone-400 border border-stone-200'}">${inSpecialCount} in Special</span>
+                <span class="px-2 py-0.5 rounded-full font-bold ${inRegularCount > 0 ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : 'bg-stone-100 text-stone-400 border border-stone-200'}">${inRegularCount} in Regular</span>
                 ${soldOutInCat > 0 ? `<span class="px-2 py-0.5 rounded-full font-bold bg-rose-50 text-rose-700 border border-rose-200">${soldOutInCat} Sold Out</span>` : ''}
                 ${cat.defaultImage ? `<span class="text-[#0d2d24] font-medium text-[10px]"><i class="fa-solid fa-image mr-1"></i>Image set</span>` : ''}
               </div>
