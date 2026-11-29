@@ -455,7 +455,13 @@ function renderCategoryNav() {
   if (!container) return;
 
   const activeMenuId = (state.settings && state.settings.activeMenuId) || 'menu-regular';
-  const visibleCategories = state.categories.filter(c => c.isShown !== false && !c.isHidden);
+  const visibleCategories = state.categories.filter(c => {
+    if (c.isShown === false || c.isHidden) return false;
+    if (c.menuIds && Array.isArray(c.menuIds) && c.menuIds.length > 0) {
+      if (!c.menuIds.includes(activeMenuId)) return false;
+    }
+    return true;
+  });
   const visibleCategoryIds = new Set(visibleCategories.map(c => c.id));
 
   // Filter items by availability, visible categories, AND current active menu
@@ -583,7 +589,13 @@ function renderMenu() {
 
   const currency = state.settings.currencySymbol || '₹';
   const activeMenuId = (state.settings && state.settings.activeMenuId) || 'menu-regular';
-  const visibleCategories = state.categories.filter(c => c.isShown !== false && !c.isHidden);
+  const visibleCategories = state.categories.filter(c => {
+    if (c.isShown === false || c.isHidden) return false;
+    if (c.menuIds && Array.isArray(c.menuIds) && c.menuIds.length > 0) {
+      if (!c.menuIds.includes(activeMenuId)) return false;
+    }
+    return true;
+  });
   const visibleCategoryIds = new Set(visibleCategories.map(c => c.id));
 
   // Filter items based on active criteria
