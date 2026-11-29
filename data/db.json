@@ -421,7 +421,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Brownie Blend",
       "portion": "",
@@ -511,7 +511,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lasooni Paneer Tikka",
@@ -531,7 +530,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lasooni Broccoli",
@@ -569,7 +567,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Banjara",
@@ -589,7 +586,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Pahadi Paneer",
       "portion": "",
@@ -607,7 +604,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Paneer Tikka",
       "portion": "",
@@ -733,7 +730,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hot Brownie with Ice-Cream",
@@ -753,7 +749,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Hot Chocolate Brownie",
       "portion": "",
@@ -789,7 +785,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Mexican Delight Pizza",
@@ -809,7 +804,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "LM Smoky Garlic Bread",
@@ -865,7 +859,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Angara",
@@ -903,7 +896,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Citrus Ice Tea",
@@ -995,7 +987,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Garlic Naan",
       "portion": "",
@@ -1013,7 +1005,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Butter Kulcha",
@@ -1159,7 +1150,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Oreo Shake",
@@ -1215,7 +1205,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Peanut Butter and Kaju Shake",
       "portion": "",
@@ -1233,7 +1223,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Chocolate Shake",
@@ -1253,7 +1242,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Vanilla Shake",
@@ -1291,7 +1279,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Peanut Butter & Kaju Blend",
       "portion": "",
@@ -1327,7 +1315,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Biscoff Blend",
       "portion": "",
@@ -1345,7 +1333,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Nutella Blend",
       "portion": "",
@@ -1399,7 +1387,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Oreo Blend",
       "portion": "",
@@ -1417,7 +1405,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Chocolate Blend",
       "portion": "",
@@ -1435,7 +1423,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Ice-Cream Blend",
       "portion": "",
@@ -1471,7 +1459,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Rose Mary Mocktail",
@@ -1491,7 +1478,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Red Kiss",
@@ -1514,7 +1500,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Fresh Lime Soda (Salty / Sweet)",
@@ -1535,7 +1520,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Tomato Basil Soup",
@@ -1556,7 +1540,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lemon Coriander Soup",
@@ -1577,7 +1560,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hot Garlic Soup",
@@ -1598,7 +1580,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg Manchow Soup",
       "portion": "",
@@ -1617,7 +1599,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Almond Broccoli Soup",
@@ -1653,7 +1634,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Watermelon Feta Salad",
@@ -1672,7 +1652,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Avocado Fattoush Salad",
@@ -1691,7 +1670,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Fattoush Mediterranean Salad",
       "price": 280
@@ -1776,7 +1755,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Chermoula Paneer",
@@ -1795,7 +1773,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Classic Paneer Tikka",
       "price": 345
@@ -1829,7 +1807,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Lasooni Broccoli Florets",
       "price": 389
@@ -1863,7 +1841,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg Manchurian Dry",
       "portion": "",
@@ -1918,7 +1896,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cheese Corn Balls",
@@ -1988,7 +1965,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Four Cheese Garlic Bread",
       "price": 279
@@ -2041,7 +2018,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Exotica Pizza",
@@ -2081,7 +2057,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Lababdar",
@@ -2102,7 +2077,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Lasooni Paneer",
       "portion": "",
@@ -2121,7 +2096,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Kolhapuri",
@@ -2142,7 +2116,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg Deewani Handi",
       "portion": "",
@@ -2161,7 +2135,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Kaju Curry / Masala",
@@ -2182,7 +2155,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Dal Tadka",
@@ -2203,7 +2175,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Dal Makhani",
@@ -2241,7 +2212,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Jeera Rice",
@@ -2262,7 +2232,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Dum Pukht Veg Biryani",
       "price": 349
@@ -2279,7 +2249,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Tandoori Naan (Plain / Butter)",
@@ -2300,7 +2269,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lachha Paratha",
@@ -2321,7 +2289,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Naan (Plain / Butter)",
       "portion": "",
@@ -2340,7 +2308,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Chilli Garlic Naan",
       "portion": "",
@@ -2359,7 +2327,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cheese Garlic Naan",
@@ -2402,7 +2369,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "La-Pino Mocktail",
@@ -2423,7 +2389,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Mango Mule",
@@ -2444,7 +2409,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Golden River",
@@ -2465,7 +2429,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Blue Lagoon",
@@ -2486,7 +2449,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Butter Milk (Plain / Masala)",
@@ -2575,7 +2537,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Manchow Soup",
@@ -2645,7 +2606,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Roasted Almond Broccoli Soup",
       "price": 250
@@ -2662,7 +2623,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Tom Yum Thai Soup",
@@ -2681,7 +2641,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Khow Suey Soup",
@@ -2700,7 +2659,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Broccoli & Cheddar Soup",
@@ -2719,7 +2677,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Dumpling Soup",
@@ -2738,7 +2695,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hot Pot Sizzler",
@@ -2808,7 +2764,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caesar Salad",
@@ -2829,7 +2784,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Fattoush Salad",
       "price": 280
@@ -2863,7 +2818,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hot Antipasti Salad",
@@ -2920,7 +2874,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Roasted Papad / Fried Papad",
@@ -2941,7 +2894,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Fried Papad",
       "portion": "",
@@ -2960,7 +2913,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Masala Papad",
@@ -2981,7 +2933,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Cheese Masala Papad",
       "portion": "",
@@ -3077,7 +3029,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Peri Peri Paneer Pizza",
@@ -3236,7 +3187,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Tikka",
@@ -3272,7 +3222,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Paneer Chermoula",
       "price": 380
@@ -3289,7 +3239,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Soya Chaap Tikka",
@@ -3342,7 +3291,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Chef's Special Mushroom",
@@ -3395,7 +3343,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Velvet Seekh Kebab",
@@ -3414,7 +3361,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg. Manchurian",
@@ -3433,7 +3379,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Crispy (Red / Green)",
@@ -3503,7 +3448,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "American Corn Salt & Pepper",
@@ -3522,7 +3466,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Butter Garlic Vegetable",
@@ -3628,7 +3571,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Crispy Lotus Stem with Curry Leaves & Black Pepper",
@@ -3647,7 +3589,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hot Garlic Sauce with Paneer",
@@ -3666,7 +3607,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Paneer Hot Garlic Sauce",
       "price": 340
@@ -3717,7 +3658,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Burmese Khow Suey (Rice / Noodles)",
@@ -3736,7 +3676,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Schezwan Fried Rice",
@@ -3755,7 +3694,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Burnt Garlic Fried Rice",
@@ -3808,7 +3746,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Malaysian Pot Rice",
@@ -3827,7 +3764,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Schezwan Noodles",
@@ -3846,7 +3782,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Schezwan Noodles",
       "price": 310
@@ -3880,7 +3816,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "American Chop Suey",
@@ -3899,7 +3834,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pad Thai Noodles",
@@ -3952,7 +3886,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Japanese Blue Fried Rice",
@@ -3988,7 +3921,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Thai Curry (Red / Green)",
@@ -4024,7 +3956,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cheese Fondue",
@@ -4043,7 +3974,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Desi Treat Fondue",
@@ -4062,7 +3992,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Tex Mex Nachos",
@@ -4098,7 +4027,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Mexican Rice with Salsa",
@@ -4117,7 +4045,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Burrito Bowl",
@@ -4136,7 +4063,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Nachos Platter",
@@ -4155,7 +4081,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Spinach Cottage Cheese Steak with Garlic Mexican Sauce",
@@ -4174,7 +4099,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Grilled Cottage Cheese with Peri Peri Sauce",
@@ -4193,7 +4117,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pomodoro Pasta",
@@ -4214,7 +4137,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cheese Alfredo Pasta",
@@ -4235,7 +4157,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pink Sauce Pasta",
@@ -4256,7 +4177,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Masala Mafia Pasta",
@@ -4275,7 +4195,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pesto Pasta",
@@ -4311,7 +4230,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Aglio-Olio Pasta",
@@ -4330,7 +4248,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Lasagne",
@@ -4368,7 +4285,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg. Exotica",
       "price": 490
@@ -4385,7 +4302,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pineapple Mac and Cheese",
@@ -4421,7 +4337,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Sundried Tomato Risotto",
@@ -4457,7 +4372,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hummus with Pita",
@@ -4476,7 +4390,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Falafel Pita Pocket",
@@ -4497,7 +4410,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Grand Falafel Platter",
@@ -4518,7 +4430,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg. Cutlet in Mexican Sauce Sizzler",
@@ -4539,7 +4450,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Shashlik Sizzler",
@@ -4577,7 +4487,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Asian Fire Sizzler",
@@ -4613,7 +4522,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "LM Chef Special Sizzler",
@@ -4687,7 +4595,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cheese Garlic Bread",
@@ -4725,7 +4632,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg Express Pizza",
       "price": 549
@@ -4742,7 +4649,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Tandoori Paneer Delight Pizza",
@@ -4761,7 +4667,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Mushroom Right Pizza",
@@ -4780,7 +4685,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Broccoli Corn Cheese Pizza",
@@ -4799,7 +4703,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg Supreme Pizza",
       "price": 610
@@ -4884,7 +4788,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Basil Pesto Pizza",
@@ -4905,7 +4808,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Achari Paneer Pizza",
       "price": 620
@@ -4922,7 +4825,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "RRR Pizza",
@@ -4943,7 +4845,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Mexican Pizza",
       "price": 680
@@ -4960,7 +4862,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Paneer Chatpata Pizza",
       "portion": "",
@@ -4979,7 +4881,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Sundried Tomato Pesto Pizza",
@@ -5000,7 +4901,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Paneer Makhni Pizza",
       "portion": "",
@@ -5070,7 +4971,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Spinach Basil Pesto Pizza",
@@ -5089,7 +4989,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cilantro Chilli Pesto Pizza",
@@ -5108,7 +5007,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Four Cheese Pizza",
@@ -5144,7 +5042,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Diwani Handi",
@@ -5182,7 +5079,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Keema Masala",
@@ -5203,7 +5099,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Jaipuri",
@@ -5262,7 +5157,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Butter Masala",
@@ -5281,7 +5175,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lasooni Paneer",
@@ -5336,7 +5229,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Pasanda",
@@ -5357,7 +5249,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Paneer Keema Masala",
       "portion": "",
@@ -5450,7 +5342,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Kaju Kofta",
@@ -5471,7 +5362,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Kaju Masala",
       "price": 462
@@ -5488,7 +5379,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Kaju Curry",
       "portion": "",
@@ -5545,7 +5436,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Cheese Butter Masala",
       "portion": "",
@@ -5564,7 +5455,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lasooni Palak Dal",
@@ -5602,7 +5492,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Roti (Plain / Butter)",
       "price": 49
@@ -5653,7 +5543,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Garlic Naan (Plain / Butter)",
@@ -5689,7 +5578,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Kulcha (Plain / Butter)",
       "price": 110
@@ -5757,7 +5646,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Steamed Rice",
@@ -5795,7 +5683,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Chef's Special Dal Khichdi",
@@ -5816,7 +5703,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Veg. Dum Biryani",
       "portion": "",
@@ -5835,7 +5722,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Hyderabadi Dum Biryani",
@@ -5856,7 +5742,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Paneer Tikka Dum Biryani",
@@ -5875,7 +5760,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Lasooni Dal Palak",
       "price": 259
@@ -5909,7 +5794,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Plain Curd",
@@ -5928,7 +5812,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Veg Raita",
@@ -5964,7 +5847,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Shahi Tukda",
@@ -6002,7 +5884,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Sizzling Chocolate Brownie with Ice-Cream",
       "portion": "",
@@ -6038,7 +5920,7 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Hot Gulab Jamun with Ice Cream",
       "price": 330
@@ -6126,7 +6008,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Espresso",
@@ -6147,7 +6028,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caffe Americano",
@@ -6168,7 +6048,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caffe Romano",
@@ -6189,7 +6068,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caffe Macchiato",
@@ -6210,7 +6088,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cappuccino",
@@ -6234,7 +6111,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Biscoff Cappuccino",
@@ -6255,7 +6131,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caffe Latte",
@@ -6276,7 +6151,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cinnamon Latte",
@@ -6297,7 +6171,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caffe Mocha",
@@ -6318,7 +6191,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cardamom Mocha",
@@ -6339,7 +6211,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cortado",
@@ -6360,7 +6231,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Flat White",
@@ -6381,7 +6251,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Classic Cold Coffee",
@@ -6402,7 +6271,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Affogato",
@@ -6423,7 +6291,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Brownie Affogato",
@@ -6446,7 +6313,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cold Brew",
@@ -6467,7 +6333,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cold Brew Tonic",
@@ -6488,7 +6353,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cold Brew Ginger Ale",
@@ -6509,7 +6373,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cold Brew Lemonade",
@@ -6530,7 +6393,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Honey Blend Cold Brew Tonic",
@@ -6551,7 +6413,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Coffee Mojito",
@@ -6572,7 +6433,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cranberry with Espresso",
@@ -6596,7 +6456,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Espresso Tonic",
@@ -6617,7 +6476,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Tropical Espresso Tonic",
@@ -6638,7 +6496,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Orange Espresso",
@@ -6659,7 +6516,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Espresso with Coke",
@@ -6680,7 +6536,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Espresso Martini (Mocktail)",
@@ -6701,7 +6556,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Yuzu Rose Cold Brew Tonic",
@@ -6720,7 +6574,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Cappuccino",
@@ -6741,7 +6594,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Mocha",
@@ -6762,7 +6614,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Hazelnut Mocha",
@@ -6783,7 +6634,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Spanish Latte",
@@ -6804,7 +6654,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Nutella Latte",
@@ -6825,7 +6674,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Caramel Macchiato",
@@ -6899,7 +6747,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hot Pour Over",
@@ -6920,7 +6767,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Ice Pour Over",
@@ -6979,7 +6825,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Syphon Coffee",
@@ -7000,7 +6845,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "French Press Coffee",
@@ -7021,7 +6865,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Dead Eye Coffee",
@@ -7042,7 +6885,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Black Eye Coffee",
@@ -7063,7 +6905,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Dead Eyes Coffee",
       "portion": "",
@@ -7082,7 +6924,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Classic Frappe",
@@ -7103,7 +6944,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Vanilla Frappe",
@@ -7124,7 +6964,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Caramel Frappe",
@@ -7145,7 +6984,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hazelnut Frappe",
@@ -7166,7 +7004,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Irish Frappe",
@@ -7187,7 +7024,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hazelnut Irish Frappe",
@@ -7208,7 +7044,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Mocha Frappe",
@@ -7229,7 +7064,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Signature Frappe",
@@ -7250,7 +7084,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Classic Ice-Cream Blend",
@@ -7269,7 +7102,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Chocolate Blend",
@@ -7288,7 +7120,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Brownie Blend",
@@ -7307,7 +7138,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Oreo Blend",
@@ -7326,7 +7156,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Nutella Blend",
@@ -7345,7 +7174,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Biscoff Blend",
@@ -7364,7 +7192,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Brownie Oreo Shake",
@@ -7385,7 +7212,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Peanut Butter & Kaju Shake",
@@ -7404,7 +7230,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Classic Hot Chocolate",
@@ -7425,7 +7250,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Hazelnut Caramel Hot Chocolate",
@@ -7446,7 +7270,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Nutella Hot Chocolate",
@@ -7467,7 +7290,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Biscoff Hot Chocolate",
@@ -7488,7 +7310,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Signature Hot Chocolate",
@@ -7509,7 +7330,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Lemon Ice Tea",
@@ -7530,7 +7350,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Peach Ice Tea",
@@ -7551,7 +7370,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Passion Ice Tea",
       "portion": "",
@@ -7570,7 +7389,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Rose Ice Tea",
@@ -7591,7 +7409,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Cranberry Ice Tea",
@@ -7612,7 +7429,7 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular"
+        "menu-special"
       ],
       "name": "Redbull Ice Tea",
       "portion": "",
@@ -7631,7 +7448,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Love Potion",
@@ -7652,7 +7468,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Nostalgia",
@@ -7673,7 +7488,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Strawberry Lime Cooler",
@@ -7720,7 +7534,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pina Colada",
@@ -7741,7 +7554,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Pina Breeza",
@@ -7762,7 +7574,6 @@
       "isJain": false,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Strawberry Delight",
@@ -7819,7 +7630,6 @@
       "isJain": true,
       "isVeg": true,
       "menuIds": [
-        "menu-regular",
         "menu-special"
       ],
       "name": "Black Currant Mocktail",
@@ -8067,8 +7877,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8083,8 +7892,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8099,8 +7907,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8115,8 +7922,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8131,8 +7937,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8147,8 +7952,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8163,8 +7967,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8179,8 +7982,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8195,8 +7997,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8211,8 +8012,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8227,8 +8027,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8243,8 +8042,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8259,8 +8057,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8275,8 +8072,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8291,8 +8087,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8307,8 +8102,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8323,8 +8117,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8339,8 +8132,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8355,8 +8147,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8371,8 +8162,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8387,8 +8177,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8403,8 +8192,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8419,8 +8207,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8435,8 +8222,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8451,8 +8237,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8467,8 +8252,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8483,8 +8267,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8499,8 +8282,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8515,8 +8297,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8531,8 +8312,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8547,8 +8327,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8563,8 +8342,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8579,8 +8357,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8595,8 +8372,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8611,8 +8387,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8627,8 +8402,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8643,8 +8417,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8659,8 +8432,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     },
@@ -8675,8 +8447,7 @@
       "isVeg": true,
       "image": "https://i.ibb.co/hjDxVTw/Delicious-Food-Placeholder-Menu.png",
       "menuIds": [
-        "menu-special",
-        "menu-regular"
+        "menu-special"
       ],
       "spicyLevel": 0
     }
