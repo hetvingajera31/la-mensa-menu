@@ -541,61 +541,10 @@ async function fetchAdminData() {
   updateActiveMenuSwitcherUI();
 }
 
-// Multi-menu removed - Single Restaurant Menu Mode + Naya Menu Toggle
+// Multi-menu removed - Single Restaurant Menu Mode
 function getAvailableMenus() { return []; }
 function getActiveMenuId() { return 'menu-regular'; }
-function updateActiveMenuSwitcherUI() {
-  const isNew = Boolean(adminState.settings && adminState.settings.isNewMenuActive);
-  const toggleEl = document.getElementById('nayaMenuToggleSwitch');
-  const labelEl = document.getElementById('nayaMenuStatusLabel');
-  if (toggleEl) toggleEl.checked = isNew;
-  if (labelEl) {
-    labelEl.textContent = isNew ? '⭐ Naya Menu (LIVE)' : '🍲 Purana Menu (Regular)';
-  }
-}
-
-async function toggleNayaMenuMode(isOn) {
-  if (!adminState.settings) adminState.settings = {};
-  adminState.settings.isNewMenuActive = Boolean(isOn);
-  updateActiveMenuSwitcherUI();
-
-  try {
-    if ('BroadcastChannel' in window) {
-      const ch = new BroadcastChannel('lamensa_menu_sync');
-      ch.postMessage({ type: 'NAYA_MENU_TOGGLED', isNewMenuActive: Boolean(isOn) });
-      setTimeout(() => ch.close(), 1000);
-    }
-    localStorage.setItem('lamensa_naya_menu_active', isOn ? '1' : '0');
-  } catch (e) {}
-
-  const cfg = window.FIREBASE_CONFIG;
-  if (cfg && cfg.databaseURL) {
-    try {
-      await fetch(`${cfg.databaseURL}/menu/settings/isNewMenuActive.json`, {
-        method: 'PUT',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(Boolean(isOn))
-      });
-    } catch (e) {
-      console.warn('Direct RTDB toggle error:', e);
-    }
-  }
-
-  if (typeof renderAllAdminViews === 'function') renderAllAdminViews();
-  else {
-    if (typeof renderDishesTable === 'function') renderDishesTable();
-    if (typeof renderCategoriesGrid === 'function') renderCategoriesGrid();
-  }
-  showAdminToast(
-    isOn ? '⭐ Naya Menu ON! Ab customer website par Naya Menu dikhega.' : '🍲 Purana Menu ON! Ab customer website par Purana Menu dikhega.',
-    'success'
-  );
-  publishDraftToFirebase();
-}
-
-function isNayaMenuActive() {
-  return Boolean(adminState.settings && adminState.settings.isNewMenuActive);
-}
+function updateActiveMenuSwitcherUI() {}
 function switchActiveMenu() {}
 function populateDishModalMenuCheckboxes() {}
 function openCreateMenuModal() {}
@@ -745,9 +694,7 @@ function renderDishesTable() {
   const currency = adminState.settings.currencySymbol || '₹';
 
   // Filter items
-  const isNewMode = isNayaMenuActive();
   let filtered = adminState.items.filter(item => {
-    if (isNewMode ? item.menuMode !== 'new' : item.menuMode === 'new') return false;
     // Search query
     if (adminState.searchQuery) {
       const q = adminState.searchQuery.toLowerCase();
@@ -1312,11 +1259,7 @@ function renderCategoriesGrid() {
   const container = document.getElementById('categoriesGridContainer');
   if (!container) return;
 
-  const isNewMode = isNayaMenuActive();
-  const activeCats = adminState.categories.filter(c => isNewMode ? c.menuMode === 'new' : c.menuMode !== 'new');
-  const tabCatsEl = document.getElementById('tabCatsCount');
-  if (tabCatsEl) tabCatsEl.textContent = activeCats.length;
-  container.innerHTML = activeCats.map((cat, index) => {
+  container.innerHTML = adminState.categories.map((cat, index) => {
     const totalInCat = adminState.items.filter(i => i.categoryId === cat.id).length;
     const soldOutInCat = adminState.items.filter(i => i.categoryId === cat.id && i.isAvailable === false).length;
     const isCatShown = cat.isShown !== false && !cat.isHidden;
