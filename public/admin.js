@@ -581,11 +581,20 @@ async function toggleNayaMenuMode(isOn) {
     }
   }
 
+  if (typeof renderAllAdminViews === 'function') renderAllAdminViews();
+  else {
+    if (typeof renderDishesTable === 'function') renderDishesTable();
+    if (typeof renderCategoriesGrid === 'function') renderCategoriesGrid();
+  }
   showAdminToast(
     isOn ? '⭐ Naya Menu ON! Ab customer website par Naya Menu dikhega.' : '🍲 Purana Menu ON! Ab customer website par Purana Menu dikhega.',
     'success'
   );
   publishDraftToFirebase();
+}
+
+function isNayaMenuActive() {
+  return Boolean(adminState.settings && adminState.settings.isNewMenuActive);
 }
 function switchActiveMenu() {}
 function populateDishModalMenuCheckboxes() {}
@@ -736,7 +745,9 @@ function renderDishesTable() {
   const currency = adminState.settings.currencySymbol || '₹';
 
   // Filter items
+  const isNewMode = isNayaMenuActive();
   let filtered = adminState.items.filter(item => {
+    if (isNewMode ? item.menuMode !== 'new' : item.menuMode === 'new') return false;
     // Search query
     if (adminState.searchQuery) {
       const q = adminState.searchQuery.toLowerCase();
@@ -1301,7 +1312,11 @@ function renderCategoriesGrid() {
   const container = document.getElementById('categoriesGridContainer');
   if (!container) return;
 
-  container.innerHTML = adminState.categories.map((cat, index) => {
+  const isNewMode = isNayaMenuActive();
+  const activeCats = adminState.categories.filter(c => isNewMode ? c.menuMode === 'new' : c.menuMode !== 'new');
+  const tabCatsEl = document.getElementById('tabCatsCount');
+  if (tabCatsEl) tabCatsEl.textContent = activeCats.length;
+  container.innerHTML = activeCats.map((cat, index) => {
     const totalInCat = adminState.items.filter(i => i.categoryId === cat.id).length;
     const soldOutInCat = adminState.items.filter(i => i.categoryId === cat.id && i.isAvailable === false).length;
     const isCatShown = cat.isShown !== false && !cat.isHidden;
