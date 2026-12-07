@@ -565,9 +565,9 @@ function renderMenu() {
 
   // Filter items based on active criteria
   let filteredItems = state.items.filter(item => {
-    // Active Menu filter
-    if (item.menuIds && Array.isArray(item.menuIds) && item.menuIds.length > 0) {
-      if (!item.menuIds.includes(activeMenuId)) return false;
+    // Menu Mode filter (Purana vs Naya)
+    if (isNewMode ? item.menuMode !== 'new' : item.menuMode === 'new') {
+      return false;
     }
 
     // If out of stock, completely hide from customer menu
