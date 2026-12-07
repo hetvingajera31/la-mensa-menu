@@ -541,10 +541,52 @@ async function fetchAdminData() {
   updateActiveMenuSwitcherUI();
 }
 
-// Multi-menu removed - Single Restaurant Menu Mode
+// Multi-menu removed - Single Restaurant Menu Mode + Naya Menu Toggle
 function getAvailableMenus() { return []; }
 function getActiveMenuId() { return 'menu-regular'; }
-function updateActiveMenuSwitcherUI() {}
+function updateActiveMenuSwitcherUI() {
+  const isNew = Boolean(adminState.settings && adminState.settings.isNewMenuActive);
+  const toggleEl = document.getElementById('nayaMenuToggleSwitch');
+  const labelEl = document.getElementById('nayaMenuStatusLabel');
+  if (toggleEl) toggleEl.checked = isNew;
+  if (labelEl) {
+    labelEl.textContent = isNew ? '⭐ Naya Menu (LIVE)' : '🍲 Purana Menu (Regular)';
+  }
+}
+
+async function toggleNayaMenuMode(isOn) {
+  if (!adminState.settings) adminState.settings = {};
+  adminState.settings.isNewMenuActive = Boolean(isOn);
+  updateActiveMenuSwitcherUI();
+
+  try {
+    if ('BroadcastChannel' in window) {
+      const ch = new BroadcastChannel('lamensa_menu_sync');
+      ch.postMessage({ type: 'NAYA_MENU_TOGGLED', isNewMenuActive: Boolean(isOn) });
+      setTimeout(() => ch.close(), 1000);
+    }
+    localStorage.setItem('lamensa_naya_menu_active', isOn ? '1' : '0');
+  } catch (e) {}
+
+  const cfg = window.FIREBASE_CONFIG;
+  if (cfg && cfg.databaseURL) {
+    try {
+      await fetch(`${cfg.databaseURL}/menu/settings/isNewMenuActive.json`, {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(Boolean(isOn))
+      });
+    } catch (e) {
+      console.warn('Direct RTDB toggle error:', e);
+    }
+  }
+
+  showAdminToast(
+    isOn ? '⭐ Naya Menu ON! Ab customer website par Naya Menu dikhega.' : '🍲 Purana Menu ON! Ab customer website par Purana Menu dikhega.',
+    'success'
+  );
+  publishDraftToFirebase();
+}
 function switchActiveMenu() {}
 function populateDishModalMenuCheckboxes() {}
 function openCreateMenuModal() {}

@@ -36,7 +36,54 @@ document.addEventListener('DOMContentLoaded', () => {
 
 let firebaseInitialized = false;
 
-function setupRealtimeMenuSync() {}
+function setupRealtimeMenuSync() {
+  const applyToggle = (isNew) => {
+    if (!state.settings) state.settings = {};
+    if (Boolean(state.settings.isNewMenuActive) !== Boolean(isNew)) {
+      state.settings.isNewMenuActive = Boolean(isNew);
+      state.activeCategory = 'all';
+      renderCategoryNav();
+      renderMenu();
+    }
+  };
+
+  if ('BroadcastChannel' in window) {
+    try {
+      const ch = new BroadcastChannel('lamensa_menu_sync');
+      ch.onmessage = (event) => {
+        if (event.data && event.data.type === 'NAYA_MENU_TOGGLED') {
+          applyToggle(event.data.isNewMenuActive);
+        }
+      };
+    } catch (e) {}
+  }
+
+  window.addEventListener('storage', (e) => {
+    if (e.key === 'lamensa_naya_menu_active' && e.newValue !== null) {
+      applyToggle(e.newValue === '1');
+    }
+  });
+
+  const cfg = window.FIREBASE_CONFIG;
+  if (window.firebase && cfg && cfg.databaseURL && firebase.database) {
+    try {
+      firebase.database().ref('menu/settings/isNewMenuActive').on('value', (snap) => {
+        applyToggle(Boolean(snap.val()));
+      });
+    } catch (e) {}
+  }
+
+  setInterval(async () => {
+    const c = window.FIREBASE_CONFIG;
+    if (c && c.databaseURL) {
+      try {
+        const res = await fetch(`${c.databaseURL}/menu/settings/isNewMenuActive.json?t=${Date.now()}`);
+        const val = await res.json();
+        if (val !== null && val !== undefined) applyToggle(Boolean(val));
+      } catch (e) {}
+    }
+  }, 3000);
+}
 
 function initMenuSource() {
   const cfg = window.FIREBASE_CONFIG;
@@ -384,9 +431,16 @@ function renderCategoryNav() {
   const container = document.getElementById('categoryNavContainer');
   if (!container) return;
 
-  const visibleCategories = state.categories.filter(c => c.isShown !== false && !c.isHidden);
+  const isNewMode = Boolean(state.settings && state.settings.isNewMenuActive);
+  const visibleCategories = state.categories.filter(c => {
+    if (c.isShown === false || c.isHidden) return false;
+    return isNewMode ? c.menuMode === 'new' : c.menuMode !== 'new';
+  });
   const visibleCategoryIds = new Set(visibleCategories.map(c => c.id));
-  const availableItems = state.items.filter(i => i.isAvailable !== false && visibleCategoryIds.has(i.categoryId));
+  const availableItems = state.items.filter(i => {
+    if (i.isAvailable === false || !visibleCategoryIds.has(i.categoryId)) return false;
+    return isNewMode ? i.menuMode === 'new' : i.menuMode !== 'new';
+  });
   const totalCount = availableItems.length;
 
   if (state.activeCategory !== 'all' && !visibleCategoryIds.has(state.activeCategory)) {
@@ -502,8 +556,11 @@ function renderMenu() {
   if (!container) return;
 
   const currency = state.settings.currencySymbol || '₹';
-  const activeMenuId = (state.settings && state.settings.activeMenuId) || 'menu-regular';
-  const visibleCategories = state.categories.filter(c => c.isShown !== false && !c.isHidden);
+  const isNewMode = Boolean(state.settings && state.settings.isNewMenuActive);
+  const visibleCategories = state.categories.filter(c => {
+    if (c.isShown === false || c.isHidden) return false;
+    return isNewMode ? c.menuMode === 'new' : c.menuMode !== 'new';
+  });
   const visibleCategoryIds = new Set(visibleCategories.map(c => c.id));
 
   // Filter items based on active criteria
