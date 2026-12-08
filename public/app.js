@@ -1053,50 +1053,16 @@ function openFoodieBotModal() {
   foodieBotState.isOpen = true;
   const modal = document.getElementById('foodieBotModal');
   const card = document.getElementById('foodieBotCard');
-  if (typeof animateBotScroll === 'function') animateBotScroll(true);
-  if (card) {
-    card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
-    card.style.opacity = '0';
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        card.style.transform = 'scale(1) skewX(0deg) translate(0, 0)';
-        card.style.opacity = '1';
-      });
-    });
-  }
   if (!modal) return;
-
   renderFoodieBotCurrentStep();
-  modal.classList.remove('hidden');
-
-  if (card) {
-    card.classList.remove('scale-95', 'opacity-0');
-    card.classList.add('scale-100', 'opacity-100');
-  }
+  animateGenieModal(modal, card, true);
 }
 
 function closeFoodieBotModal() {
   foodieBotState.isOpen = false;
   const modal = document.getElementById('foodieBotModal');
   const card = document.getElementById('foodieBotCard');
-  if (!modal) return;
-  if (typeof animateBotScroll === 'function') animateBotScroll(false);
-  if (card) {
-    card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
-    card.style.opacity = '0';
-    setTimeout(() => {
-      modal.classList.add('hidden');
-    }, 500);
-    return;
-  }
-
-  if (card) {
-    card.classList.remove('scale-100', 'opacity-100');
-    card.classList.add('scale-95', 'opacity-0');
-  }
-  setTimeout(() => {
-    modal.classList.add('hidden');
-  }, 200);
+  animateGenieModal(modal, card, false);
 }
 
 function resetFoodieBotQuiz() {
@@ -1533,40 +1499,50 @@ function computeFoodieBotRecommendation() {
   };
 }
 
-// ================= 5-SECOND NOTE POPUP (BOT ANIMATION) =================
+// ================= 5-SECOND NOTE POPUP & GENIE BOT ANIMATION =================
 function animateBotScroll(open) {
   const botBtn = document.getElementById('foodieBotTriggerBtn');
   if (!botBtn) return;
-  botBtn.style.transition = 'transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1)';
-  botBtn.style.transform = open ? 'rotate(-180deg) scale(0.95)' : 'rotate(0deg) scale(1)';
+  botBtn.style.transition = 'transform 0.48s cubic-bezier(0.16, 1, 0.3, 1)';
+  botBtn.style.transform = open ? 'rotate(-180deg) scale(0.92)' : 'rotate(0deg) scale(1)';
+}
+
+function animateGenieModal(modal, card, open) {
+  if (!modal || !card) return;
+  animateBotScroll(open);
+  if (open) {
+    card.classList.remove('genie-close', 'genie-open');
+    modal.style.opacity = '0';
+    modal.classList.remove('hidden');
+    void card.offsetWidth;
+    modal.style.opacity = '1';
+    card.classList.add('genie-open');
+  } else {
+    card.classList.remove('genie-open', 'genie-close');
+    void card.offsetWidth;
+    card.classList.add('genie-close');
+    modal.style.opacity = '0';
+    setTimeout(() => {
+      modal.classList.add('hidden');
+      card.classList.remove('genie-close');
+    }, 430);
+  }
 }
 
 function showMenuNotePopup() {
-  const modal = document.getElementById('menuNotePopupModal');
-  const card = document.getElementById('menuNotePopupCard');
-  if (!modal || !card) return;
-  animateBotScroll(true);
-  modal.classList.remove('hidden');
-  card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
-  card.style.opacity = '0';
-  requestAnimationFrame(() => {
-    requestAnimationFrame(() => {
-      card.style.transform = 'scale(1) skewX(0deg) translate(0, 0)';
-      card.style.opacity = '1';
-    });
-  });
+  animateGenieModal(
+    document.getElementById('menuNotePopupModal'),
+    document.getElementById('menuNotePopupCard'),
+    true
+  );
 }
 
 function closeMenuNotePopup() {
-  const modal = document.getElementById('menuNotePopupModal');
-  const card = document.getElementById('menuNotePopupCard');
-  if (!modal || !card) return;
-  animateBotScroll(false);
-  card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
-  card.style.opacity = '0';
-  setTimeout(() => {
-    modal.classList.add('hidden');
-  }, 500);
+  animateGenieModal(
+    document.getElementById('menuNotePopupModal'),
+    document.getElementById('menuNotePopupCard'),
+    false
+  );
 }
 
 document.addEventListener('DOMContentLoaded', () => {

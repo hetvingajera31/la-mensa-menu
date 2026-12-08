@@ -373,7 +373,42 @@
   </div>
 
   <!-- ================= 8. LA MENSA FOODIE BOT (FLOATING WIDGET) ================= -->
-  <div id="foodieBotContainer" class="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col items-end pointer-events-none select-none transition-all duration-300">
+  <style>
+    @keyframes botGenieOpen {
+      0% {
+        opacity: 0;
+        transform: translate3d(110px, 140px, 0) scale(0.06) skewX(-22deg);
+      }
+      60% {
+        opacity: 1;
+      }
+      100% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1) skewX(0deg);
+      }
+    }
+    @keyframes botGenieClose {
+      0% {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1) skewX(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translate3d(110px, 140px, 0) scale(0.06) skewX(-22deg);
+      }
+    }
+    .genie-card {
+      transform-origin: bottom right;
+      will-change: transform, opacity;
+    }
+    .genie-open {
+      animation: botGenieOpen 0.52s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .genie-close {
+      animation: botGenieClose 0.42s cubic-bezier(0.5, 0, 0.75, 0) forwards;
+    }
+  </style>
+  <div id="foodieBotContainer" class="fixed bottom-5 right-4 sm:bottom-6 sm:right-6 z-[60] flex flex-col items-end pointer-events-none select-none transition-all duration-300">
     
     <!-- Speech Greeting Callout Bubble -->
     <div id="foodieBotGreetingBubble" class="hidden pointer-events-auto mb-2.5 max-w-[270px] sm:max-w-[310px] bg-white rounded-2xl p-3 sm:p-3.5 shadow-2xl border border-[#dfb15b]/60 text-[#0d2d24] relative transition-all duration-300">
@@ -415,8 +450,8 @@
   </div>
 
   <!-- ================= 9. FOODIE BOT INTERACTIVE MODAL / DRAWER ================= -->
-  <div id="foodieBotModal" class="fixed inset-0 z-50 bg-[#09221b]/80 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div id="foodieBotCard" style="transform-origin: bottom right; transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease;" class="bg-white rounded-t-3xl sm:rounded-3xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl border border-[#e6e2d6] overflow-hidden scale-15 opacity-0">
+  <div id="foodieBotModal" class="fixed inset-0 z-50 bg-[#09221b]/75 hidden flex items-end sm:items-center justify-center p-0 sm:p-4 transition-opacity duration-300">
+    <div id="foodieBotCard" class="genie-card bg-white rounded-t-3xl sm:rounded-3xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl border border-[#e6e2d6] overflow-hidden">
       
       <!-- Modal Header -->
       <div class="px-5 py-4 border-b border-[#dfb15b]/30 flex items-center justify-between bg-gradient-to-r from-[#09221b] via-[#0d2d24] to-[#153f33] text-[#ffdaa9]">
@@ -457,8 +492,8 @@
   <!-- Menu App Script -->
   <script src="app.js?v=2.6"></script>
   <!-- ================= 5-SECOND NOTE POPUP MODAL ================= -->
-  <div id="menuNotePopupModal" class="fixed inset-0 z-50 bg-[#09221b]/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
-    <div id="menuNotePopupCard" style="transform-origin: bottom right; transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease;" class="bg-[#0e2a22] text-[#e8d8b9] rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-[#dfb15b]/50 relative text-center space-y-4 scale-15 opacity-0">
+  <div id="menuNotePopupModal" class="fixed inset-0 z-50 bg-[#09221b]/75 hidden flex items-center justify-center p-4 transition-opacity duration-300">
+    <div id="menuNotePopupCard" class="genie-card bg-[#0e2a22] text-[#e8d8b9] rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-[#dfb15b]/50 relative text-center space-y-4">
       <button type="button" onclick="closeMenuNotePopup()" class="absolute top-4 right-4 text-[#e8d8b9]/70 hover:text-white p-1.5 rounded-xl hover:bg-white/10 transition cursor-pointer" aria-label="Close">
         <i class="fa-solid fa-xmark text-lg"></i>
       </button>
