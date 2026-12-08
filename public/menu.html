@@ -221,6 +221,21 @@
   <footer class="bg-[#09221b] text-[#e8d8b9] border-t border-[#dfb15b]/20 pt-8 pb-6 px-4 sm:px-6 mt-16">
     <div class="max-w-6xl mx-auto">
       
+            <!-- Restaurant Note Card -->
+      <div class="mb-6 rounded-2xl bg-[#0e2a22] border border-[#dfb15b]/30 p-4 sm:p-5 text-center shadow-lg">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#dfb15b]/15 border border-[#dfb15b]/40 text-[#dfb15b] text-xs font-bold tracking-widest uppercase mb-3">
+          <span>•</span>
+          <span>NOTE</span>
+          <span>•</span>
+        </div>
+        <ul class="space-y-1.5 text-xs sm:text-sm text-[#e8d8b9]/90 font-medium leading-relaxed">
+          <li>Spitting And Littering Inside The Premises Is Chargeable Offense.</li>
+          <li>- Breakage Of Any Items Is Chargeable.</li>
+          <li>- Avoid Touching Any Greenery In The Premises.</li>
+          <li>- Please Check With Your Server, Certain Orders May Take Up To <span class="text-[#dfb15b] font-bold">20 to 25 Minutes</span>.</li>
+        </ul>
+      </div>
+
       <!-- Top Row of Footer -->
       <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-6 border-b border-[#dfb15b]/15 text-center md:text-left">
         
@@ -441,5 +456,32 @@
 
   <!-- Menu App Script -->
   <script src="app.js?v=2.6"></script>
+  <!-- ================= 5-SECOND NOTE POPUP MODAL ================= -->
+  <div id="menuNotePopupModal" class="fixed inset-0 z-50 bg-[#09221b]/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-[#0e2a22] text-[#e8d8b9] rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-[#dfb15b]/50 relative text-center space-y-4">
+      <button type="button" onclick="closeMenuNotePopup()" class="absolute top-4 right-4 text-[#e8d8b9]/70 hover:text-white p-1.5 rounded-xl hover:bg-white/10 transition cursor-pointer" aria-label="Close">
+        <i class="fa-solid fa-xmark text-lg"></i>
+      </button>
+
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#dfb15b]/15 border border-[#dfb15b]/50 text-[#dfb15b] text-xs font-bold tracking-widest uppercase">
+        <span>•</span>
+        <span>NOTE</span>
+        <span>•</span>
+      </div>
+
+      <ul class="space-y-2 text-xs sm:text-sm text-[#e8d8b9]/95 font-medium leading-relaxed">
+        <li>Spitting And Littering Inside The Premises Is Chargeable Offense.</li>
+        <li>- Breakage Of Any Items Is Chargeable.</li>
+        <li>- Avoid Touching Any Greenery In The Premises.</li>
+        <li>- Please Check With Your Server, Certain Orders May Take Up To <span class="text-[#dfb15b] font-bold">20 to 25 Minutes</span>.</li>
+      </ul>
+
+      <div class="pt-2">
+        <button type="button" onclick="closeMenuNotePopup()" class="w-full py-2.5 rounded-xl bg-[#dfb15b] hover:bg-[#cfa14b] text-[#09221b] font-bold text-sm shadow-md transition transform active:scale-95 cursor-pointer">
+          OK
+        </button>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
