@@ -1055,11 +1055,11 @@ function openFoodieBotModal() {
   const card = document.getElementById('foodieBotCard');
   if (typeof animateBotScroll === 'function') animateBotScroll(true);
   if (card) {
-    card.style.transform = 'scale(0.05) translate(120px, 120px)';
+    card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
     card.style.opacity = '0';
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
-        card.style.transform = 'scale(1) translate(0, 0)';
+        card.style.transform = 'scale(1) skewX(0deg) translate(0, 0)';
         card.style.opacity = '1';
       });
     });
@@ -1082,11 +1082,11 @@ function closeFoodieBotModal() {
   if (!modal) return;
   if (typeof animateBotScroll === 'function') animateBotScroll(false);
   if (card) {
-    card.style.transform = 'scale(0.05) translate(120px, 120px)';
+    card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
     card.style.opacity = '0';
     setTimeout(() => {
       modal.classList.add('hidden');
-    }, 750);
+    }, 500);
     return;
   }
 
@@ -1537,8 +1537,8 @@ function computeFoodieBotRecommendation() {
 function animateBotScroll(open) {
   const botBtn = document.getElementById('foodieBotTriggerBtn');
   if (!botBtn) return;
-  botBtn.style.transition = 'transform 0.8s cubic-bezier(0.22, 1, 0.36, 1)';
-  botBtn.style.transform = open ? 'rotate(-360deg) scale(1.1)' : 'rotate(0deg) scale(1)';
+  botBtn.style.transition = 'transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1)';
+  botBtn.style.transform = open ? 'rotate(-180deg) scale(0.95)' : 'rotate(0deg) scale(1)';
 }
 
 function showMenuNotePopup() {
@@ -1547,11 +1547,11 @@ function showMenuNotePopup() {
   if (!modal || !card) return;
   animateBotScroll(true);
   modal.classList.remove('hidden');
-  card.style.transform = 'scale(0.05) translate(120px, 120px)';
+  card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
   card.style.opacity = '0';
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
-      card.style.transform = 'scale(1) translate(0, 0)';
+      card.style.transform = 'scale(1) skewX(0deg) translate(0, 0)';
       card.style.opacity = '1';
     });
   });
@@ -1562,11 +1562,11 @@ function closeMenuNotePopup() {
   const card = document.getElementById('menuNotePopupCard');
   if (!modal || !card) return;
   animateBotScroll(false);
-  card.style.transform = 'scale(0.05) translate(120px, 120px)';
+  card.style.transform = 'scale(0.08) skewX(-18deg) translate(40px, 40px)';
   card.style.opacity = '0';
   setTimeout(() => {
     modal.classList.add('hidden');
-  }, 750);
+  }, 500);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
