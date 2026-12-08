@@ -1055,7 +1055,7 @@ function openFoodieBotModal() {
   const card = document.getElementById('foodieBotCard');
   if (typeof animateBotScroll === 'function') animateBotScroll(true);
   if (card) {
-    card.style.transform = 'scale(0.12) translate(40px, 40px)';
+    card.style.transform = 'scale(0.05) translate(120px, 120px)';
     card.style.opacity = '0';
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
@@ -1082,11 +1082,11 @@ function closeFoodieBotModal() {
   if (!modal) return;
   if (typeof animateBotScroll === 'function') animateBotScroll(false);
   if (card) {
-    card.style.transform = 'scale(0.12) translate(60px, 60px)';
+    card.style.transform = 'scale(0.05) translate(120px, 120px)';
     card.style.opacity = '0';
     setTimeout(() => {
       modal.classList.add('hidden');
-    }, 340);
+    }, 750);
     return;
   }
 
@@ -1537,8 +1537,8 @@ function computeFoodieBotRecommendation() {
 function animateBotScroll(open) {
   const botBtn = document.getElementById('foodieBotTriggerBtn');
   if (!botBtn) return;
-  botBtn.style.transition = 'transform 0.38s cubic-bezier(0.34, 1.56, 0.64, 1)';
-  botBtn.style.transform = open ? 'translateX(-18px) rotate(-12deg) scale(1.08)' : 'translateX(0) rotate(0deg) scale(1)';
+  botBtn.style.transition = 'transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)';
+  botBtn.style.transform = open ? 'translateX(-45px) rotate(-18deg) scale(1.12)' : 'translateX(0) rotate(0deg) scale(1)';
 }
 
 function showMenuNotePopup() {
@@ -1547,7 +1547,7 @@ function showMenuNotePopup() {
   if (!modal || !card) return;
   animateBotScroll(true);
   modal.classList.remove('hidden');
-  card.style.transform = 'scale(0.12) translate(40px, 40px)';
+  card.style.transform = 'scale(0.05) translate(120px, 120px)';
   card.style.opacity = '0';
   requestAnimationFrame(() => {
     requestAnimationFrame(() => {
@@ -1562,11 +1562,11 @@ function closeMenuNotePopup() {
   const card = document.getElementById('menuNotePopupCard');
   if (!modal || !card) return;
   animateBotScroll(false);
-  card.style.transform = 'scale(0.12) translate(60px, 60px)';
+  card.style.transform = 'scale(0.05) translate(120px, 120px)';
   card.style.opacity = '0';
   setTimeout(() => {
     modal.classList.add('hidden');
-  }, 340);
+  }, 750);
 }
 
 document.addEventListener('DOMContentLoaded', () => {
