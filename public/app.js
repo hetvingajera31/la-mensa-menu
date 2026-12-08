@@ -1512,3 +1512,18 @@ function computeFoodieBotRecommendation() {
     reason: moodReason
   };
 }
+
+// ================= 5-SECOND NOTE POPUP =================
+function showMenuNotePopup() {
+  const modal = document.getElementById('menuNotePopupModal');
+  if (modal) modal.classList.remove('hidden');
+}
+
+function closeMenuNotePopup() {
+  const modal = document.getElementById('menuNotePopupModal');
+  if (modal) modal.classList.add('hidden');
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  setTimeout(showMenuNotePopup, 5000);
+});
