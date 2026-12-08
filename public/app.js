@@ -1537,8 +1537,8 @@ function computeFoodieBotRecommendation() {
 function animateBotScroll(open) {
   const botBtn = document.getElementById('foodieBotTriggerBtn');
   if (!botBtn) return;
-  botBtn.style.transition = 'transform 0.7s cubic-bezier(0.22, 1, 0.36, 1)';
-  botBtn.style.transform = open ? 'translateX(-45px) rotate(-18deg) scale(1.12)' : 'translateX(0) rotate(0deg) scale(1)';
+  botBtn.style.transition = 'transform 0.8s cubic-bezier(0.22, 1, 0.36, 1)';
+  botBtn.style.transform = open ? 'rotate(-360deg) scale(1.1)' : 'rotate(0deg) scale(1)';
 }
 
 function showMenuNotePopup() {
