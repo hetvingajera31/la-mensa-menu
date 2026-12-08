@@ -416,7 +416,7 @@
 
   <!-- ================= 9. FOODIE BOT INTERACTIVE MODAL / DRAWER ================= -->
   <div id="foodieBotModal" class="fixed inset-0 z-50 bg-[#09221b]/80 backdrop-blur-sm hidden flex items-end sm:items-center justify-center p-0 sm:p-4">
-    <div id="foodieBotCard" class="bg-white rounded-t-3xl sm:rounded-3xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl border border-[#e6e2d6] transform transition-all duration-300 overflow-hidden">
+    <div id="foodieBotCard" style="transform-origin: bottom right; transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.32s ease;" class="bg-white rounded-t-3xl sm:rounded-3xl max-w-lg w-full max-h-[90vh] flex flex-col shadow-2xl border border-[#e6e2d6] overflow-hidden scale-15 opacity-0">
       
       <!-- Modal Header -->
       <div class="px-5 py-4 border-b border-[#dfb15b]/30 flex items-center justify-between bg-gradient-to-r from-[#09221b] via-[#0d2d24] to-[#153f33] text-[#ffdaa9]">
@@ -458,7 +458,7 @@
   <script src="app.js?v=2.6"></script>
   <!-- ================= 5-SECOND NOTE POPUP MODAL ================= -->
   <div id="menuNotePopupModal" class="fixed inset-0 z-50 bg-[#09221b]/80 backdrop-blur-sm hidden flex items-center justify-center p-4">
-    <div class="bg-[#0e2a22] text-[#e8d8b9] rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-[#dfb15b]/50 relative text-center space-y-4">
+    <div id="menuNotePopupCard" style="transform-origin: bottom right; transition: transform 0.42s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.32s ease;" class="bg-[#0e2a22] text-[#e8d8b9] rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl border-2 border-[#dfb15b]/50 relative text-center space-y-4 scale-15 opacity-0">
       <button type="button" onclick="closeMenuNotePopup()" class="absolute top-4 right-4 text-[#e8d8b9]/70 hover:text-white p-1.5 rounded-xl hover:bg-white/10 transition cursor-pointer" aria-label="Close">
         <i class="fa-solid fa-xmark text-lg"></i>
       </button>
