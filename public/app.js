@@ -826,6 +826,19 @@ function getSmartPairingsForDish(item) {
     }
   }
 
+  // 1b. Check for curated multi-item culinary pairings
+  if (Array.isArray(item.pairingDishIds) && item.pairingDishIds.length > 0) {
+    const curated = [];
+    item.pairingDishIds.forEach((pairId, idx) => {
+      const match = state.items.find(i => i.id === pairId && i.id !== item.id && i.isAvailable !== false);
+      if (match) {
+        const reason = (Array.isArray(item.pairingReasons) && item.pairingReasons[idx]) || 'Perfect culinary flavor match';
+        curated.push({ ...match, pairingReason: reason });
+      }
+    });
+    if (curated.length > 0) return curated.slice(0, 2);
+  }
+
   // 2. Auto Smart Pairing Engine
   const allAvailable = state.items.filter(i => i.id !== item.id && i.isAvailable !== false);
   const isJainItem = Boolean(item.isJain);

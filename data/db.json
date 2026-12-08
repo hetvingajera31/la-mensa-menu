@@ -347,7 +347,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-7"
+      ],
+      "pairingReasons": [
+        "Warm garlic bread or bruschetta to dip in creamy soup",
+        "Classic Italian main to follow your soup"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-1",
@@ -362,7 +370,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-25",
+        "item-new-pos-1796648300777-303"
+      ],
+      "pairingReasons": [
+        "Crispy Indo-Chinese starter complements warm broth",
+        "Wok-tossed noodles or fried rice completes the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-2",
@@ -377,7 +393,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-273",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Crispy Indo-Chinese starter complements warm broth",
+        "Wok-tossed noodles or fried rice completes the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-3",
@@ -392,7 +416,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-7"
+      ],
+      "pairingReasons": [
+        "Warm garlic bread or bruschetta to dip in creamy soup",
+        "Classic Italian main to follow your soup"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-4",
@@ -407,7 +439,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-24",
+        "item-new-pos-1796648300777-29"
+      ],
+      "pairingReasons": [
+        "Crispy Indo-Chinese starter complements warm broth",
+        "Wok-tossed noodles or fried rice completes the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-5",
@@ -422,7 +462,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-280",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Savory pita or warm bread pairs lightly with fresh greens",
+        "Citrus cooler keeps the meal light and refreshing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-6",
@@ -437,7 +485,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-50",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Savory pita or warm bread pairs lightly with fresh greens",
+        "Citrus cooler keeps the meal light and refreshing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-7",
@@ -452,7 +508,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-129"
+      ],
+      "pairingReasons": [
+        "Savory pita or warm bread pairs lightly with fresh greens",
+        "Citrus cooler keeps the meal light and refreshing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-8",
@@ -467,7 +531,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-280",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Savory pita or warm bread pairs lightly with fresh greens",
+        "Citrus cooler keeps the meal light and refreshing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-9",
@@ -482,7 +554,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-50",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Savory pita or warm bread pairs lightly with fresh greens",
+        "Citrus cooler keeps the meal light and refreshing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-10",
@@ -497,7 +577,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-95",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Classic crunchy starter alongside Indian dal & rice",
+        "Refreshing buttermilk to complete the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-11",
@@ -512,7 +600,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-98",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Classic crunchy starter alongside Indian dal & rice",
+        "Refreshing buttermilk to complete the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-12",
@@ -527,7 +623,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-101",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Classic crunchy starter alongside Indian dal & rice",
+        "Refreshing buttermilk to complete the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-13",
@@ -542,7 +646,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-100",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Classic crunchy starter alongside Indian dal & rice",
+        "Refreshing buttermilk to complete the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-14",
@@ -557,7 +669,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-74",
+        "item-new-pos-1796648300777-91"
+      ],
+      "pairingReasons": [
+        "Cooling yogurt drink balances rich tandoori & Indian spices",
+        "Warm tandoori bread to round out the thali"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-15",
@@ -572,7 +692,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-124",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-16",
@@ -587,7 +715,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-17",
@@ -602,7 +738,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-207",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-18",
@@ -617,7 +761,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-19",
@@ -632,7 +784,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-20",
@@ -647,7 +807,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-21",
@@ -662,7 +830,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-213",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-22",
@@ -677,7 +853,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-224",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-23",
@@ -692,7 +876,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-24",
@@ -707,7 +899,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-29",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-25",
@@ -722,7 +922,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-303",
+        "item-new-pos-1796648300777-189"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-26",
@@ -737,7 +945,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-24",
+        "item-new-pos-1796648300777-1"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-27",
@@ -752,7 +968,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-94",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Steamed jasmine-style rice soaks up aromatic Thai curry",
+        "Crispy Asian starter or iced tea balances coconut spice"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-28",
@@ -767,7 +991,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-94",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Steamed jasmine-style rice soaks up aromatic Thai curry",
+        "Crispy Asian starter or iced tea balances coconut spice"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-29",
@@ -782,7 +1014,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-25",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-30",
@@ -797,7 +1037,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-273",
+        "item-new-pos-1796648300777-1"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-31",
@@ -812,7 +1060,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-212",
+        "item-new-pos-1796648300777-18"
+      ],
+      "pairingReasons": [
+        "Tangy citrus cooler balances rich melted cheese & Mexican salsa",
+        "Extra dip or crunchy sides to dip and share"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-32",
@@ -827,7 +1083,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-189",
+        "item-new-pos-1796648300777-33"
+      ],
+      "pairingReasons": [
+        "Tangy citrus cooler balances rich melted cheese & Mexican salsa",
+        "Extra dip or crunchy sides to dip and share"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-33",
@@ -842,7 +1106,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-213",
+        "item-new-pos-1796648300777-18"
+      ],
+      "pairingReasons": [
+        "Tangy citrus cooler balances rich melted cheese & Mexican salsa",
+        "Extra dip or crunchy sides to dip and share"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-34",
@@ -857,7 +1129,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-207",
+        "item-new-pos-1796648300777-18"
+      ],
+      "pairingReasons": [
+        "Tangy citrus cooler balances rich melted cheese & Mexican salsa",
+        "Extra dip or crunchy sides to dip and share"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-35",
@@ -872,7 +1152,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-212",
+        "item-new-pos-1796648300777-33"
+      ],
+      "pairingReasons": [
+        "Tangy citrus cooler balances rich melted cheese & Mexican salsa",
+        "Extra dip or crunchy sides to dip and share"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-36",
@@ -887,7 +1175,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-189",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Tangy citrus cooler balances rich melted cheese & Mexican salsa",
+        "Extra dip or crunchy sides to dip and share"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-37",
@@ -902,7 +1198,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-38",
@@ -917,7 +1221,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-39",
@@ -932,7 +1244,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-40",
@@ -947,7 +1267,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-41",
@@ -962,7 +1290,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-42",
@@ -977,7 +1313,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-43",
@@ -992,7 +1336,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-44",
@@ -1007,7 +1359,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-45",
@@ -1022,7 +1382,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-46",
@@ -1037,7 +1405,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-47",
@@ -1052,7 +1428,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-48",
@@ -1067,7 +1451,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-49",
@@ -1082,7 +1474,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-50",
@@ -1097,7 +1497,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-5",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Fresh Mediterranean fattoush or warm pita complements hummus & falafel",
+        "Minty lime refresher matches Middle Eastern herbs"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-51",
@@ -1112,7 +1520,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-6",
+        "item-new-pos-1796648300777-213"
+      ],
+      "pairingReasons": [
+        "Fresh Mediterranean fattoush or warm pita complements hummus & falafel",
+        "Minty lime refresher matches Middle Eastern herbs"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-52",
@@ -1127,7 +1543,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-234",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Fresh Mediterranean fattoush or warm pita complements hummus & falafel",
+        "Minty lime refresher matches Middle Eastern herbs"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-53",
@@ -1142,7 +1566,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-212",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Chilled beverage cools the palate alongside piping hot sizzlers",
+        "Decadent dessert finish after a hearty sizzler"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-54",
@@ -1157,7 +1589,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-124",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Chilled beverage cools the palate alongside piping hot sizzlers",
+        "Decadent dessert finish after a hearty sizzler"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-55",
@@ -1172,7 +1612,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Chilled beverage cools the palate alongside piping hot sizzlers",
+        "Decadent dessert finish after a hearty sizzler"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-56",
@@ -1187,7 +1635,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-57",
@@ -1202,7 +1658,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-207",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-59",
@@ -1217,7 +1681,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-60",
@@ -1232,7 +1704,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-61",
@@ -1247,7 +1727,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-62",
@@ -1262,7 +1750,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-63",
@@ -1277,7 +1773,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-64",
@@ -1292,7 +1796,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-65",
@@ -1307,7 +1819,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-66",
@@ -1322,7 +1842,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-67",
@@ -1337,7 +1865,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-68",
@@ -1352,7 +1888,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-69",
@@ -1367,7 +1911,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-91",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-70",
@@ -1382,7 +1934,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-87",
+        "item-new-pos-1796648300777-105"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-71",
@@ -1397,7 +1957,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-88",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-72",
@@ -1412,7 +1980,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-92",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-73",
@@ -1427,7 +2003,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-89",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-74",
@@ -1442,7 +2026,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-225",
+        "item-new-pos-1796648300777-105"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-75",
@@ -1457,7 +2049,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-91",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-76",
@@ -1472,7 +2072,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-87",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-77",
@@ -1487,7 +2095,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-88",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-78",
@@ -1502,7 +2118,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-92",
+        "item-new-pos-1796648300777-105"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-79",
@@ -1517,7 +2141,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-89",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-80",
@@ -1532,7 +2164,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-225",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-81",
@@ -1547,7 +2187,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-91",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-82",
@@ -1562,7 +2210,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-87",
+        "item-new-pos-1796648300777-105"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-83",
@@ -1577,7 +2233,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-88",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-84",
@@ -1592,7 +2256,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-92",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-85",
@@ -1607,7 +2279,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-89",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-86",
@@ -1622,7 +2302,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-75",
+        "item-new-pos-1796648300777-101"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-87",
@@ -1637,7 +2325,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-83",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-88",
@@ -1652,7 +2348,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-69",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-89",
@@ -1667,7 +2371,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-103",
+        "item-new-pos-1796648300777-101"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-90",
@@ -1682,7 +2394,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-101",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-91",
@@ -1697,7 +2417,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-74",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-92",
@@ -1712,7 +2440,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-75",
+        "item-new-pos-1796648300777-101"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-93",
@@ -1727,7 +2463,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-83",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-94",
@@ -1742,7 +2486,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-106",
+        "item-new-pos-1796648300777-101"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-95",
@@ -1757,7 +2509,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-104",
+        "item-new-pos-1796648300777-100"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-96",
@@ -1772,7 +2532,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-224",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-97",
@@ -1787,7 +2555,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-105",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-98",
@@ -1802,7 +2578,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-106",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-99",
@@ -1817,7 +2601,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-104",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-100",
@@ -1832,7 +2624,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-94",
+        "item-new-pos-1796648300777-87"
+      ],
+      "pairingReasons": [
+        "Fragrant jeera rice is the timeless companion for rich dal",
+        "Crisp roti or masala papad adds texture"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-101",
@@ -1847,7 +2647,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-95",
+        "item-new-pos-1796648300777-88"
+      ],
+      "pairingReasons": [
+        "Fragrant jeera rice is the timeless companion for rich dal",
+        "Crisp roti or masala papad adds texture"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-102",
@@ -1862,7 +2670,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-94",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fragrant jeera rice is the timeless companion for rich dal",
+        "Crisp roti or masala papad adds texture"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-103",
@@ -1877,7 +2693,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-95",
+        "item-new-pos-1796648300777-87"
+      ],
+      "pairingReasons": [
+        "Fragrant jeera rice is the timeless companion for rich dal",
+        "Crisp roti or masala papad adds texture"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-104",
@@ -1892,7 +2716,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-99",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Essential cool pairing for spiced dum biryani & khichdi",
+        "Crispy roasted papad adds crunch"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-105",
@@ -1907,7 +2739,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-96",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Essential cool pairing for spiced dum biryani & khichdi",
+        "Crispy roasted papad adds crunch"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-106",
@@ -1922,7 +2762,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-98",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Essential cool pairing for spiced dum biryani & khichdi",
+        "Crispy roasted papad adds crunch"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-107",
@@ -1937,7 +2785,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-112",
+        "item-new-pos-1796648300777-112"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-108",
@@ -1952,7 +2808,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-120",
+        "item-new-pos-1796648300777-149"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-109",
@@ -1967,7 +2831,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-31"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-110",
@@ -1982,7 +2854,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-59",
+        "item-new-pos-1796648300777-53"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-111",
@@ -1997,7 +2877,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-31"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-112",
@@ -2012,7 +2900,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-107",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-113",
@@ -2027,7 +2923,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-108",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-114",
@@ -2042,7 +2946,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-249",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-115",
@@ -2057,7 +2969,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-264",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-116",
@@ -2072,7 +2992,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-265",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-117",
@@ -2087,7 +3015,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-266",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-118",
@@ -2102,7 +3038,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-107",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-119",
@@ -2117,7 +3061,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-108",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-120",
@@ -2132,7 +3084,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-249",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-121",
@@ -2147,7 +3107,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-264",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-122",
@@ -2162,7 +3130,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-265",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-123",
@@ -2177,7 +3153,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-266",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-124",
@@ -2192,7 +3176,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-125",
@@ -2207,7 +3199,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-126",
@@ -2222,7 +3222,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-127",
@@ -2237,7 +3245,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-128",
@@ -2252,7 +3268,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-129",
@@ -2267,7 +3291,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-130",
@@ -2282,7 +3314,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-131",
@@ -2297,7 +3337,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-132",
@@ -2312,7 +3360,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-133",
@@ -2327,7 +3383,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-134",
@@ -2342,7 +3406,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-135",
@@ -2357,7 +3429,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-136",
@@ -2372,7 +3452,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-137",
@@ -2387,7 +3475,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-138",
@@ -2402,7 +3498,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-139",
@@ -2417,7 +3521,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-140",
@@ -2432,7 +3544,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-141",
@@ -2447,7 +3567,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-142",
@@ -2462,7 +3590,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-143",
@@ -2477,7 +3613,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-144",
@@ -2492,7 +3636,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-249",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-145",
@@ -2507,7 +3659,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-264",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-146",
@@ -2522,7 +3682,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-265",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-147",
@@ -2537,7 +3705,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-266",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-148",
@@ -2552,7 +3728,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-107",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-149",
@@ -2567,7 +3751,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-108",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-150",
@@ -2582,7 +3774,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-249",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-151",
@@ -2597,7 +3797,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-264",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-152",
@@ -2612,7 +3820,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-153",
@@ -2627,7 +3843,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-154",
@@ -2642,7 +3866,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-155",
@@ -2657,7 +3889,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-156",
@@ -2672,7 +3912,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-157",
@@ -2687,7 +3935,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-158",
@@ -2702,7 +3958,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-159",
@@ -2717,7 +3981,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-160",
@@ -2732,7 +4004,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-161",
@@ -2747,7 +4027,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-162",
@@ -2762,7 +4050,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-163",
@@ -2777,7 +4073,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-164",
@@ -2792,7 +4096,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-165",
@@ -2807,7 +4119,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-166",
@@ -2822,7 +4142,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-167",
@@ -2837,7 +4165,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-168",
@@ -2852,7 +4188,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-169",
@@ -2867,7 +4211,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-170",
@@ -2882,7 +4234,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-171",
@@ -2897,7 +4257,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-172",
@@ -2912,7 +4280,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-173",
@@ -2927,7 +4303,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-174",
@@ -2942,7 +4326,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-175",
@@ -2957,7 +4349,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-176",
@@ -2972,7 +4372,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-177",
@@ -2987,7 +4395,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-178",
@@ -3002,7 +4418,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-179",
@@ -3017,7 +4441,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-180",
@@ -3032,7 +4464,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-181",
@@ -3047,7 +4487,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-182",
@@ -3062,7 +4510,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-183",
@@ -3077,7 +4533,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-184",
@@ -3092,7 +4556,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-185",
@@ -3107,7 +4579,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-186",
@@ -3122,7 +4602,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-187",
@@ -3137,7 +4625,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-188",
@@ -3152,7 +4648,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-189",
@@ -3167,7 +4671,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-190",
@@ -3182,7 +4694,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-191",
@@ -3197,7 +4717,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-273",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Crispy Indo-Chinese starter complements warm broth",
+        "Wok-tossed noodles or fried rice completes the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-192",
@@ -3212,7 +4740,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-193",
@@ -3227,7 +4763,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-194",
@@ -3242,7 +4786,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-195",
@@ -3257,7 +4809,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-196",
@@ -3272,7 +4832,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-197",
@@ -3287,7 +4855,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-198",
@@ -3302,7 +4878,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-199",
@@ -3317,7 +4901,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-200",
@@ -3332,7 +4924,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-225",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-201",
@@ -3347,7 +4947,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-91",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-202",
@@ -3362,7 +4970,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-203",
@@ -3377,7 +4993,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-204",
@@ -3392,7 +5016,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-205",
@@ -3407,7 +5039,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-206",
@@ -3422,7 +5062,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-207",
@@ -3437,7 +5085,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-208",
@@ -3452,7 +5108,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-209",
@@ -3467,7 +5131,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-210",
@@ -3482,7 +5154,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-211",
@@ -3497,7 +5177,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-212",
@@ -3512,7 +5200,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-213",
@@ -3527,7 +5223,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-214",
@@ -3542,7 +5246,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-215",
@@ -3557,7 +5269,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-216",
@@ -3572,7 +5292,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-217",
@@ -3587,7 +5315,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-218",
@@ -3602,7 +5338,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-219",
@@ -3617,7 +5361,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-220",
@@ -3632,7 +5384,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-221",
@@ -3647,7 +5407,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-222",
@@ -3662,7 +5430,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-223",
@@ -3677,7 +5453,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-224",
@@ -3692,7 +5476,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-98",
+        "item-new-pos-1796648300777-225"
+      ],
+      "pairingReasons": [
+        "Cooling yogurt drink balances rich tandoori & Indian spices",
+        "Warm tandoori bread to round out the thali"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-225",
@@ -3707,7 +5499,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-83",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-226",
@@ -3722,7 +5522,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-124",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Chilled beverage cools the palate alongside piping hot sizzlers",
+        "Decadent dessert finish after a hearty sizzler"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-227",
@@ -3737,7 +5545,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Chilled beverage cools the palate alongside piping hot sizzlers",
+        "Decadent dessert finish after a hearty sizzler"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-228",
@@ -3752,7 +5568,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-249",
+        "item-new-pos-1796648300777-57"
+      ],
+      "pairingReasons": [
+        "Creamy cheesecake or chocolate brownie complements roasted coffee notes",
+        "Light cafe bite alongside specialty brew"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-229",
@@ -3767,7 +5591,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-230",
@@ -3782,7 +5614,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-231",
@@ -3797,7 +5637,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-232",
@@ -3812,7 +5660,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-107"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-233",
@@ -3827,7 +5683,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-234",
@@ -3842,7 +5706,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-5",
+        "item-new-pos-1796648300777-213"
+      ],
+      "pairingReasons": [
+        "Fresh Mediterranean fattoush or warm pita complements hummus & falafel",
+        "Minty lime refresher matches Middle Eastern herbs"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-235",
@@ -3857,7 +5729,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-31"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-236",
@@ -3872,7 +5752,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-59",
+        "item-new-pos-1796648300777-53"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-237",
@@ -3887,7 +5775,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-31"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-238",
@@ -3902,7 +5798,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-59",
+        "item-new-pos-1796648300777-53"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-239",
@@ -3917,7 +5821,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-61",
+        "item-new-pos-1796648300777-31"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-240",
@@ -3932,7 +5844,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-101",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-241",
@@ -3947,7 +5867,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-74",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Creamy paneer or kaju gravy pairs perfectly with warm tandoori bread",
+        "Slow-simmered dal or spiced buttermilk on the side"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-242",
@@ -3962,7 +5890,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-303",
+        "item-new-pos-1796648300777-189"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-243",
@@ -3977,7 +5913,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-91",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-244",
@@ -3992,7 +5936,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-87",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-245",
@@ -4007,7 +5959,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-88",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-246",
@@ -4022,7 +5982,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-303",
+        "item-new-pos-1796648300777-1"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-247",
@@ -4037,7 +6005,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-248",
@@ -4052,7 +6028,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-249",
@@ -4067,7 +6051,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-116",
+        "item-new-pos-1796648300777-149"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-250",
@@ -4082,7 +6074,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-118",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-251",
@@ -4097,7 +6097,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-252",
@@ -4112,7 +6120,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-253",
@@ -4127,7 +6143,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-254",
@@ -4142,7 +6166,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-255",
@@ -4157,7 +6189,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-224",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-256",
@@ -4172,7 +6212,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-257",
@@ -4187,7 +6235,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-258",
@@ -4202,7 +6258,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-213",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-259",
@@ -4217,7 +6281,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-224",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-260",
@@ -4232,7 +6304,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-261",
@@ -4247,7 +6327,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-262",
@@ -4262,7 +6350,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-263",
@@ -4277,7 +6373,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-264",
@@ -4292,7 +6396,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-120",
+        "item-new-pos-1796648300777-149"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-265",
@@ -4307,7 +6419,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-116",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-266",
@@ -4322,7 +6442,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-118",
+        "item-new-pos-1796648300777-112"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-267",
@@ -4337,7 +6465,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-112",
+        "item-new-pos-1796648300777-149"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-268",
@@ -4352,7 +6488,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-120",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-269",
@@ -4367,7 +6511,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-116",
+        "item-new-pos-1796648300777-112"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-270",
@@ -4382,7 +6534,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-118",
+        "item-new-pos-1796648300777-149"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-271",
@@ -4397,7 +6557,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-273",
+        "item-new-pos-1796648300777-24"
+      ],
+      "pairingReasons": [
+        "Crispy Indo-Chinese starter complements warm broth",
+        "Wok-tossed noodles or fried rice completes the meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-272",
@@ -4412,7 +6580,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-30",
+        "item-new-pos-1796648300777-189"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-273",
@@ -4427,7 +6603,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-29",
+        "item-new-pos-1796648300777-1"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-274",
@@ -4442,7 +6626,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-303",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-275",
@@ -4457,7 +6649,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-224",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-276",
@@ -4472,7 +6672,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-175",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-277",
@@ -4487,7 +6695,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-186",
+        "item-new-pos-1796648300777-103"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-278",
@@ -4502,7 +6718,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-213",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-279",
@@ -4517,7 +6741,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-224",
+        "item-new-pos-1796648300777-89"
+      ],
+      "pairingReasons": [
+        "Zesty lime/mint cooler balances smoky charcoal-grilled spices",
+        "Follow smoky tikka starters with rich gravy & naan"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-280",
@@ -4532,7 +6764,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-124",
+        "item-new-pos-1796648300777-239"
+      ],
+      "pairingReasons": [
+        "Chilled mocktail or cooler cuts through crispy savory bites",
+        "Extra dip or wood-fired main for sharing"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-281",
@@ -4547,7 +6787,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-282",
@@ -4562,7 +6810,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-283",
@@ -4577,7 +6833,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-284",
@@ -4592,7 +6856,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-285",
@@ -4607,7 +6879,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-286",
@@ -4622,7 +6902,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-287",
@@ -4637,7 +6925,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-288",
@@ -4652,7 +6948,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-289",
@@ -4667,7 +6971,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-89",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-290",
@@ -4682,7 +6994,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-225",
+        "item-new-pos-1796648300777-105"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-291",
@@ -4697,7 +7017,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-91",
+        "item-new-pos-1796648300777-224"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-292",
@@ -4712,7 +7040,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-87",
+        "item-new-pos-1796648300777-12"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-293",
@@ -4727,7 +7063,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-88",
+        "item-new-pos-1796648300777-95"
+      ],
+      "pairingReasons": [
+        "Fresh hot tandoori naan or roti made to scoop rich gravy",
+        "Fragrant jeera rice or cooling raita completes the Indian meal"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-294",
@@ -4742,7 +7086,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-303",
+        "item-new-pos-1796648300777-1"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-295",
@@ -4757,7 +7109,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-24",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Hakka noodles or fried rice pairs best with Indo-Chinese starters",
+        "Refreshing iced tea or soup to complement wok flavors"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-296",
@@ -4772,7 +7132,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-274",
+        "item-new-pos-1796648300777-271"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-297",
@@ -4787,7 +7155,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-94",
+        "item-new-pos-1796648300777-175"
+      ],
+      "pairingReasons": [
+        "Steamed jasmine-style rice soaks up aromatic Thai curry",
+        "Crispy Asian starter or iced tea balances coconut spice"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-298",
@@ -4802,7 +7178,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-176"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-299",
@@ -4817,7 +7201,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-247",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-300",
@@ -4832,7 +7224,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-56",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Classic crusty garlic bread or bruschetta pairs with Italian mains",
+        "Crisp iced tea or cold brew cuts through rich mozzarella & cream sauces"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-301",
@@ -4847,7 +7247,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-105",
+        "item-new-pos-1796648300777-74"
+      ],
+      "pairingReasons": [
+        "Cool spiced raita or curd balances aromatic biryani spices",
+        "Warm dal or crispy masala papad completes the plate"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-302",
@@ -4862,7 +7270,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-25",
+        "item-new-pos-1796648300777-271"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-303",
@@ -4877,7 +7293,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-273",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-304",
@@ -4892,7 +7316,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-274",
+        "item-new-pos-1796648300777-1"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-305",
@@ -4907,7 +7339,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-24",
+        "item-new-pos-1796648300777-271"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-306",
@@ -4922,7 +7362,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-25",
+        "item-new-pos-1796648300777-186"
+      ],
+      "pairingReasons": [
+        "Gravy or crispy Manchurian/Chilli Paneer pairs best with rice/noodles",
+        "Hot wok soup or chilled mojito completes the Asian feast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-307",
@@ -4937,7 +7385,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-112",
+        "item-new-pos-1796648300777-124"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-308",
@@ -4952,7 +7408,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-120",
+        "item-new-pos-1796648300777-112"
+      ],
+      "pairingReasons": [
+        "Artisan hot coffee balances rich cheesecake & brownie sweetness",
+        "Bold espresso or cold coffee contrast"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-309",
@@ -4967,7 +7431,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-310",
@@ -4982,7 +7454,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-20",
+        "item-new-pos-1796648300777-25"
+      ],
+      "pairingReasons": [
+        "Popular cafe starter or wood-fired pizza pairs with refreshing drinks",
+        "Savory sharing dish alongside chilled beverages"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-311",
@@ -4997,7 +7477,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-18",
+        "item-new-pos-1796648300777-108"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-312",
@@ -5012,7 +7500,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-17",
+        "item-new-pos-1796648300777-249"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-313",
@@ -5027,7 +7523,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-57",
+        "item-new-pos-1796648300777-264"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-314",
@@ -5042,7 +7546,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-33",
+        "item-new-pos-1796648300777-265"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-315",
@@ -5057,7 +7569,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-199",
+        "item-new-pos-1796648300777-266"
+      ],
+      "pairingReasons": [
+        "Crispy savory fries or nachos balance sweet chilled beverages",
+        "Indulgent brownie or cheesecake treat"
+      ]
     },
     {
       "id": "item-new-pos-1796648300777-316",
@@ -5072,7 +7592,15 @@
       "isBestseller": false,
       "isChefSpecial": false,
       "portion": "",
-      "prepTime": ""
+      "prepTime": "",
+      "pairingDishIds": [
+        "item-new-pos-1796648300777-59",
+        "item-new-pos-1796648300777-53"
+      ],
+      "pairingReasons": [
+        "Upgrade your wood-fired pizza or pasta with extra toppings",
+        "Great add-on for fondue and sizzlers"
+      ]
     }
   ],
   "quickFilters": [
